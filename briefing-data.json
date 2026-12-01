@@ -1,1657 +1,1692 @@
 {
-  "schemaVersion": 1,
-  "title": "Briefing 11-30",
-  "date": "2026-11-30",
-  "dateLabel": "Monday, November 30",
-  "generatedAt": "Monday, November 30, 2026 at 4:19 AM ET",
-  "today": {
-    "weather": {
-      "hi": 67,
-      "lo": 46,
-      "feelsLike": "63° now",
-      "humidity": "92%",
-      "summary": "Cloudy and 67° at 4 AM with 92% humidity and a quick shower possible before 7. Clouds and sun this afternoon, breezy from the southwest with a lake wind advisory, then mainly clear and cooler tonight."
-    },
-    "gamePlan": [
-      {
-        "label": "Protect",
-        "tone": "ok",
-        "text": "The 5:30 AM SPS block and family time 5-8 PM. Calendar is light, just two Teams calls."
-      },
-      {
-        "label": "Pressure",
-        "tone": "warn",
-        "text": "NYE Service V1 is due tomorrow and has no Things task. Give it the workday after Film Team Weekly."
-      },
-      {
-        "label": "Tonight",
-        "tone": "neutral",
-        "text": "Household/Admin night, used for Teaching catch-up: film the Week 7 announcement (due today) and post the Discussion 6 reply."
-      },
-      {
-        "label": "Watch out",
-        "tone": "warn",
-        "text": "Four Teaching items are now overdue, and five more grades land Friday. Don't let them spill into the mornings."
-      }
-    ],
-    "priorities": [
-      {
-        "title": "NYE Service V1",
-        "role": "Seacoast",
-        "due": "Tomorrow (Dec 1)",
-        "overdue": false,
-        "next": "Add it to Things, then block 11 AM to 5 PM on it after Film Team Weekly"
-      },
-      {
-        "title": "FILM Week 7 Announcement Video",
-        "role": "Teaching",
-        "due": "Today",
-        "overdue": true,
-        "next": "Film it first thing in the 8 PM block, one take is fine"
-      },
-      {
-        "title": "Catch up the overdue Teaching items",
-        "role": "Teaching",
-        "due": "Overdue (Nov 27-29)",
-        "overdue": true,
-        "next": "Post the Discussion 6 reply tonight, grade Blog Post #7 and Web Planning Tuesday night"
-      }
-    ],
-    "sequenceNote": "Monday: light calendar, two Teams calls. Evening theme is Household/Admin/Freelance, borrowed tonight for Teaching catch-up.",
-    "sequence": [
-      {
-        "time": "5:00-5:30 AM",
-        "start": "05:00",
-        "end": "05:30",
-        "what": "Faith: My Utmost (By the Grace of God I Am What I Am), then the prayer list"
-      },
-      {
-        "time": "5:30-7:15 AM",
-        "start": "05:30",
-        "end": "07:15",
-        "what": "SPS: draft the 2027 schedule and goals"
-      },
-      {
-        "time": "7:15-7:45 AM",
-        "start": "07:15",
-        "end": "07:45",
-        "what": "School drop-off"
-      },
-      {
-        "time": "8:00-8:50 AM",
-        "start": "08:00",
-        "end": "08:50",
-        "what": "Chest & Biceps, wrap by 8:50 for the 9:00 debrief"
-      },
-      {
-        "time": "9:00-11:00 AM",
-        "start": "09:00",
-        "end": "11:00",
-        "what": "Weekend Debrief 9:00, Film Team Weekly 10:30 (both Teams)"
-      },
-      {
-        "time": "11:00 AM-5:00 PM",
-        "start": "11:00",
-        "end": "17:00",
-        "what": "Seacoast: NYE Service V1, due tomorrow"
-      },
-      {
-        "time": "5:00-8:00 PM",
-        "start": "17:00",
-        "end": "20:00",
-        "what": "Family time"
-      },
-      {
-        "time": "8:00-10:00 PM",
-        "start": "20:00",
-        "end": "22:00",
-        "what": "Film Week 7 announcement, Discussion 6 reply, Week 15 intro if time"
-      }
-    ],
-    "headsUp": [
-      {
-        "kind": "Overdue",
-        "role": "Teaching",
-        "text": "GRADE Blog Post #7 and GRADE Web Planning Exercise (due Nov 27), RESPOND to Discussion 6 and RECORD Week 15 Intro video (due Nov 29)."
-      },
-      {
-        "kind": "Deadline",
-        "role": "Teaching",
-        "text": "FILM Week 7 Announcement Video is due today."
-      },
-      {
-        "kind": "Deadline",
-        "role": "Seacoast",
-        "text": "NYE Service V1 is due tomorrow, Dec 1, and is on the calendar but not in Things."
-      },
-      {
-        "kind": "Calendar",
-        "role": null,
-        "text": "10 invites need a flag, run 'flag my invites' to resolve."
-      },
-      {
-        "kind": "System",
-        "role": null,
-        "text": "Wellness-free test: 6 of 6 Apple Health sources OK. See Briefings/Data/health-test-log.md."
-      },
-      {
-        "kind": "Nutrition",
-        "role": null,
-        "text": "No food numbers for yesterday. This morning's MyFitnessPal export arrived and parsed, but nothing is logged Nov 22 to 29, and Apple Health has no food either. Last logged day: Nov 21."
-      }
-    ],
-    "schedule": [
-      {
-        "time": "9:00 AM",
-        "start": "09:00",
-        "title": "Weekend Debrief Call",
-        "location": "Microsoft Teams Meeting",
-        "role": "Seacoast",
-        "fyi": false,
-        "end": "09:30"
-      },
-      {
-        "time": "10:30 AM",
-        "start": "10:30",
-        "title": "Film Team Weekly",
-        "location": "Microsoft Teams Meeting",
-        "role": "Seacoast",
-        "fyi": false,
-        "end": "11:00"
-      }
-    ],
-    "scheduleDays": [
-      {
-        "date": "2026-12-01",
-        "events": [
-          {
-            "time": "All day",
-            "title": "Check for Books",
-            "location": "",
-            "role": null,
-            "fyi": false
-          },
-          {
-            "time": "All day",
-            "title": "NYE Service V1 due",
-            "location": "",
-            "role": "Seacoast",
-            "fyi": false
-          },
-          {
-            "time": "10:30 AM",
-            "start": "10:30",
-            "title": "Ameriprise meeting with Richard Young Jr",
-            "location": "Young & Associates - Ameriprise Financial Office",
-            "role": "Personal",
-            "fyi": false,
-            "end": "11:30"
-          },
-          {
-            "time": "3:45 PM",
-            "start": "15:45",
-            "title": "Zelda's Violin Lesson",
-            "location": "358 Camelot Dr., Goose Creek",
-            "role": "Personal",
-            "fyi": false,
-            "end": "16:15"
-          }
-        ]
-      },
-      {
-        "date": "2026-12-02",
-        "events": [
-          {
-            "time": "12:00 PM",
-            "start": "12:00",
-            "title": "Book Club: Mac Lake's Leading Others",
-            "location": "Microsoft Teams Meeting",
-            "role": "Seacoast",
-            "fyi": false,
-            "end": "13:00"
-          },
-          {
-            "time": "12:00 PM",
-            "start": "12:00",
-            "title": "Creative Lunch",
-            "location": "Microsoft Teams Meeting",
-            "role": "Seacoast",
-            "fyi": false,
-            "end": "13:00"
-          },
-          {
-            "time": "6:30 PM",
-            "start": "18:30",
-            "title": "Dream Team Celebration",
-            "location": "Campus specific",
-            "role": "Seacoast",
-            "fyi": false,
-            "end": "20:30"
-          }
-        ]
-      },
-      {
-        "date": "2026-12-03",
-        "events": [
-          {
-            "time": "9:00 AM",
-            "start": "09:00",
-            "title": "December Staff Recording (PJS and PLS)",
-            "location": "Breezeway",
-            "role": "Seacoast",
-            "fyi": false,
-            "end": "11:00"
-          },
-          {
-            "time": "12:00 PM",
-            "start": "12:00",
-            "title": "AI Training Session 2: Using AI Wisely in Ministry",
-            "location": "Microsoft Teams",
-            "role": "Seacoast",
-            "fyi": false,
-            "end": "13:00"
-          },
-          {
-            "time": "4:30 PM",
-            "start": "16:30",
-            "title": "SALT Advisory Team Info Meeting - Option #3",
-            "location": "Zoom",
-            "role": "Speaking",
-            "fyi": false,
-            "end": "17:00"
-          }
-        ]
-      },
-      {
-        "date": "2026-12-04",
-        "events": [
-          {
-            "time": "5:00 PM",
-            "start": "17:00",
-            "title": "Hanahan Christmas tree, lighting, and vendor market",
-            "location": "Hanahan Amphitheater",
-            "role": "Personal",
-            "fyi": false,
-            "end": "20:30"
-          }
-        ]
-      },
-      {
-        "date": "2026-12-05",
-        "events": [
-          {
-            "time": "2:00 PM",
-            "start": "14:00",
-            "title": "Hold for Titus' birthday party",
-            "location": "",
-            "role": "Personal",
-            "fyi": false,
-            "end": "16:00"
-          }
-        ]
-      },
-      {
-        "date": "2026-12-06",
-        "events": []
-      },
-      {
-        "date": "2026-12-07",
-        "events": [
-          {
-            "time": "9:00 AM",
-            "start": "09:00",
-            "end": "09:30",
-            "title": "Weekend Debrief Call",
-            "location": "Microsoft Teams Meeting",
-            "role": "Seacoast",
-            "fyi": false
-          },
-          {
-            "time": "10:30 AM",
-            "start": "10:30",
-            "end": "11:00",
-            "title": "Film Team Weekly",
-            "location": "Microsoft Teams Meeting",
-            "role": "Seacoast",
-            "fyi": false
-          },
-          {
-            "time": "2:30 PM",
-            "start": "14:30",
-            "end": "15:15",
-            "title": "TBD: Luke / Adam Coffee",
-            "location": "",
-            "role": null,
-            "fyi": false
-          }
-        ]
-      }
+ "schemaVersion": 1,
+ "title": "Briefing 12-01",
+ "date": "2026-12-01",
+ "dateLabel": "Tuesday, December 1",
+ "generatedAt": "Tuesday, December 1, 2026 at 4:20 AM ET",
+ "today": {
+  "weather": {
+   "hi": 62,
+   "lo": 47,
+   "feelsLike": "~43° now",
+   "humidity": "81%",
+   "summary": "Cool start, 48° and feeling like 43 at 4 AM with a light NNE breeze. Clouds give way to sun this afternoon, high in the low 60s, dry all day (rain chance about 4%). Humidity eases to about 69% by afternoon."
+  },
+  "gamePlan": [
+   {
+    "label": "Protect",
+    "tone": "ok",
+    "text": "The 5:30 AM SPS block and family time 5-8 PM, including Zelda's violin lesson at 3:45."
+   },
+   {
+    "label": "Pressure",
+    "tone": "warn",
+    "text": "NYE Service V1 is due today and still isn't in Things. Give it the workday around the 10:30 Ameriprise meeting."
+   },
+   {
+    "label": "Tonight",
+    "tone": "neutral",
+    "text": "Teaching night: grade Blog Post #7 and the Web Planning Exercise, then film the Week 7 announcement."
+   },
+   {
+    "label": "Watch out",
+    "tone": "warn",
+    "text": "Four Teaching items are overdue, and Wednesday's Teaching night goes to the Dream Team Celebration. Tonight is the real catch-up window."
+   }
+  ],
+  "priorities": [
+   {
+    "title": "NYE Service V1",
+    "role": "Seacoast",
+    "due": "Today",
+    "overdue": false,
+    "next": "Add it to Things, then finish and hand off V1 in the 11:30 AM to 3:30 PM block"
+   },
+   {
+    "title": "GRADE Blog Post #7 and Web Planning Exercise",
+    "role": "Teaching",
+    "due": "Overdue (Nov 27)",
+    "overdue": true,
+    "next": "Grade both first thing in the 8 PM block"
+   },
+   {
+    "title": "FILM Week 7 Announcement Video",
+    "role": "Teaching",
+    "due": "Overdue (Nov 30)",
+    "overdue": true,
+    "next": "Film it right after grading tonight, and record the Week 15 intro in the same setup"
+   }
+  ],
+  "sequenceNote": "Tuesday: Ameriprise meeting mid-morning and Zelda's violin at 3:45. Evening theme is Teaching.",
+  "sequence": [
+   {
+    "time": "5:00-5:30 AM",
+    "start": "05:00",
+    "end": "05:30",
+    "what": "Faith: My Utmost (The Law and the Gospel), then the prayer list"
+   },
+   {
+    "time": "5:30-7:15 AM",
+    "start": "05:30",
+    "end": "07:15",
+    "what": "SPS: draft the 2027 schedule and goals, and set the Storyteller 101 path to the end-of-year deadline"
+   },
+   {
+    "time": "7:15-7:45 AM",
+    "start": "07:15",
+    "end": "07:45",
+    "what": "School drop-off"
+   },
+   {
+    "time": "8:00-10:15 AM",
+    "start": "08:00",
+    "end": "10:15",
+    "what": "Off Day Circuit at home (15 min), then start NYE Service V1"
+   },
+   {
+    "time": "10:30-11:30 AM",
+    "start": "10:30",
+    "end": "11:30",
+    "what": "Ameriprise meeting with Richard Young Jr (Young & Associates office)"
+   },
+   {
+    "time": "11:30 AM-5:00 PM",
+    "start": "11:30",
+    "end": "17:00",
+    "what": "Seacoast: finish NYE Service V1. Zelda's violin 3:45-4:15"
+   },
+   {
+    "time": "5:00-8:00 PM",
+    "start": "17:00",
+    "end": "20:00",
+    "what": "Family time"
+   },
+   {
+    "time": "8:00-10:00 PM",
+    "start": "20:00",
+    "end": "22:00",
+    "what": "Teaching: grade Blog Post #7 and Web Planning, film Week 7 announcement, Week 15 intro if time"
+   }
+  ],
+  "headsUp": [
+   {
+    "kind": "Overdue",
+    "role": "Teaching",
+    "text": "GRADE Blog Post #7 and GRADE Web Planning Exercise (due Nov 27), RECORD Week 15 Intro video (due Nov 29), FILM Week 7 Announcement Video (due Nov 30)."
+   },
+   {
+    "kind": "Deadline",
+    "role": "Seacoast",
+    "text": "NYE Service V1 is due today. It's on the calendar but not in Things."
+   },
+   {
+    "kind": "Deadline",
+    "role": "Freelance",
+    "text": "EDIT 20th 10 - Danielle DeGain & Donna Gonzalez is due tomorrow, Dec 2."
+   },
+   {
+    "kind": "Calendar",
+    "role": null,
+    "text": "13 invites need a flag, run 'flag my invites' to resolve."
+   },
+   {
+    "kind": "System",
+    "role": null,
+    "text": "Wellness-free test: 6 of 6 Apple Health sources OK. See Briefings/Data/health-test-log.md."
+   },
+   {
+    "kind": "Nutrition",
+    "role": null,
+    "text": "Food from MyFitnessPal export, through Nov 30: only breakfast was logged yesterday (285 kcal, 16g protein), so there's no full-day total. Apple Health shows the same 285 kcal. Nothing else logged since Nov 21."
+   }
+  ],
+  "schedule": [
+   {
+    "time": "All day",
+    "title": "Check for Books",
+    "location": "",
+    "role": null,
+    "fyi": false
+   },
+   {
+    "time": "All day",
+    "title": "NYE Service V1 due",
+    "location": "",
+    "role": "Seacoast",
+    "fyi": false
+   },
+   {
+    "time": "10:30 AM",
+    "start": "10:30",
+    "end": "11:30",
+    "title": "Ameriprise meeting with Richard Young Jr",
+    "location": "Young & Associates - Ameriprise Financial Office",
+    "role": "Personal",
+    "fyi": false
+   },
+   {
+    "time": "3:45 PM",
+    "start": "15:45",
+    "end": "16:15",
+    "title": "Zelda’s Violin Lesson",
+    "location": "358 Camelot Dr.",
+    "role": "Personal",
+    "fyi": false
+   }
+  ],
+  "scheduleDays": [
+   {
+    "date": "2026-12-02",
+    "events": [
+     {
+      "time": "9:30 AM",
+      "start": "09:30",
+      "end": "10:30",
+      "title": "Collab over Coffee hosted by MCL and JW",
+      "location": "MTP - Staff Lounge",
+      "role": "Seacoast",
+      "fyi": false
+     },
+     {
+      "time": "12:00 PM",
+      "start": "12:00",
+      "end": "13:00",
+      "title": "Book Club: Mac Lake's Leading Others",
+      "location": "Microsoft Teams Meeting",
+      "role": "Seacoast",
+      "fyi": false
+     },
+     {
+      "time": "12:00 PM",
+      "start": "12:00",
+      "end": "13:00",
+      "title": "Creative Lunch",
+      "location": "Microsoft Teams Meeting",
+      "role": "Seacoast",
+      "fyi": false
+     },
+     {
+      "time": "6:30 PM",
+      "start": "18:30",
+      "end": "20:30",
+      "title": "Dream Team Celebration",
+      "location": "Campus specific",
+      "role": "Seacoast",
+      "fyi": false
+     }
     ]
-  },
-  "brief": {
-    "morningRead": [
-      "First workday after Thanksgiving break, and a light one: just the 9:00 debrief and Film Team Weekly at 10:30. Cloudy and mild, 67 and humid, clearing tonight.",
-      "Two things press: NYE Service V1 is due tomorrow with no Things task, and Teaching has four overdue items plus the Week 7 announcement due today. Give the workday to NYE and tonight to Teaching, and keep the 5:30 block for the 2027 SPS plan."
-    ],
-    "watchOut": "Teaching catch-up creeping into the SPS morning block.",
-    "forgetting": [
-      {
-        "role": "Seacoast",
-        "title": "NYE Service V1, due Tue Dec 1",
-        "text": "Still only on the calendar. Add it to Things so today's work has a home."
-      },
-      {
-        "role": "Personal",
-        "title": "Open Trump Accounts",
-        "text": "New in Today with no area or date. Fits Monday's admin theme if there's room tonight."
-      },
-      {
-        "role": "Personal",
-        "title": "Food logging paused since Nov 21",
-        "text": "Nine days with nothing in MyFitnessPal, so nutrition goals stay blank. Log breakfast today."
-      },
-      {
-        "role": "Personal",
-        "title": "No strength session since Nov 13",
-        "text": "Today's Chest & Biceps restarts the split. Legs and shoulders last logged Oct 9."
-      }
-    ],
-    "whatsNext": [
-      {
-        "title": "Draft the 2027 SPS schedule and goals",
-        "text": "It's in Today, SPS has logged nothing in six weeks, and this morning's block is the slot."
-      },
-      {
-        "title": "Move NYE Service V1 to done",
-        "text": "Due tomorrow, and today is the only clear workday before it."
-      },
-      {
-        "title": "Film the Week 7 announcement and reply to Discussion 6",
-        "text": "One is due today, one is overdue. Both are quick if done back to back tonight."
-      },
-      {
-        "title": "Clear the Nov 27 grades Tuesday night",
-        "text": "Blog Post #7 and Web Planning need to be done before five more grades land Friday."
-      },
-      {
-        "title": "Restart training and food logging",
-        "text": "Chest & Biceps at 8 and a logged breakfast get fitness tracking again."
-      }
-    ],
-    "opportunities": [
-      {
-        "role": "SPS",
-        "title": "2027 Planning",
-        "text": "A clear 2027 schedule turns the morning block back into steady SPS hours instead of leftover time."
-      },
-      {
-        "role": "SPS",
-        "title": "Storyteller 101 b-roll and edit",
-        "text": "The main teaching is filmed. Naming the first b-roll shots in the 2027 plan gets the launch moving again."
-      },
-      {
-        "role": "Speaking",
-        "title": "Church Production Article",
-        "text": "The Paul Dowler interview is recorded. Pulling quotes over break would give Speaking a visible win before December."
-      }
-    ],
-    "projectCards": [
-      {
-        "role": "SPS",
-        "level": "High",
-        "why": "Status: stalled. No SPS time in Toggl since the week of Oct 12. Today's move: draft three 2027 goals and a weekly SPS rhythm (Revisit Smartphone Storytellers Schedule and goals, in Today).",
-        "best": "Morning block 5:30-7:15 AM: write the 2027 goals and weekly rhythm, then name the next Storyteller 101 b-roll step.",
-        "watch": "projects.md says the Storyteller 101 main teaching is filmed, but project_status.md still lists Module 5 as next. Worth updating project_status.md."
-      },
-      {
-        "role": "Seacoast",
-        "level": "Critical",
-        "why": "NYE Service V1 is due tomorrow and today is the only workday before it.",
-        "best": "After Film Team Weekly, spend 11 AM to 5 PM on V1. Add the Things task first.",
-        "watch": "Dream Team Celebration Wed 6:30-8:30 PM takes family time and a Teaching night."
-      },
-      {
-        "role": "Teaching",
-        "level": "Critical",
-        "why": "Four items overdue (two grades from Nov 27, Discussion 6 reply and Week 15 intro from Nov 29) and the Week 7 announcement video is due today.",
-        "best": "Tonight: film Week 7 and post the Discussion 6 reply. Tuesday's Teaching night: the two grades.",
-        "watch": "Five grading items and the Jenna Johnson outreach land Friday, Dec 4."
-      },
-      {
-        "role": "Freelance",
-        "level": "Medium",
-        "why": "American Integrity: Today in Things: EDIT 26 TJ Smith, EDIT 27 Wayne Dennis. This week: EDIT 20th 10 - Danielle DeGain & Donna Gonzalez (due Dec 2).",
-        "best": "Thursday evening is the Freelance slot. Tonight goes to Teaching.",
-        "watch": "EDIT 20th 11 - Steve Biggs follows on Dec 9."
-      },
-      {
-        "role": "Personal",
-        "level": "Low",
-        "why": "Back to the normal week after Thanksgiving.",
-        "best": "Restart Chest & Biceps at 8 and log meals from breakfast on.",
-        "watch": "Tuesday: Ameriprise meeting 10:30 AM and Zelda's violin 3:45 PM."
-      }
+   },
+   {
+    "date": "2026-12-03",
+    "events": [
+     {
+      "time": "9:00 AM",
+      "start": "09:00",
+      "end": "11:00",
+      "title": "December Staff Recording (PJS and PLS)",
+      "location": "Breezeway",
+      "role": "Seacoast",
+      "fyi": false
+     },
+     {
+      "time": "12:00 PM",
+      "start": "12:00",
+      "end": "13:00",
+      "title": "AI Training Session 2: Using AI Wisely in Ministry",
+      "location": "Microsoft Teams",
+      "role": "Seacoast",
+      "fyi": false
+     },
+     {
+      "time": "4:30 PM",
+      "start": "16:30",
+      "end": "17:00",
+      "title": "SALT Advisory Team Info Meeting - Option #3",
+      "location": "https://orangethreadlive.zoom.us/j/82566771163?pwd=26NVyofpIbH3tjs9YXSQWruUOfbde4.1",
+      "role": "Speaking",
+      "fyi": false
+     }
     ]
-  },
-  "reading": {
-    "devotional": {
-      "series": "My Utmost for His Highest",
-      "date": "Nov 30",
-      "title": "“BY THE GRACE OF GOD I AM WHAT I AM”",
-      "reference": "1 Corinthians 15:10",
-      "summary": [
-        "Talking down our own ability before God is not humility but defiance. Real humility is full surrender to Him and trust that He can save and sanctify us."
-      ],
-      "fullText": [
-        "“By the grace of God I am what I am, and His grace toward me was not in vain . . . .”",
-        "The way we continually talk about our own inabilities is an insult to our Creator. To complain over our incompetence is to accuse God falsely of having overlooked us. Get into the habit of examining from God’s perspective those things that sound so humble to men. You will be amazed at how unbelievably inappropriate and disrespectful they are to Him. We say things such as, “Oh, I shouldn’t claim to be sanctified; I’m not a saint.” But to say that before God means, “No, Lord, it is impossible for You to save and sanctify me; there are opportunities I have not had and so many imperfections in my brain and body; no, Lord, it isn’t possible.” That may sound wonderfully humble to others, but before God it is an attitude of defiance.",
-        "Conversely, the things that sound humble before God may sound exactly the opposite to people. To say, “Thank God, I know I am saved and sanctified,” is in God’s eyes the purest expression of humility. It means you have so completely surrendered yourself to God that you know He is true. Never worry about whether what you say sounds humble before others or not. But always be humble before God, and allow Him to be your all in all.",
-        "There is only one relationship that really matters, and that is your personal relationship to your personal Redeemer and Lord. If you maintain that at all costs, letting everything else go, God will fulfill His purpose through your life. One individual life may be of priceless value to God’s purposes, and yours may be that life."
-      ]
-    },
-    "prayer": [
-      "Samuel - Clear communication and rambling",
-      "Hope - Communicating how she feels to others",
-      "Micah Kongkousonh’s family",
-      "Natalie and Conflict Resolution + Long Distance Relationship",
-      "Lois and asking questions in relationships",
-      "Phillip - Reconciliation with his Sisters",
-      "Eliana Gale - Dropped Class",
-      "Josie - Brother’s Faith, workplace relationship",
-      "Joseph - Rejection and a busy semester",
-      "Jirah",
-      "Moondog",
-      "Stephanie Lippi"
-    ],
-    "creative": {
-      "date": "Nov 30",
-      "title": "",
-      "summary": "",
-      "paragraphs": [
-        "The creative process flows best when you alternate between deep engagement and deep rest. It’s in the fluctuation that you often experience breakthroughs, because you are forcing your mind to shift gears, which can forge new and unexpected insights in the most unlikely ways.",
-        "One method that I’ve found effective is the Pomodoro technique. It involves engaging in a series of twenty-five-minute deep work sessions punctuated by five-minute breaks. So you set a timer, work uninterrupted for twenty-five minutes, then when the alarm goes off, take a five-minute break. Get up. Walk around. Grab some coffee. Stretch. Do something that shifts your mode for a few minutes. Then reset the timer and dive in once more.",
-        "Many pros who have implemented this technique will set a goal for their session. For example, “I’m going to do three Pomodoros this morning,” or “I will do five Pomodoros throughout the day.” Simply planning these short, deep work sessions in advance can drastically improve your daily productivity and your overall sense of energy.",
-        "Creative productivity happens best in short, frequent bursts of work. Schedule them in advance to ensure that they don’t get squeezed out by your busy life."
-      ],
-      "question": "How can you plan a few short bursts of creative productivity today? Can you work in two Pomodoros at some point to do your deep, creative work?"
-    }
-  },
-  "fitness": {
-    "eyebrow": "Tomorrow · Tuesday · Off Day Circuit",
-    "stats": [
-      {
-        "value": "227.4",
-        "label": "lb, Nov 12 weigh-in"
-      },
-      {
-        "value": "7.5",
-        "label": "avg sleep h, 6 nights"
-      },
-      {
-        "value": "4,014",
-        "label": "avg steps, Nov 24-29"
-      },
-      {
-        "value": "63",
-        "label": "RHR yesterday"
-      }
-    ],
-    "progress": [
-      {
-        "label": "Weight",
-        "text": "Last weigh-in 227.4 lb on Nov 12, none since, so there is no weekly average or trend. Sustainable loss at that weight is 1.1 to 2.3 lb a week."
-      },
-      {
-        "label": "Nutrition",
-        "text": "Nothing logged Nov 22 to 29 in MyFitnessPal or Apple Health, so no 7-day averages. Last logged day was Nov 21: 2,448 kcal and 146g protein."
-      },
-      {
-        "label": "Strength",
-        "text": "No sessions since Nov 13. Row holds at 90 lb, Dumbbell Bench at 45 lb (50 on Oct 5). Close Grip Bench was marked struggled on Nov 13. Legs and shoulders last logged Oct 9."
-      },
-      {
-        "label": "Recovery",
-        "text": "7.5h average over 6 nights, with short nights Nov 24 (6.2h) and Nov 29 (5.8h); last night not recorded yet. Yesterday's RHR 63 and HRV 37.5 sit right at the week's averages, so recovery is normal."
-      },
-      {
-        "label": "Activity",
-        "text": "Steps averaged 4,014 Nov 24 to 29. Nov 27 was the only big day (10,771 steps, 4.6 mi); yesterday was 746."
-      }
-    ],
-    "closing": "Recovery is back to normal, so today is a good restart: Chest & Biceps at 8 and log every meal starting with breakfast.",
-    "goals": [
-      {
-        "name": "Strength sessions",
-        "done": 0,
-        "total": 3
-      },
-      {
-        "name": "Off Day circuits",
-        "done": 0,
-        "total": 2
-      },
-      {
-        "name": "Walks (2 mi)",
-        "done": 0,
-        "total": 3
-      },
-      {
-        "name": "Protein days (180g+)",
-        "done": 0,
-        "total": 5
-      },
-      {
-        "name": "Sleep (7h+)",
-        "done": 0,
-        "total": 5
-      }
-    ],
-    "goalsNote": "New week, everything starts at 0. Last week's final: strength 0 of 3, circuits 0 of 2, walks 1 of 3, protein days 0 of 5 (not logged), sleep 3 of 5. Seven days left: Day 1 is today.",
-    "workout": {
-      "label": "Tomorrow's workout · Tuesday",
-      "title": "Off Day Circuit",
-      "date": "2026-12-01",
-      "lines": [
-        "15 reps x 3 sets each, about 10-15 min at home",
-        "Squats (bodyweight), Sit-ups, Kettlebell swings, Calf raises",
-        "Stretch goal: +5 reps to hit 50 total on an exercise",
-        "Workout window clear, 8-9 AM. Ameriprise meeting is 10:30 at the Young & Associates office, so finish early and leave time to get there."
-      ]
-    },
-    "workoutDays": [
-      {
-        "date": "2026-12-02",
-        "title": "Back & Triceps",
-        "lines": [
-          "Back (pick 3): Wide Grip Lat pulldowns, Reverse Close Grip Lat pulldowns, V-bar Lat pulldowns, Bent over rows, Dumbbell Pullovers, One Arm Rows",
-          "Triceps (pick 3): Behind the head dumbbell press, Close grip barbell press, Tricep dips, Tricep pressdowns, Skull crushers, Reverse grip triceps bench"
-        ]
-      },
-      {
-        "date": "2026-12-03",
-        "title": "Off Day Circuit",
-        "lines": [
-          "15 reps x 3 sets each, about 10-15 min at home",
-          "Squats (bodyweight), Sit-ups, Kettlebell swings, Calf raises",
-          "Stretch goal: +5 reps to hit 50 total on an exercise"
-        ]
-      },
-      {
-        "date": "2026-12-04",
-        "title": "Legs & Shoulders",
-        "lines": [
-          "Legs: Leg extensions, Leg press (rotate foot position), Stiff leg deadlifts",
-          "Shoulders (pick 3): Front raises, Side laterals, Dumbbell Upright rows, Shrugs, Dumbbell press"
-        ]
-      },
-      {
-        "date": "2026-12-05",
-        "title": "Rest day",
-        "lines": [
-          "No workout scheduled."
-        ]
-      },
-      {
-        "date": "2026-12-06",
-        "title": "Rest day",
-        "lines": [
-          "No workout scheduled."
-        ]
-      },
-      {
-        "date": "2026-12-07",
-        "title": "Chest & Biceps",
-        "lines": [
-          "Chest (pick 3): Flat Barbell Bench, Incline Barbell Bench, Flat Dumbbell Bench, Incline Dumbbell Bench, Flat Dumbbell Flys, Incline Dumbbell Flys",
-          "Optional: pushups to failure before and after chest",
-          "Biceps (pick 3): Standing alternate arm curls, Incline hammer curls, Easy bar curls, Barbell curls, Concentration curls"
-        ]
-      }
-    ],
-    "split": [
-      {
-        "day": "Mon",
-        "what": "Chest & Biceps"
-      },
-      {
-        "day": "Tue",
-        "what": "Off Day Circuit"
-      },
-      {
-        "day": "Wed",
-        "what": "Back & Triceps"
-      },
-      {
-        "day": "Thu",
-        "what": "Off Day Circuit"
-      },
-      {
-        "day": "Fri",
-        "what": "Legs & Shoulders"
-      },
-      {
-        "day": "Sat",
-        "what": "Rest"
-      },
-      {
-        "day": "Sun",
-        "what": "Rest"
-      }
-    ],
-    "splitNote": "Evan's Workout Plan. Pick 3 from each section and rotate the picks.",
-    "strengthNotes": [
-      "Last session Nov 13 (Back & Triceps): Row 90 lb x 10, Lat Pulldown up to 70 lb, Tricep Pushdown up to 75 lb.",
-      "Close Grip Bench Press at 75 lb was marked struggled (7 reps on the last set). Hold the weight next time.",
-      "Legs and shoulders (Leg Press, Stiff Leg Deadlift) last logged Oct 9, so Friday's Day 3 is overdue."
-    ],
-    "macroTargets": {
-      "cal": 2308,
-      "protein": 200,
-      "carbs": 215,
-      "fat": 72
-    },
-    "macroNote": "Off Day Circuit tomorrow, about 15 min at home. Two meals overlap time away from home (Ameriprise meeting and Zelda's violin lesson), so pack Snack 1 and Snack 2.",
-    "meals": [
-      {
-        "slot": "Morning Coffee",
-        "what": "1/2 serving collagen protein in coffee",
-        "cal": 18,
-        "protein": 4,
-        "carbs": 0,
-        "fat": 0
-      },
-      {
-        "slot": "Breakfast",
-        "what": "2 whole eggs + 4 egg whites",
-        "cal": 210,
-        "protein": 28,
-        "carbs": 2,
-        "fat": 10
-      },
-      {
-        "slot": "Snack 1",
-        "what": "Cocoa Crispy's protein shake with water",
-        "cal": 130,
-        "protein": 25,
-        "carbs": 6,
-        "fat": 2
-      },
-      {
-        "slot": "Lunch",
-        "what": "Project Lean Nation meal",
-        "cal": 450,
-        "protein": 35,
-        "carbs": 45,
-        "fat": 12
-      },
-      {
-        "slot": "Post-Lunch Shake",
-        "what": "Six Star Whey, Frosted Flakes, with water",
-        "cal": 190,
-        "protein": 30,
-        "carbs": 9,
-        "fat": 3
-      },
-      {
-        "slot": "Snack 2",
-        "what": "Mini oranges or applesauce",
-        "cal": 90,
-        "protein": 1,
-        "carbs": 22,
-        "fat": 0
-      },
-      {
-        "slot": "Dinner",
-        "what": "Option A: baked chicken breast (6-7 oz), 1/2 cup rice, small pat of butter",
-        "cal": 430,
-        "protein": 48,
-        "carbs": 32,
-        "fat": 10
-      },
-      {
-        "slot": "Evening Snack",
-        "what": "Blue Bunny Caramel mini cone + Cinnamon Bun casein shake with water",
-        "cal": 290,
-        "protein": 27,
-        "carbs": 31,
-        "fat": 8
-      }
-    ],
-    "dinnerCall": {
-      "title": "Dinner call: chicken",
-      "text": "Chicken lands protein at 198g (2g under), fish at 188g (12g short), so chicken closes the gap. Carbs are 68g short: add a banana at breakfast (+27g) and a couple of rice cakes or grapes in the afternoon (+20g). Fat is 27g under, so a little extra butter on the rice helps without touching protein."
-    },
-    "alert": {
-      "title": "Nutrition",
-      "text": "Nothing logged in MyFitnessPal since Nov 21, so there are no food numbers for this week."
-    },
-    "pack": {
-      "count": "2 meals away from home",
-      "items": [
-        {
-          "slot": "Snack 1",
-          "when": "Ameriprise meeting, 10:30 AM",
-          "text": "Cocoa Crispy's protein shake in a shaker bottle; drink it before you walk in or on the way home."
-        },
-        {
-          "slot": "Snack 2",
-          "when": "Zelda's violin lesson, 3:45 PM",
-          "text": "Clementines or an applesauce pouch, both travel fine."
-        }
-      ]
-    }
-  },
-  "time": {
-    "guidingOrder": "Faith, Family, Smartphone Storytellers, Fitness, Seacoast, Margin",
-    "periods": [
-      {
-        "id": "week",
-        "label": "This week",
-        "total": "0.0",
-        "caption": "Nov 30 week · logged so far",
-        "note": "No time logged yet this week (Toggl updated this morning). Rough plan for the week: SPS 9-11h from the morning blocks, Teaching about 4h, Freelance 2-4h, Seacoast about 40h. SPS has had no logged time since the week of Oct 12, so today's 5:30 block is the one to protect.",
-        "rows": [],
-        "days": null
-      },
-      {
-        "id": "last",
-        "label": "Last week",
-        "total": "9.2",
-        "caption": "Nov 23-29",
-        "note": "Thanksgiving week, so Seacoast at 0h is the holiday, not a gap. Freelance logged 7.2h on Monday, above its rough 2-4h band, and Teaching 2.0h against about 4h. Smartphone Storytellers logged 0h for a sixth straight week.",
-        "rows": [
-          {
-            "name": "ACEP",
-            "hours": 7.2,
-            "role": "Freelance"
-          },
-          {
-            "name": "Moody",
-            "hours": 1.5,
-            "role": "Teaching"
-          },
-          {
-            "name": "CSU",
-            "hours": 0.5,
-            "role": "Teaching"
-          }
-        ],
-        "days": [
-          {
-            "day": "Mon",
-            "hours": 7.8
-          },
-          {
-            "day": "Tue",
-            "hours": 1.5
-          },
-          {
-            "day": "Wed",
-            "hours": 0.0
-          },
-          {
-            "day": "Thu",
-            "hours": 0.0
-          },
-          {
-            "day": "Fri",
-            "hours": 0.0
-          },
-          {
-            "day": "Sat",
-            "hours": 0.0
-          },
-          {
-            "day": "Sun",
-            "hours": 0.0
-          }
-        ]
-      },
-      {
-        "id": "month",
-        "label": "Last month",
-        "total": "294.8",
-        "caption": "October 2026",
-        "note": "SALT pushed Speaking to 68.5h. Smartphone Storytellers logged 11.2h, all in the first half of the month.",
-        "rows": [
-          {
-            "name": "Seacoast Church",
-            "hours": 128.6,
-            "role": "Seacoast"
-          },
-          {
-            "name": "Speaking",
-            "hours": 68.5,
-            "role": "Speaking"
-          },
-          {
-            "name": "ACEP",
-            "hours": 53.5,
-            "role": "Freelance"
-          },
-          {
-            "name": "Moody",
-            "hours": 21.4,
-            "role": "Teaching"
-          },
-          {
-            "name": "CSU",
-            "hours": 11.6,
-            "role": "Teaching"
-          },
-          {
-            "name": "Smartphone Storytellers",
-            "hours": 11.2,
-            "role": "SPS"
-          }
-        ],
-        "days": null
-      }
+   },
+   {
+    "date": "2026-12-04",
+    "events": [
+     {
+      "time": "5:00 PM",
+      "start": "17:00",
+      "end": "20:30",
+      "title": "Hanahan Christmas tree, lighting, and vendor market",
+      "location": "Hanahan Amphitheater",
+      "role": "Personal",
+      "fyi": false
+     }
     ]
+   },
+   {
+    "date": "2026-12-05",
+    "events": [
+     {
+      "time": "2:00 PM",
+      "start": "14:00",
+      "end": "16:00",
+      "title": "Hold for Titus’ birthday party",
+      "location": "",
+      "role": "Personal",
+      "fyi": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-06",
+    "events": []
+   },
+   {
+    "date": "2026-12-07",
+    "events": [
+     {
+      "time": "9:00 AM",
+      "start": "09:00",
+      "end": "09:30",
+      "title": "Weekend Debrief Call",
+      "location": "Microsoft Teams Meeting",
+      "role": "Seacoast",
+      "fyi": false
+     },
+     {
+      "time": "10:30 AM",
+      "start": "10:30",
+      "end": "11:00",
+      "title": "Film Team Weekly",
+      "location": "Microsoft Teams Meeting",
+      "role": "Seacoast",
+      "fyi": false
+     },
+     {
+      "time": "2:30 PM",
+      "start": "14:30",
+      "end": "15:15",
+      "title": "TBD: Luke / Adam Coffee",
+      "location": "",
+      "role": null,
+      "fyi": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "events": [
+     {
+      "time": "12:00 PM",
+      "start": "12:00",
+      "end": "13:00",
+      "title": "Margaret & Creative: The Trilogy",
+      "location": "713 - Operations Meeting Room",
+      "role": "Seacoast",
+      "fyi": false
+     },
+     {
+      "time": "3:45 PM",
+      "start": "15:45",
+      "end": "16:15",
+      "title": "Zelda’s Violin Lesson",
+      "location": "358 Camelot Dr.",
+      "role": "Personal",
+      "fyi": false
+     }
+    ]
+   }
+  ]
+ },
+ "brief": {
+  "morningRead": [
+   "NYE Service V1 is due today, and the day has two fixed stops: Ameriprise at 10:30 and Zelda's violin at 3:45. Cool and dry, low 60s.",
+   "Teaching has four overdue items and Wednesday night is gone to the Dream Team Celebration, so tonight carries the catch-up. Storyteller 101 has an end-of-2026 drop-dead date, one month out, so the morning block needs a real plan to get there."
+  ],
+  "watchOut": "NYE V1 slipping into tonight and pushing Teaching to Thursday.",
+  "forgetting": [
+   {
+    "role": "SPS",
+    "title": "Storyteller 101 deadline: end of 2026",
+    "text": "projects.md lists end of year as the drop-dead date, with b-roll, edit and launch setup still open. That's four weeks, with Christmas break in them."
+   },
+   {
+    "role": "Seacoast",
+    "title": "NYE Service V1 has no Things task",
+    "text": "Due today and only on the calendar. Add it so the work and the hand-off are tracked."
+   },
+   {
+    "role": "Personal",
+    "title": "Open Trump Accounts",
+    "text": "In Today with no area. It fits with today's Ameriprise meeting if you want to ask about it there."
+   },
+   {
+    "role": "Personal",
+    "title": "Food logging and strength",
+    "text": "Only one breakfast logged since Nov 21, and no strength session logged since Nov 13 (yesterday's Chest & Biceps isn't in the log)."
+   }
+  ],
+  "whatsNext": [
+   {
+    "title": "Finish and hand off NYE Service V1",
+    "text": "Due today; the 11:30 to 3:30 window is the time to close it."
+   },
+   {
+    "title": "Plan the Storyteller 101 finish",
+    "text": "Use the 2027 planning task this morning to map b-roll, edit and launch against the end-of-year deadline."
+   },
+   {
+    "title": "Clear the two Nov 27 grades and film Week 7 tonight",
+    "text": "Tonight is the only Teaching night this week before five more grades land Friday."
+   },
+   {
+    "title": "Cut EDIT 20th 10 (DeGain and Gonzalez)",
+    "text": "Due tomorrow. If it isn't close, find an hour Wednesday before the Dream Team Celebration."
+   },
+   {
+    "title": "Log food and the circuit today",
+    "text": "A full day logged in MyFitnessPal and the 15-minute circuit restart the fitness tracking."
+   }
+  ],
+  "opportunities": [
+   {
+    "role": "SPS",
+    "title": "Storyteller 101 launch",
+    "text": "Main teaching is filmed. Naming the b-roll shots and an edit order this week makes the year-end launch realistic."
+   },
+   {
+    "role": "SPS",
+    "title": "2027 Planning",
+    "text": "A weekly SPS rhythm turns the morning block back into steady hours after seven quiet weeks in Toggl."
+   },
+   {
+    "role": "Speaking",
+    "title": "SALT Advisory Team info meeting",
+    "text": "Thursday at 4:30 is a low-cost way to stay connected to SALT for 2027."
+   }
+  ],
+  "projectCards": [
+   {
+    "role": "SPS",
+    "level": "High",
+    "why": "Status: stalled. No SPS time in Toggl since the week of Oct 12, and Storyteller 101's drop-dead date is end of 2026. Today's move: finish the 2027 schedule and goals task and put a dated Storyteller 101 b-roll and edit plan inside it.",
+    "best": "Morning block 5:30-7:15 AM: write the 2027 goals and weekly rhythm, then list the Storyteller 101 b-roll shots and edit order needed before Dec 31.",
+    "watch": "project_status.md still lists Module 5 as next while projects.md says the main teaching is filmed. Worth updating project_status.md."
+   },
+   {
+    "role": "Seacoast",
+    "level": "Critical",
+    "why": "NYE Service V1 is due today and isn't in Things.",
+    "best": "Start it after the circuit, then give it 11:30 to 3:30 after Ameriprise.",
+    "watch": "Dream Team Celebration Wed 6:30-8:30 PM takes family time and a Teaching night. Staff Recording Thu 9-11 AM."
+   },
+   {
+    "role": "Teaching",
+    "level": "Critical",
+    "why": "Four items overdue: Blog Post #7 and Web Planning grades (Nov 27), Week 15 intro (Nov 29), Week 7 announcement (Nov 30).",
+    "best": "Tonight: both grades, then film Week 7 and the Week 15 intro in one setup.",
+    "watch": "Friday, Dec 4: Assignments 6-1 and 6-2, Blog Post #8, Website Evaluation #2, Discussion 6 grades, plus the Jenna Johnson outreach."
+   },
+   {
+    "role": "Freelance",
+    "level": "Medium",
+    "why": "American Integrity: in Today: EDIT 24 Rebecca Rogers, EDIT 26 TJ Smith, EDIT 27 Wayne Dennis, EDIT 28 Zach Smith. This week: EDIT 20th 10 - Danielle DeGain & Donna Gonzalez (due Dec 2).",
+    "best": "Thursday evening is the Freelance slot, but EDIT 20th 10 is due tomorrow, so check where it stands today.",
+    "watch": "EDIT 20th 11 - Steve Biggs follows on Dec 9."
+   },
+   {
+    "role": "Personal",
+    "level": "Low",
+    "why": "Ameriprise meeting at 10:30 and Zelda's violin at 3:45.",
+    "best": "Bring the Open Trump Accounts question to the Ameriprise meeting.",
+    "watch": "Hanahan Christmas tree lighting Fri 5 PM and Titus' party Sat 2 PM."
+   }
+  ]
+ },
+ "reading": {
+  "devotional": {
+   "series": "My Utmost for His Highest",
+   "date": "Dec 1",
+   "title": "THE LAW AND THE GOSPEL",
+   "reference": "James 2:10",
+   "summary": [
+    "The moral law never bends to our weakness, and seeing that drives us to the Cross, the only way to be right with God.",
+    "God never coerces obedience, but when we choose to obey, He brings all His power to help us."
+   ],
+   "fullText": [
+    "“Whoever shall keep the whole law, and yet stumble in one point, he is guilty of all.”",
+    "The moral law does not consider our weaknesses as human beings; in fact, it does not take into account our heredity or infirmities. It simply demands that we be absolutely moral. The moral law never changes, either for the highest of society or for the weakest in the world. It is enduring and eternally the same. The moral law, ordained by God, does not make itself weak to the weak by excusing our shortcomings. It remains absolute for all time and eternity. If we are not aware of this, it is because we are less than alive. Once we do realize it, our life immediately becomes a fatal tragedy. “I was alive once without the law, but when the commandment came, sin revived and I died” (Romans 7:9). The moment we realize this, the Spirit of God convicts us of sin. Until a person gets there and sees that there is no hope, the Cross of Christ remains absurd to him. Conviction of sin always brings a fearful, confining sense of the law. It makes a person hopeless— “. . . sold under sin” (Romans 7:14). I, a guilty sinner, can never work to get right with God—it is impossible. There is only one way by which I can get right with God, and that is through the death of Jesus Christ. I must get rid of the underlying idea that I can ever be right with God because of my obedience. Who of us could ever obey God to absolute perfection!",
+    "We only begin to realize the power of the moral law once we see that it comes with a condition and a promise. But God never coerces us. Sometimes we wish He would make us be obedient, and at other times we wish He would leave us alone. Whenever God’s will is in complete control, He removes all pressure. And when we deliberately choose to obey Him, He will reach to the remotest star and to the ends of the earth to assist us with all of His almighty power."
+   ]
   },
-  "week": {
-    "rangeLabel": "Week of Nov 30 - Dec 6",
-    "focus": [
-      {
-        "role": "Seacoast",
-        "title": "NYE Service V1",
-        "text": "Due tomorrow with no Things task behind it.",
-        "when": "Dec 1",
-        "overdue": false
-      },
-      {
-        "role": "Teaching",
-        "title": "Film the Week 7 announcement video",
-        "text": "Due today.",
-        "when": "Today",
-        "overdue": false
-      },
-      {
-        "role": "Teaching",
-        "title": "Clear the overdue Teaching items",
-        "text": "Two grades (Nov 27), Discussion 6 reply and Week 15 intro (Nov 29).",
-        "when": "Nov 27",
-        "overdue": true
-      },
-      {
-        "role": "SPS",
-        "title": "Set the 2027 SPS schedule and goals",
-        "text": "Restarts SPS after six weeks with no logged time.",
-        "when": "Today",
-        "overdue": false
-      },
-      {
-        "role": "Freelance",
-        "title": "EDIT 20th 10 - Danielle DeGain & Donna Gonzalez",
-        "text": "Next American Integrity 20th anniversary edit.",
-        "when": "Dec 2",
-        "overdue": false
-      },
-      {
-        "role": "Teaching",
-        "title": "Dec 4 grading wave",
-        "text": "Assignments 6-1 and 6-2, Blog Post #8, Website Evaluation #2, Discussion 6.",
-        "when": "Dec 4",
-        "overdue": false
-      }
-    ],
-    "overdue": [
-      {
-        "title": "GRADE Blog Post #7",
-        "role": "Teaching",
-        "due": "Nov 27"
-      },
-      {
-        "title": "GRADE Web Planning Exercise",
-        "role": "Teaching",
-        "due": "Nov 27"
-      },
-      {
-        "title": "RESPOND to Discussion 6 Remaining Accurate",
-        "role": "Teaching",
-        "due": "Nov 29"
-      },
-      {
-        "title": "RECORD Week 15 Intro video",
-        "role": "Teaching",
-        "due": "Nov 29"
-      }
-    ],
-    "projects": [
-      {
-        "role": "Seacoast",
-        "area": "Seacoast",
-        "roleEvaluation": "Back from the holiday with NYE Service V1 due tomorrow and no Things task for it.",
-        "blocks": [
-          {
-            "label": "Active projects",
-            "lines": [
-              "2026-27 Campus Coverage",
-              "Seacoast Missions Storyteller Project (b-roll and edit)",
-              "Seacoast Filming Best Practices (b-roll and edit)",
-              "Seacoast at Home - Weekend After Christmas (edit next)",
-              "Seacoast Story Database (pitch stage)"
-            ]
-          },
-          {
-            "label": "This week",
-            "lines": [
-              "Mon Nov 30: Weekend Debrief 9 AM, Film Team Weekly 10:30 AM",
-              "Tue Dec 1: NYE Service V1 due",
-              "Wed Dec 2: Dream Team Celebration 6:30 PM",
-              "Thu Dec 3: December Staff Recording 9 AM, AI Training noon"
-            ]
-          },
-          {
-            "label": "This month",
-            "lines": [
-              "Q3 Quarterly Ops Call Dec 9 (unflagged)",
-              "Christmas Dress Rehearsal Dec 15 (unflagged)",
-              "Half day Dec 17, offices closed Dec 24 - Jan 1"
-            ]
-          },
-          {
-            "label": "Suggestions",
-            "lines": [
-              "Add a Things task for NYE Service V1 and give it today's workday.",
-              "Run 'flag my invites' for the 10 open invites."
-            ]
-          }
-        ]
-      },
-      {
-        "role": "Teaching",
-        "area": "Teaching",
-        "roleEvaluation": "Behind: four items overdue and only 2.0h logged last week against about 4h.",
-        "blocks": [
-          {
-            "label": "Active projects",
-            "lines": [
-              "COMM 335 (CSU)",
-              "CM 1110 (Moody)",
-              "GSU 1120 (Moody)",
-              "COM 260 Video Production (CSU, Spring)"
-            ]
-          },
-          {
-            "label": "This week",
-            "lines": [
-              "Overdue: GRADE Blog Post #7, Web Planning Exercise (Nov 27); RESPOND to Discussion 6, RECORD Week 15 Intro (Nov 29)",
-              "Mon Nov 30: FILM Week 7 Announcement Video, RECORD video announcement",
-              "Fri Dec 4: GRADE Assignment 6-1, 6-2, Blog Post #8, Website Evaluation #2, Discussion 6; reach out to Jenna Johnson",
-              "Sun Dec 6: RESPOND to Discussion 7"
-            ]
-          },
-          {
-            "label": "This month",
-            "lines": [
-              "Dec 7: FILM Week 8 Announcement Video",
-              "Dec 11: Outline lectures, GRADE Discussion 7, Assignment 7-1, Blog Post #9, Website Design (final)",
-              "Dec 13: RESPOND to Discussion 8",
-              "Dec 16: GRADE Discussion 8, Assignment 8-1 Final Webpost",
-              "Dec 29: Build intro class deck"
-            ]
-          },
-          {
-            "label": "Suggestions",
-            "lines": [
-              "Film Week 7 and post the Discussion 6 reply tonight.",
-              "Grade the two Nov 27 items on Tuesday's Teaching night."
-            ]
-          }
-        ]
-      },
-      {
-        "role": "Freelance",
-        "area": "Freelance",
-        "roleEvaluation": "Steady: 7.2h of ACEP last week, above the rough 2-4h band, and it stayed out of the SPS mornings.",
-        "blocks": [
-          {
-            "label": "Active projects",
-            "lines": [
-              "American Integrity (ACEP), 20th anniversary edits",
-              "Bread of Life (ACEP)",
-              "Awaken Church Story (ACEP)",
-              "Walters Marriage Training (pitched)"
-            ]
-          },
-          {
-            "label": "This week",
-            "lines": [
-              "In Today: EDIT 26 TJ Smith, EDIT 27 Wayne Dennis",
-              "Wed Dec 2: EDIT 20th 10 - Danielle DeGain & Donna Gonzalez"
-            ]
-          },
-          {
-            "label": "This month",
-            "lines": [
-              "Dec 9: EDIT 20th 11 - Steve Biggs",
-              "Dec 14: EDIT 20th 12 - Dennis Gagnon",
-              "Dec 16: EDIT 20th 13 - Donna Ritchie",
-              "Dec 23: EDIT 20th 14 - Toni Logan",
-              "Dec 28: EDIT 20th 15 - Abby Curry"
-            ]
-          },
-          {
-            "label": "Suggestions",
-            "lines": [
-              "Keep ACEP edits on Monday and Thursday evenings.",
-              "Six 20th anniversary edits land before Christmas break, so plan one a week."
-            ]
-          }
-        ]
-      },
-      {
-        "role": "SPS",
-        "area": "Smartphone Storytellers",
-        "roleEvaluation": "Stalled: no logged SPS time since the week of Oct 12. Today's 2027 planning task in the 5:30 block is the restart.",
-        "blocks": [
-          {
-            "label": "Active projects",
-            "lines": [
-              "Storyteller 101 (main teaching filmed, b-roll and edit next)",
-              "2027 Planning",
-              "Product Launch, 7 products (on hold until Storyteller 101 launches)"
-            ]
-          },
-          {
-            "label": "This week",
-            "lines": [
-              "Open: Revisit Smartphone Storytellers schedule and goals for next year"
-            ]
-          },
-          {
-            "label": "Open (no deadline)",
-            "lines": [
-              "Module 6 Case Study landscape shoot (deferred)",
-              "Settings and capture cheat sheets (on hold)"
-            ]
-          },
-          {
-            "label": "Suggestions",
-            "lines": [
-              "Set 2027 goals and a weekly SPS rhythm in this morning's 5:30 block.",
-              "Update project_status.md: it still shows Module 5 as next."
-            ]
-          }
-        ]
-      },
-      {
-        "role": "Speaking",
-        "area": "Speaking",
-        "roleEvaluation": "Quiet since SALT, with two conversations due Dec 14 and an advisory call Dec 3.",
-        "blocks": [
-          {
-            "label": "Active projects",
-            "lines": [
-              "FILO",
-              "Church Production Article",
-              "SALT Meetup Call"
-            ]
-          },
-          {
-            "label": "This week",
-            "lines": [
-              "Thu Dec 3: SALT Advisory Team Info Meeting - Option #3, 4:30 PM"
-            ]
-          },
-          {
-            "label": "This month",
-            "lines": [
-              "Dec 14: START CONVERSATION with Taylor",
-              "Dec 14: START CONVERSATION with Chris"
-            ]
-          },
-          {
-            "label": "Suggestions",
-            "lines": [
-              "Pull quotes from the Paul Dowler interview for the Church Production Article."
-            ]
-          }
-        ]
-      },
-      {
-        "role": "Personal",
-        "area": "Personal",
-        "roleEvaluation": "Family time held over Thanksgiving. Training and food logging restart today.",
-        "blocks": [
-          {
-            "label": "Active projects",
-            "lines": [
-              "Guitar (Modules 0-2)",
-              "Smart Home Automation (on hold)"
-            ]
-          },
-          {
-            "label": "This week",
-            "lines": [
-              "Tue Dec 1: Ameriprise meeting 10:30 AM, Zelda's violin 3:45 PM",
-              "Fri Dec 4: Hanahan Christmas tree lighting 5 PM",
-              "Sat Dec 5: Titus' birthday party 2 PM",
-              "Workouts: Mon Chest & Biceps, Tue circuit, Wed Back & Triceps, Thu circuit, Fri Legs & Shoulders"
-            ]
-          },
-          {
-            "label": "This month",
-            "lines": [
-              "Zelda Orchestra Concert Dec 10 (unflagged)",
-              "Christmas Break Dec 18 - Jan 5"
-            ]
-          },
-          {
-            "label": "Suggestions",
-            "lines": [
-              "Chest & Biceps at 8 today.",
-              "Log food daily again, starting with breakfast.",
-              "Open Trump Accounts is in Today with no area."
-            ]
-          }
-        ]
-      },
-      {
-        "role": "Personal",
-        "area": "Maintenance",
-        "roleEvaluation": "Next up: A/C filters on Jan 26, 2027.",
-        "blocks": [
-          {
-            "label": "Coming up",
-            "lines": [
-              "A/C filters, Jan 26, 2027",
-              "HVAC maintenance, Apr 26, 2027",
-              "Highlander oil change, May 23, 2027 (or 120,077 mi, whichever first)"
-            ]
-          }
-        ]
-      }
-    ],
-    "calendar": [
-      {
-        "kicker": "This week",
-        "title": "Week of Nov 30",
-        "rows": [
-          {
-            "day": "Mon 11/30",
-            "time": "9:00 AM",
-            "title": "Weekend Debrief Call",
-            "fyi": false,
-            "date": "2026-11-30",
-            "start": "09:00",
-            "end": "09:30"
-          },
-          {
-            "day": "",
-            "time": "10:30 AM",
-            "title": "Film Team Weekly",
-            "fyi": false,
-            "date": "2026-11-30",
-            "start": "10:30",
-            "end": "11:00"
-          },
-          {
-            "day": "Tue 12/1",
-            "time": "All day",
-            "title": "NYE Service V1 due",
-            "fyi": false,
-            "date": "2026-12-01"
-          },
-          {
-            "day": "",
-            "time": "All day",
-            "title": "Check for Books",
-            "fyi": false,
-            "date": "2026-12-01"
-          },
-          {
-            "day": "",
-            "time": "10:30 AM",
-            "title": "Ameriprise meeting with Richard Young Jr",
-            "fyi": false,
-            "date": "2026-12-01",
-            "start": "10:30",
-            "end": "11:30"
-          },
-          {
-            "day": "",
-            "time": "3:45 PM",
-            "title": "Zelda's Violin Lesson",
-            "fyi": false,
-            "date": "2026-12-01",
-            "start": "15:45",
-            "end": "16:15"
-          },
-          {
-            "day": "Wed 12/2",
-            "time": "12:00 PM",
-            "title": "Book Club: Mac Lake's Leading Others",
-            "fyi": false,
-            "date": "2026-12-02",
-            "start": "12:00",
-            "end": "13:00"
-          },
-          {
-            "day": "",
-            "time": "12:00 PM",
-            "title": "Creative Lunch",
-            "fyi": false,
-            "date": "2026-12-02",
-            "start": "12:00",
-            "end": "13:00"
-          },
-          {
-            "day": "",
-            "time": "6:30 PM",
-            "title": "Dream Team Celebration",
-            "fyi": false,
-            "date": "2026-12-02",
-            "start": "18:30",
-            "end": "20:30"
-          },
-          {
-            "day": "Thu 12/3",
-            "time": "9:00 AM",
-            "title": "December Staff Recording (PJS and PLS)",
-            "fyi": false,
-            "date": "2026-12-03",
-            "start": "09:00",
-            "end": "11:00"
-          },
-          {
-            "day": "",
-            "time": "12:00 PM",
-            "title": "AI Training Session 2: Using AI Wisely in Ministry",
-            "fyi": false,
-            "date": "2026-12-03",
-            "start": "12:00",
-            "end": "13:00"
-          },
-          {
-            "day": "",
-            "time": "4:30 PM",
-            "title": "SALT Advisory Team Info Meeting - Option #3",
-            "fyi": false,
-            "date": "2026-12-03",
-            "start": "16:30",
-            "end": "17:00"
-          },
-          {
-            "day": "Fri 12/4",
-            "time": "5:00 PM",
-            "title": "Hanahan Christmas tree, lighting, and vendor market",
-            "fyi": false,
-            "date": "2026-12-04",
-            "start": "17:00",
-            "end": "20:30"
-          },
-          {
-            "day": "Sat 12/5",
-            "time": "2:00 PM",
-            "title": "Hold for Titus' birthday party",
-            "fyi": false,
-            "date": "2026-12-05",
-            "start": "14:00",
-            "end": "16:00"
-          }
-        ]
-      },
-      {
-        "kicker": "Next 30 days",
-        "title": "Week of Dec 7",
-        "rows": [
-          {
-            "day": "Mon 12/7",
-            "time": "9:00 AM",
-            "title": "Weekend Debrief Call",
-            "fyi": false,
-            "date": "2026-12-07",
-            "start": "09:00",
-            "end": "09:30"
-          },
-          {
-            "day": "",
-            "time": "10:30 AM",
-            "title": "Film Team Weekly",
-            "fyi": false,
-            "date": "2026-12-07",
-            "start": "10:30",
-            "end": "11:00"
-          },
-          {
-            "day": "",
-            "time": "2:30 PM",
-            "title": "TBD: Luke / Adam Coffee",
-            "fyi": false,
-            "date": "2026-12-07",
-            "start": "14:30",
-            "end": "15:15"
-          },
-          {
-            "day": "Tue 12/8",
-            "time": "12:00 PM",
-            "title": "Margaret & Creative: The Trilogy",
-            "fyi": false,
-            "date": "2026-12-08",
-            "start": "12:00",
-            "end": "13:00"
-          },
-          {
-            "day": "",
-            "time": "3:45 PM",
-            "title": "Zelda's Violin Lesson",
-            "fyi": false,
-            "date": "2026-12-08",
-            "start": "15:45",
-            "end": "16:15"
-          },
-          {
-            "day": "Wed 12/9",
-            "time": "12:00 PM",
-            "title": "Book Club: Mac Lake's Leading Others",
-            "fyi": false,
-            "date": "2026-12-09",
-            "start": "12:00",
-            "end": "13:00"
-          },
-          {
-            "day": "",
-            "time": "12:00 PM",
-            "title": "Creative Lunch",
-            "fyi": false,
-            "date": "2026-12-09",
-            "start": "12:00",
-            "end": "13:00"
-          },
-          {
-            "day": "",
-            "time": "1:00 PM",
-            "title": "Q3 Quarterly Ops Call",
-            "fyi": false,
-            "date": "2026-12-09",
-            "start": "13:00",
-            "end": "14:00"
-          },
-          {
-            "day": "",
-            "time": "6:30 PM",
-            "title": "MDWK",
-            "fyi": false,
-            "date": "2026-12-09",
-            "start": "18:30",
-            "end": "20:30"
-          },
-          {
-            "day": "Thu 12/10",
-            "time": "9:00 AM",
-            "title": "Adam Coaching",
-            "fyi": false,
-            "date": "2026-12-10",
-            "start": "09:00",
-            "end": "10:00"
-          },
-          {
-            "day": "",
-            "time": "6:00 PM",
-            "title": "Hanahan Business Mixer",
-            "fyi": false,
-            "date": "2026-12-10",
-            "start": "18:00",
-            "end": "20:00"
-          },
-          {
-            "day": "",
-            "time": "6:15 PM",
-            "title": "Zelda Orchestra Concert",
-            "fyi": false,
-            "date": "2026-12-10",
-            "start": "18:15",
-            "end": "19:15"
-          },
-          {
-            "day": "",
-            "time": "7:30 PM",
-            "title": "The Game Awards 2026",
-            "fyi": false,
-            "date": "2026-12-10",
-            "start": "19:30",
-            "end": "23:00"
-          }
-        ]
-      },
-      {
-        "kicker": "Next 30 days",
-        "title": "Week of Dec 14",
-        "rows": [
-          {
-            "day": "Mon 12/14",
-            "time": "9:00 AM",
-            "title": "Weekend Debrief Call",
-            "fyi": false,
-            "date": "2026-12-14",
-            "start": "09:00",
-            "end": "09:30"
-          },
-          {
-            "day": "",
-            "time": "10:30 AM",
-            "title": "Film Team Weekly",
-            "fyi": false,
-            "date": "2026-12-14",
-            "start": "10:30",
-            "end": "11:00"
-          },
-          {
-            "day": "",
-            "time": "11:00 AM",
-            "title": "Weekend Experience Videos",
-            "fyi": false,
-            "date": "2026-12-14",
-            "start": "11:00",
-            "end": "11:30"
-          },
-          {
-            "day": "Tue 12/15",
-            "time": "12:00 PM",
-            "title": "AI Training Session 2a: Optional AI Q&A",
-            "fyi": false,
-            "date": "2026-12-15",
-            "start": "12:00",
-            "end": "13:00"
-          },
-          {
-            "day": "",
-            "time": "2:00 PM",
-            "title": "Christmas Dress Rehearsal",
-            "fyi": false,
-            "date": "2026-12-15",
-            "start": "14:00",
-            "end": "15:30"
-          },
-          {
-            "day": "",
-            "time": "3:45 PM",
-            "title": "Zelda's Violin Lesson",
-            "fyi": false,
-            "date": "2026-12-15",
-            "start": "15:45",
-            "end": "16:15"
-          },
-          {
-            "day": "Wed 12/16",
-            "time": "12:00 PM",
-            "title": "Book Club: Mac Lake's Leading Others",
-            "fyi": false,
-            "date": "2026-12-16",
-            "start": "12:00",
-            "end": "13:00"
-          },
-          {
-            "day": "",
-            "time": "12:00 PM",
-            "title": "Creative Lunch",
-            "fyi": false,
-            "date": "2026-12-16",
-            "start": "12:00",
-            "end": "13:00"
-          },
-          {
-            "day": "",
-            "time": "1:00 PM",
-            "title": "Margaret & Creative: The Trilogy",
-            "fyi": false,
-            "date": "2026-12-16",
-            "start": "13:00",
-            "end": "14:00"
-          },
-          {
-            "day": "",
-            "time": "6:30 PM",
-            "title": "MDWK",
-            "fyi": false,
-            "date": "2026-12-16",
-            "start": "18:30",
-            "end": "20:30"
-          },
-          {
-            "day": "Thu 12/17",
-            "time": "All day",
-            "title": "1/2 Day",
-            "fyi": false,
-            "date": "2026-12-17"
-          },
-          {
-            "day": "",
-            "time": "All day",
-            "title": "Megan Keller, birthday",
-            "fyi": false,
-            "date": "2026-12-17"
-          },
-          {
-            "day": "",
-            "time": "9:00 AM",
-            "title": "Adam Coaching",
-            "fyi": false,
-            "date": "2026-12-17",
-            "start": "09:00",
-            "end": "10:00"
-          },
-          {
-            "day": "",
-            "time": "11:00 AM",
-            "title": "Moody President's Christmas Mingle",
-            "fyi": false,
-            "date": "2026-12-17",
-            "start": "11:00",
-            "end": "13:00"
-          },
-          {
-            "day": "",
-            "time": "6:00 PM",
-            "title": "Avengers: Doomsday",
-            "fyi": false,
-            "date": "2026-12-17",
-            "start": "18:00",
-            "end": "21:00"
-          },
-          {
-            "day": "Fri 12/18",
-            "time": "All day",
-            "title": "Christmas Break begins (through Jan 5)",
-            "fyi": false,
-            "date": "2026-12-18"
-          }
-        ]
-      },
-      {
-        "kicker": "Next 30 days",
-        "title": "Week of Dec 21",
-        "rows": [
-          {
-            "day": "Mon 12/21",
-            "time": "9:00 AM",
-            "title": "Weekend Debrief Call",
-            "fyi": false,
-            "date": "2026-12-21",
-            "start": "09:00",
-            "end": "09:30"
-          },
-          {
-            "day": "",
-            "time": "10:30 AM",
-            "title": "Film Team Weekly",
-            "fyi": false,
-            "date": "2026-12-21",
-            "start": "10:30",
-            "end": "11:00"
-          },
-          {
-            "day": "Tue 12/22",
-            "time": "3:45 PM",
-            "title": "Zelda's Violin Lesson",
-            "fyi": false,
-            "date": "2026-12-22",
-            "start": "15:45",
-            "end": "16:15"
-          },
-          {
-            "day": "Wed 12/23",
-            "time": "6:30 PM",
-            "title": "MDWK",
-            "fyi": false,
-            "date": "2026-12-23",
-            "start": "18:30",
-            "end": "20:30"
-          },
-          {
-            "day": "Thu 12/24",
-            "time": "All day",
-            "title": "Seacoast Offices Closed (through Jan 1)",
-            "fyi": false,
-            "date": "2026-12-24"
-          }
-        ]
-      },
-      {
-        "kicker": "Next 30 days",
-        "title": "Week of Dec 28",
-        "rows": [
-          {
-            "day": "Mon 12/28",
-            "time": "9:00 AM",
-            "title": "Weekend Debrief Call",
-            "fyi": false,
-            "date": "2026-12-28",
-            "start": "09:00",
-            "end": "09:30"
-          },
-          {
-            "day": "",
-            "time": "10:30 AM",
-            "title": "Film Team Weekly",
-            "fyi": false,
-            "date": "2026-12-28",
-            "start": "10:30",
-            "end": "11:00"
-          },
-          {
-            "day": "Tue 12/29",
-            "time": "3:45 PM",
-            "title": "Zelda's Violin Lesson",
-            "fyi": false,
-            "date": "2026-12-29",
-            "start": "15:45",
-            "end": "16:15"
-          },
-          {
-            "day": "Wed 12/30",
-            "time": "6:30 PM",
-            "title": "MDWK",
-            "fyi": false,
-            "date": "2026-12-30",
-            "start": "18:30",
-            "end": "20:30"
-          }
-        ]
-      }
-    ],
-    "calendarNote": "30-day calendar from this morning's 3:00 AM weekly-data refresh on the Mac. The cloud-side refresh can't drive Things or Calendar, so the Mac's copy was used."
+  "prayer": [
+   "Samuel - Clear communication and rambling",
+   "Hope - Communicating how she feels to others",
+   "Micah Kongkousonh’s family",
+   "Natalie and Conflict Resolution + Long Distance Relationship",
+   "Lois and asking questions in relationships",
+   "Phillip - Reconciliation with his Sisters",
+   "Eliana Gale - Dropped Class",
+   "Josie - Brother’s Faith, workplace relationship",
+   "Joseph - Rejection and a busy semester",
+   "Jirah",
+   "Moondog",
+   "Stephanie Lippi\nCALENDAR EVENTS:\nCheck for Books (Calendar)\n    Tuesday, December 1, 2026\nNYE Service V1 due (Calendar)\n    Tuesday, December 1, 2026\nAmeriprise meeting with Richard Young Jr (Calendar)\n    location: Young & Associates - Ameriprise Financial Office\n    Tuesday, December 1, 2026 at 10:30 - 11:30\nZelda’s Violin Lesson (Calendar)\n    location: 358 Camelot Dr.\n    Goose Creek\n    Tuesday, December 1, 2026 at 15:45 - 16:15\nCollab over Coffee hosted by MCL and JW (Calendar)\n    location: MTP - Staff Lounge \n    Wednesday, December 2, 2026 at 09:30 - 10:30\nBook Club: Mac Lake's Leading Others (Calendar)\n    location: Microsoft Teams Meeting\n    Wednesday, December 2, 2026 at 12:00 - 13:00\nCreative Lunch (Calendar)\n    location: Microsoft Teams Meeting\n    Wednesday, December 2, 2026 at 12:00 - 13:00\nDream Team Celebration (Calendar)\n    location: Campus specific\n    Wednesday, December 2, 2026 at 18:30 - 20:30\nDecember Staff Recording (PJS and PLS) (Calendar)\n    location: Breezeway\n    Thursday, December 3, 2026 at 09:00 - 11:00\nAI Training Session 2: Using AI Wisely in Ministry (Calendar)\n    location: Microsoft Teams\n    Thursday, December 3, 2026 at 12:00 - 13:00\nSALT Advisory Team Info Meeting - Option #3 (Calendar)\n    location: https://orangethreadlive.zoom.us/j/82566771163?pwd=26NVyofpIbH3tjs9YXSQWruUOfbde4.1\n    Thursday, December 3, 2026 at 16:30 - 17:00\nHanahan Christmas tree, lighting, and vendor market (Calendar)\n    location: Hanahan Amphitheater\n    3100 Mabeline Rd, Hanahan, SC  29410, United States\n    Friday, December 4, 2026 at 17:00 - 20:30\nHold for Titus’ birthday party (Calendar)\n    Saturday, December 5, 2026 at 14:00 - 16:00\nMaria - PTO (Calendar)\n    Monday, December 7, 2026\nWeekend Debrief Call (Calendar)\n    location: Microsoft Teams Meeting\n    Monday, December 7, 2026 at 09:00 - 09:30\nFilm Team Weekly (Calendar)\n    location: Microsoft Teams Meeting\n    Monday, December 7, 2026 at 10:30 - 11:00\nTBD: Luke / Adam Coffee (Calendar)\n    Monday, December 7, 2026 at 14:30 - 15:15\nMargaret & Creative: The Trilogy (Calendar)\n    location: 713 - Operations Meeting Room\n    Tuesday, December 8, 2026 at 12:00 - 13:00\nZelda’s Violin Lesson (Calendar)\n    location: 358 Camelot Dr.\n    Goose Creek\n    Tuesday, December 8, 2026 at 15:45 - 16:15"
+  ],
+  "creative": {
+   "date": "Dec 1",
+   "title": "",
+   "summary": "",
+   "paragraphs": [
+    "In 1991, Brian G. Dyson, the former CEO of Coca-Cola, gave what has become known as one of the most memorable commencement speeches ever recorded. He said, “Imagine life as a game in which you are juggling some five balls in the air. You name them—work, family, health, friends, and spirit—and you’re keeping all of these in the air. You will soon understand that work is a rubber ball. If you drop it, it will bounce back. But the other four balls—family, health, friends, and spirit—are made of glass. If you drop one of these, they will be irrevocably scuffed, marked, nicked, damaged, or even shattered. They will never be the same. You must understand that and strive for balance in your life.”",
+    "There are some things in life that are incredibly pliable. If you make a mistake and lose a client, you can likely find another one. If you produce work that is subpar, you’ll likely get another chance at it tomorrow. However, there are some things that are not quite so resilient. Relationships, your health, your friendships, your spiritual life: these are all much more fragile and must be handled with care. If you neglect them for too long—drop them—they may shatter.",
+    "You must know which things in your life are pliable and which are irreparably fragile.",
+    "Handle the fragile elements of your life with care. To be prolific, brilliant, and healthy, ensure that you are not neglecting them for the sake of your work."
+   ],
+   "question": "What are the fragile elements of your life? What do you do to ensure they are protected?"
   }
+ },
+ "fitness": {
+  "eyebrow": "Tuesday · Off Day Circuit",
+  "stats": [
+   {
+    "value": "227.4",
+    "label": "lb, Nov 12 weigh-in"
+   },
+   {
+    "value": "7.3",
+    "label": "avg sleep h, 6 nights"
+   },
+   {
+    "value": "4,540",
+    "label": "avg steps, Nov 25-30"
+   },
+   {
+    "value": "68",
+    "label": "RHR yesterday"
+   }
+  ],
+  "progress": [
+   {
+    "label": "Weight",
+    "text": "Last weigh-in 227.4 lb on Nov 12, none since, so there's no weekly average or trend. Sustainable loss at that weight is 1.1 to 2.3 lb a week."
+   },
+   {
+    "label": "Nutrition",
+    "text": "MyFitnessPal has only yesterday's breakfast (285 kcal, 16g protein) since Nov 21, so there are no 7-day averages."
+   },
+   {
+    "label": "Strength",
+    "text": "No sessions logged since Nov 13; yesterday's Chest & Biceps isn't in the strength log. Row holds at 90 lb, Dumbbell Bench at 45 lb. Close Grip Bench was marked struggled Nov 13. Legs and shoulders last logged Oct 9."
+   },
+   {
+    "label": "Recovery",
+    "text": "7.3h average over 6 nights, but the last two were short: 5.8h (Nov 29) and 5.1h (Nov 30); last night isn't recorded yet. Yesterday's RHR 68 and HRV 43 are within range, so recovery is normal."
+   },
+   {
+    "label": "Activity",
+    "text": "Steps averaged 4,540 Nov 25-30. Yesterday: a 30-minute outdoor walk (1.35 mi) and 5,676 steps."
+   }
+  ],
+  "closing": "Two short nights in a row, so aim for bed by 10:30 tonight. Do the 15-minute circuit, and log every meal today so the week has real numbers.",
+  "goals": [
+   {
+    "name": "Strength sessions",
+    "done": 0,
+    "total": 3
+   },
+   {
+    "name": "Off Day circuits",
+    "done": 0,
+    "total": 2
+   },
+   {
+    "name": "Walks (2 mi)",
+    "done": 0,
+    "total": 3
+   },
+   {
+    "name": "Protein days (180g+)",
+    "done": 0,
+    "total": 5
+   },
+   {
+    "name": "Sleep (7h+)",
+    "done": 0,
+    "total": 5
+   }
+  ],
+  "goalsNote": "Monday's walk was 1.35 mi, under the 2 mi mark, and no strength session is logged yet. Six days left: today's circuit, Back & Triceps Wednesday, Legs & Shoulders Friday. Day 1 can be made up Saturday.",
+  "workout": {
+   "label": "Today's workout · Tuesday",
+   "title": "Off Day Circuit",
+   "date": "2026-12-01",
+   "lines": [
+    "15 reps x 3 sets each, about 10-15 min at home",
+    "Squats (bodyweight), Sit-ups, Kettlebell swings, Calf raises",
+    "Stretch goal: +5 reps to hit 50 total on an exercise",
+    "Workout window clear, 8-9 AM. Finish early to get to the 10:30 Ameriprise meeting."
+   ]
+  },
+  "workoutDays": [
+   {
+    "date": "2026-12-02",
+    "title": "Back & Triceps",
+    "lines": [
+     "Back, pick 3: wide grip, reverse close grip or V-bar lat pulldowns, bent over rows, dumbbell pullovers, one arm rows",
+     "Triceps, pick 3: behind the head dumbbell press, close grip barbell press, tricep dips, pressdowns, skull crushers, reverse grip bench"
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "title": "Off Day Circuit",
+    "lines": [
+     "15 reps x 3 sets each, about 10-15 min at home",
+     "Squats (bodyweight), Sit-ups, Kettlebell swings, Calf raises",
+     "Stretch goal: +5 reps to hit 50 total on an exercise"
+    ]
+   },
+   {
+    "date": "2026-12-04",
+    "title": "Legs & Shoulders",
+    "lines": [
+     "Legs: leg extensions, leg press (rotate foot position), stiff leg deadlifts",
+     "Shoulders, pick 3: front raises, side laterals, dumbbell upright rows, shrugs, dumbbell press"
+    ]
+   },
+   {
+    "date": "2026-12-05",
+    "title": "Rest day",
+    "lines": [
+     "No workout scheduled."
+    ]
+   },
+   {
+    "date": "2026-12-06",
+    "title": "Rest day",
+    "lines": [
+     "No workout scheduled."
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "title": "Chest & Biceps",
+    "lines": [
+     "Chest, pick 3: flat or incline barbell bench, flat or incline dumbbell bench, flat or incline dumbbell flys",
+     "Biceps, pick 3: alternate arm curls, incline hammer curls, EZ bar curls, barbell curls, concentration curls",
+     "Optional: pushups to failure before and after chest"
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "title": "Off Day Circuit",
+    "lines": [
+     "15 reps x 3 sets each, about 10-15 min at home",
+     "Squats (bodyweight), Sit-ups, Kettlebell swings, Calf raises",
+     "Stretch goal: +5 reps to hit 50 total on an exercise"
+    ]
+   }
+  ],
+  "split": [
+   {
+    "day": "Mon",
+    "what": "Chest & Biceps"
+   },
+   {
+    "day": "Tue",
+    "what": "Off Day Circuit"
+   },
+   {
+    "day": "Wed",
+    "what": "Back & Triceps"
+   },
+   {
+    "day": "Thu",
+    "what": "Off Day Circuit"
+   },
+   {
+    "day": "Fri",
+    "what": "Legs & Shoulders"
+   },
+   {
+    "day": "Sat",
+    "what": "Rest"
+   },
+   {
+    "day": "Sun",
+    "what": "Rest"
+   }
+  ],
+  "splitNote": "Evan's Workout Plan. Pick 3 from each section and rotate the picks.",
+  "strengthNotes": [
+   "Last logged session Nov 13 (Back & Triceps): Row 90 lb x 10, Lat Pulldown up to 70 lb, Tricep Pushdown up to 75 lb.",
+   "Close Grip Bench Press at 75 lb was marked struggled (7 reps on the last set). Hold the weight Wednesday.",
+   "Legs and shoulders (Leg Press, Stiff Leg Deadlift) last logged Oct 9, so Friday's Day 3 matters most this week."
+  ],
+  "macroTargets": {
+   "cal": 2308,
+   "protein": 200,
+   "carbs": 215,
+   "fat": 72
+  },
+  "macroNote": "Off Day Circuit, about 15 min at home. Two meals overlap time away (Ameriprise meeting and Zelda's violin lesson), so pack Snack 1 and Snack 2.",
+  "meals": [
+   {
+    "slot": "Morning Coffee",
+    "what": "1/2 serving collagen protein in coffee",
+    "cal": 18,
+    "protein": 4,
+    "carbs": 0,
+    "fat": 0
+   },
+   {
+    "slot": "Breakfast",
+    "what": "2 whole eggs + 4 egg whites",
+    "cal": 210,
+    "protein": 28,
+    "carbs": 2,
+    "fat": 10
+   },
+   {
+    "slot": "Snack 1",
+    "what": "Cocoa Crispy's protein shake with water",
+    "cal": 130,
+    "protein": 25,
+    "carbs": 6,
+    "fat": 2
+   },
+   {
+    "slot": "Lunch",
+    "what": "Project Lean Nation meal",
+    "cal": 450,
+    "protein": 35,
+    "carbs": 45,
+    "fat": 12
+   },
+   {
+    "slot": "Post-Lunch Shake",
+    "what": "Six Star Whey, Frosted Flakes, with water",
+    "cal": 190,
+    "protein": 30,
+    "carbs": 9,
+    "fat": 3
+   },
+   {
+    "slot": "Snack 2",
+    "what": "Mini oranges or applesauce",
+    "cal": 90,
+    "protein": 1,
+    "carbs": 22,
+    "fat": 0
+   },
+   {
+    "slot": "Dinner",
+    "what": "Option A: baked chicken breast (6-7 oz), 1/2 cup rice, small pat of butter",
+    "cal": 430,
+    "protein": 48,
+    "carbs": 32,
+    "fat": 10
+   },
+   {
+    "slot": "Evening Snack",
+    "what": "Blue Bunny Caramel mini cone + Cinnamon Bun casein shake with water",
+    "cal": 290,
+    "protein": 27,
+    "carbs": 31,
+    "fat": 8
+   }
+  ],
+  "pack": {
+   "count": "2 meals away from home",
+   "items": [
+    {
+     "slot": "Snack 1",
+     "when": "Ameriprise meeting, 10:30 AM",
+     "text": "Cocoa Crispy's protein shake in a shaker bottle; drink it on the way or right after."
+    },
+    {
+     "slot": "Snack 2",
+     "when": "Zelda's violin lesson, 3:45 PM",
+     "text": "Clementines or an applesauce pouch, both travel fine."
+    }
+   ]
+  },
+  "dinnerCall": {
+   "title": "Dinner call: chicken",
+   "text": "Chicken lands protein at 198g (2g under), fish at 188g (12g short), so chicken closes the gap. Carbs are 68g short: a banana with breakfast (+27g) and a couple of rice cakes or grapes in the afternoon (+20g). Fat is 27g under, so a little extra butter on the rice helps without touching protein."
+  },
+  "alert": {
+   "title": "Nutrition",
+   "text": "Only one breakfast logged in MyFitnessPal since Nov 21, so there are no real food numbers for this week. Log every meal today."
+  }
+ },
+ "time": {
+  "guidingOrder": "Faith, Family, Smartphone Storytellers, Fitness, Seacoast, Margin",
+  "periods": [
+   {
+    "id": "week",
+    "label": "This week",
+    "total": "0.0",
+    "caption": "Nov 30 week · logged so far",
+    "note": "Nothing logged in Toggl Monday or so far today (updated this morning), so there's no plan vs. actual yet. Rough plan for the week: SPS 9-11h, Teaching about 4h, Freelance 2-4h, Seacoast about 40h. SPS has logged 0h since the week of Oct 12, so the morning block is the one to protect and track.",
+    "rows": [],
+    "days": [
+     {
+      "day": "Mon",
+      "hours": 0.0
+     },
+     {
+      "day": "Tue",
+      "hours": 0.0
+     }
+    ]
+   },
+   {
+    "id": "last",
+    "label": "Last week",
+    "total": "9.2",
+    "caption": "Nov 23-29",
+    "note": "Thanksgiving week, so Seacoast at 0h is the holiday. Freelance logged 7.2h, above its 2-4h band, Teaching 2.0h against about 4h, and SPS 0h.",
+    "rows": [
+     {
+      "name": "ACEP",
+      "hours": 7.2,
+      "role": "Freelance"
+     },
+     {
+      "name": "Moody",
+      "hours": 1.5,
+      "role": "Teaching"
+     },
+     {
+      "name": "CSU",
+      "hours": 0.5,
+      "role": "Teaching"
+     }
+    ],
+    "days": [
+     {
+      "day": "Mon",
+      "hours": 7.8
+     },
+     {
+      "day": "Tue",
+      "hours": 1.5
+     },
+     {
+      "day": "Wed",
+      "hours": 0.0
+     },
+     {
+      "day": "Thu",
+      "hours": 0.0
+     },
+     {
+      "day": "Fri",
+      "hours": 0.0
+     },
+     {
+      "day": "Sat",
+      "hours": 0.0
+     },
+     {
+      "day": "Sun",
+      "hours": 0.0
+     }
+    ]
+   },
+   {
+    "id": "month",
+    "label": "Last month",
+    "total": "145.6",
+    "caption": "November 2026",
+    "note": "Seacoast 74.6h with the Nov 9-12 time off and Thanksgiving break. Speaking 24.9h (SALT follow-up early in the month). Smartphone Storytellers logged 0h for the whole month.",
+    "rows": [
+     {
+      "name": "Seacoast Church",
+      "hours": 74.6,
+      "role": "Seacoast"
+     },
+     {
+      "name": "ACEP",
+      "hours": 26.7,
+      "role": "Freelance"
+     },
+     {
+      "name": "Speaking",
+      "hours": 24.9,
+      "role": "Speaking"
+     },
+     {
+      "name": "Moody",
+      "hours": 15.9,
+      "role": "Teaching"
+     },
+     {
+      "name": "CSU",
+      "hours": 3.5,
+      "role": "Teaching"
+     }
+    ],
+    "days": null
+   }
+  ]
+ },
+ "week": {
+  "rangeLabel": "Week of Nov 30 - Dec 6",
+  "focus": [
+   {
+    "role": "Seacoast",
+    "title": "NYE Service V1",
+    "text": "Due today, still not in Things.",
+    "when": "Today",
+    "overdue": false
+   },
+   {
+    "role": "Teaching",
+    "title": "Clear the overdue Teaching items",
+    "text": "Two grades (Nov 27), Week 15 intro (Nov 29), Week 7 announcement (Nov 30).",
+    "when": "Nov 27",
+    "overdue": true
+   },
+   {
+    "role": "SPS",
+    "title": "Set the 2027 SPS plan and the Storyteller 101 finish",
+    "text": "Storyteller 101's drop-dead date is end of 2026.",
+    "when": "Today",
+    "overdue": false
+   },
+   {
+    "role": "Freelance",
+    "title": "EDIT 20th 10 - Danielle DeGain & Donna Gonzalez",
+    "text": "Next American Integrity 20th anniversary edit.",
+    "when": "Dec 2",
+    "overdue": false
+   },
+   {
+    "role": "Teaching",
+    "title": "Dec 4 grading wave",
+    "text": "Assignments 6-1 and 6-2, Blog Post #8, Website Evaluation #2, Discussion 6, plus Jenna Johnson outreach.",
+    "when": "Dec 4",
+    "overdue": false
+   },
+   {
+    "role": "Speaking",
+    "title": "SALT Advisory Team info meeting",
+    "text": "Thursday 4:30 PM on Zoom.",
+    "when": "Dec 3",
+    "overdue": false
+   }
+  ],
+  "overdue": [
+   {
+    "title": "GRADE Blog Post #7",
+    "role": "Teaching",
+    "due": "Nov 27"
+   },
+   {
+    "title": "GRADE Web Planning Exercise",
+    "role": "Teaching",
+    "due": "Nov 27"
+   },
+   {
+    "title": "RECORD Week 15 Intro video",
+    "role": "Teaching",
+    "due": "Nov 29"
+   },
+   {
+    "title": "FILM Week 7 Announcement Video",
+    "role": "Teaching",
+    "due": "Nov 30"
+   }
+  ],
+  "projects": [
+   {
+    "role": "Seacoast",
+    "area": "Seacoast",
+    "roleEvaluation": "Busy return week: NYE Service V1 due today, then staff recording, AI training and the Dream Team Celebration.",
+    "blocks": [
+     {
+      "label": "Active projects",
+      "lines": [
+       "2026-27 Campus Coverage",
+       "Seacoast Missions Storyteller Project (b-roll and edit)",
+       "Seacoast Filming Best Practices (b-roll and edit)",
+       "Seacoast at Home - Weekend After Christmas (edit next)",
+       "Seacoast Story Database (pitch stage)"
+      ]
+     },
+     {
+      "label": "This week",
+      "lines": [
+       "Tue Dec 1: NYE Service V1 due",
+       "Wed Dec 2: Collab over Coffee 9:30 AM, Book Club and Creative Lunch noon, Dream Team Celebration 6:30 PM",
+       "Thu Dec 3: December Staff Recording 9 AM, AI Training noon"
+      ]
+     },
+     {
+      "label": "This month",
+      "lines": [
+       "Dec 7: Weekend Debrief, Film Team Weekly",
+       "Dec 9: Q3 Quarterly Ops Call (unflagged)",
+       "Dec 10: Filming in the Warehouse 8 AM-1 PM (unflagged)",
+       "Dec 15: Christmas Dress Rehearsal (unflagged)",
+       "Dec 17: half day; offices closed Dec 24 - Jan 1"
+      ]
+     },
+     {
+      "label": "Suggestions",
+      "lines": [
+       "Add a Things task for NYE Service V1 and close it today.",
+       "Run 'flag my invites' for the 13 open invites."
+      ]
+     }
+    ]
+   },
+   {
+    "role": "Teaching",
+    "area": "Teaching",
+    "roleEvaluation": "Behind: four items overdue, and only tonight and Thursday are open evenings this week.",
+    "blocks": [
+     {
+      "label": "Active projects",
+      "lines": [
+       "COMM 335 (CSU)",
+       "CM 1110 (Moody)",
+       "GSU 1120 (Moody)",
+       "COM 260 Video Production (CSU, Spring)"
+      ]
+     },
+     {
+      "label": "This week",
+      "lines": [
+       "Overdue: GRADE Blog Post #7, Web Planning Exercise (Nov 27); RECORD Week 15 Intro (Nov 29); FILM Week 7 Announcement (Nov 30)",
+       "In Today: RECORD video announcement",
+       "Fri Dec 4: GRADE Assignment 6-1, 6-2, Blog Post #8, Website Evaluation #2, Discussion 6; reach out to Jenna Johnson",
+       "Sun Dec 6: RESPOND to Discussion 7"
+      ]
+     },
+     {
+      "label": "This month",
+      "lines": [
+       "Dec 7: FILM Week 8 Announcement Video",
+       "Dec 11: Outline lectures, GRADE Discussion 7, Assignment 7-1, Blog Post #9, Website Design (final)",
+       "Dec 13: RESPOND to Discussion 8",
+       "Dec 16: GRADE Discussion 8, Assignment 8-1 Final Webpost",
+       "Dec 29: Build intro class deck",
+       "Dec 31: Build deck: Components of a visual story"
+      ]
+     },
+     {
+      "label": "Suggestions",
+      "lines": [
+       "Tonight: the two grades, then film Week 7 and Week 15 in one setup.",
+       "Wednesday night is lost to the Dream Team Celebration, so start Friday's grading Thursday."
+      ]
+     }
+    ]
+   },
+   {
+    "role": "Freelance",
+    "area": "Freelance",
+    "roleEvaluation": "Steady: 7.2h of ACEP last week, and it stayed out of the SPS mornings.",
+    "blocks": [
+     {
+      "label": "Active projects",
+      "lines": [
+       "American Integrity (ACEP), 20th anniversary edits",
+       "Bread of Life (ACEP)",
+       "Awaken Church Story (ACEP)",
+       "Walters Marriage Training (pitched)"
+      ]
+     },
+     {
+      "label": "This week",
+      "lines": [
+       "In Today: EDIT 24 Rebecca Rogers, EDIT 26 TJ Smith, EDIT 27 Wayne Dennis, EDIT 28 Zach Smith",
+       "Wed Dec 2: EDIT 20th 10 - Danielle DeGain & Donna Gonzalez"
+      ]
+     },
+     {
+      "label": "This month",
+      "lines": [
+       "Dec 9: EDIT 20th 11 - Steve Biggs",
+       "Dec 14: EDIT 20th 12 - Dennis Gagnon",
+       "Dec 16: EDIT 20th 13 - Donna Ritchie",
+       "Dec 23: EDIT 20th 14 - Toni Logan",
+       "Dec 28: EDIT 20th 15 - Abby Curry",
+       "Dec 30: EDIT 20th 16 - Jennifer Peeples Winkler"
+      ]
+     },
+     {
+      "label": "Suggestions",
+      "lines": [
+       "Check EDIT 20th 10 today; it's due tomorrow.",
+       "Seven 20th anniversary edits run through Dec 30, so plan about one a week on Thursday nights."
+      ]
+     }
+    ]
+   },
+   {
+    "role": "SPS",
+    "area": "Smartphone Storytellers",
+    "roleEvaluation": "Stalled: 0h in Toggl for all of November, with Storyteller 101's end-of-2026 deadline four weeks out.",
+    "blocks": [
+     {
+      "label": "Active projects",
+      "lines": [
+       "Storyteller 101 (main teaching filmed, b-roll and edit next; drop-dead end of 2026)",
+       "2027 Planning (due Dec 29)",
+       "Product Launch, 7 products (on hold until Storyteller 101 launches)"
+      ]
+     },
+     {
+      "label": "This week",
+      "lines": [
+       "In Today: Revisit Smartphone Storytellers schedule and goals for next year"
+      ]
+     },
+     {
+      "label": "Open (no deadline)",
+      "lines": [
+       "Module 6 Case Study landscape shoot (deferred)",
+       "Settings and capture cheat sheets (on hold)"
+      ]
+     },
+     {
+      "label": "Suggestions",
+      "lines": [
+       "Use the morning blocks this week for the Storyteller 101 b-roll list and edit plan.",
+       "Decide whether end of 2026 still holds for Storyteller 101, or set a new date in the 2027 plan.",
+       "Update project_status.md: it still shows Module 5 as next."
+      ]
+     }
+    ]
+   },
+   {
+    "role": "Speaking",
+    "area": "Speaking",
+    "roleEvaluation": "Quiet since SALT, with an advisory call Thursday and two conversations due Dec 14.",
+    "blocks": [
+     {
+      "label": "Active projects",
+      "lines": [
+       "FILO",
+       "Church Production Article",
+       "SALT Meetup Call"
+      ]
+     },
+     {
+      "label": "This week",
+      "lines": [
+       "Thu Dec 3: SALT Advisory Team Info Meeting - Option #3, 4:30 PM"
+      ]
+     },
+     {
+      "label": "This month",
+      "lines": [
+       "Dec 14: START CONVERSATION with Taylor",
+       "Dec 14: START CONVERSATION with Chris"
+      ]
+     },
+     {
+      "label": "Suggestions",
+      "lines": [
+       "Pull quotes from the Paul Dowler interview for the Church Production Article."
+      ]
+     }
+    ]
+   },
+   {
+    "role": "Personal",
+    "area": "Personal",
+    "roleEvaluation": "Family events fill the week's edges; training and food logging still need a restart.",
+    "blocks": [
+     {
+      "label": "Active projects",
+      "lines": [
+       "Guitar (Modules 0-2)",
+       "Smart Home Automation (on hold)"
+      ]
+     },
+     {
+      "label": "This week",
+      "lines": [
+       "Tue Dec 1: Ameriprise meeting 10:30 AM, Zelda's violin 3:45 PM",
+       "Fri Dec 4: Hanahan Christmas tree lighting 5 PM",
+       "Sat Dec 5: Titus' birthday party 2 PM",
+       "Workouts: Tue circuit, Wed Back & Triceps, Thu circuit, Fri Legs & Shoulders"
+      ]
+     },
+     {
+      "label": "This month",
+      "lines": [
+       "Zelda Orchestra Concert Dec 10 (unflagged)",
+       "Christmas Break Dec 18 - Jan 5"
+      ]
+     },
+     {
+      "label": "Suggestions",
+      "lines": [
+       "Off Day Circuit this morning.",
+       "Log every meal today.",
+       "Open Trump Accounts: ask about it at the Ameriprise meeting."
+      ]
+     }
+    ]
+   },
+   {
+    "role": "Personal",
+    "area": "Maintenance",
+    "roleEvaluation": "Next up: A/C filters on Jan 26, 2027.",
+    "blocks": [
+     {
+      "label": "Coming up",
+      "lines": [
+       "A/C filters, Jan 26, 2027",
+       "HVAC maintenance, Apr 26, 2027",
+       "Highlander oil change, May 23, 2027 (or 120,077 mi, whichever first)"
+      ]
+     }
+    ]
+   }
+  ],
+  "calendar": [
+   {
+    "kicker": "This week",
+    "title": "Week of Nov 30",
+    "rows": [
+     {
+      "day": "Tue 12/1",
+      "date": "2026-12-01",
+      "time": "All day",
+      "title": "Check for Books",
+      "fyi": false
+     },
+     {
+      "day": "",
+      "date": "2026-12-01",
+      "time": "All day",
+      "title": "NYE Service V1 due",
+      "fyi": false
+     },
+     {
+      "day": "",
+      "date": "2026-12-01",
+      "time": "10:30 AM",
+      "title": "Ameriprise meeting with Richard Young Jr",
+      "fyi": false,
+      "start": "10:30",
+      "end": "11:30"
+     },
+     {
+      "day": "",
+      "date": "2026-12-01",
+      "time": "3:45 PM",
+      "title": "Zelda’s Violin Lesson",
+      "fyi": false,
+      "start": "15:45",
+      "end": "16:15"
+     },
+     {
+      "day": "Wed 12/2",
+      "date": "2026-12-02",
+      "time": "9:30 AM",
+      "title": "Collab over Coffee hosted by MCL and JW",
+      "fyi": false,
+      "start": "09:30",
+      "end": "10:30"
+     },
+     {
+      "day": "",
+      "date": "2026-12-02",
+      "time": "12:00 PM",
+      "title": "Book Club: Mac Lake's Leading Others",
+      "fyi": false,
+      "start": "12:00",
+      "end": "13:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-02",
+      "time": "12:00 PM",
+      "title": "Creative Lunch",
+      "fyi": false,
+      "start": "12:00",
+      "end": "13:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-02",
+      "time": "6:30 PM",
+      "title": "Dream Team Celebration",
+      "fyi": false,
+      "start": "18:30",
+      "end": "20:30"
+     },
+     {
+      "day": "Thu 12/3",
+      "date": "2026-12-03",
+      "time": "9:00 AM",
+      "title": "December Staff Recording (PJS and PLS)",
+      "fyi": false,
+      "start": "09:00",
+      "end": "11:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-03",
+      "time": "12:00 PM",
+      "title": "AI Training Session 2: Using AI Wisely in Ministry",
+      "fyi": false,
+      "start": "12:00",
+      "end": "13:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-03",
+      "time": "4:30 PM",
+      "title": "SALT Advisory Team Info Meeting - Option #3",
+      "fyi": false,
+      "start": "16:30",
+      "end": "17:00"
+     },
+     {
+      "day": "Fri 12/4",
+      "date": "2026-12-04",
+      "time": "5:00 PM",
+      "title": "Hanahan Christmas tree, lighting, and vendor market",
+      "fyi": false,
+      "start": "17:00",
+      "end": "20:30"
+     },
+     {
+      "day": "Sat 12/5",
+      "date": "2026-12-05",
+      "time": "2:00 PM",
+      "title": "Hold for Titus’ birthday party",
+      "fyi": false,
+      "start": "14:00",
+      "end": "16:00"
+     }
+    ]
+   },
+   {
+    "kicker": "Next 30 days",
+    "title": "Week of Dec 7",
+    "rows": [
+     {
+      "day": "Mon 12/7",
+      "date": "2026-12-07",
+      "time": "9:00 AM",
+      "title": "Weekend Debrief Call",
+      "fyi": false,
+      "start": "09:00",
+      "end": "09:30"
+     },
+     {
+      "day": "",
+      "date": "2026-12-07",
+      "time": "10:30 AM",
+      "title": "Film Team Weekly",
+      "fyi": false,
+      "start": "10:30",
+      "end": "11:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-07",
+      "time": "2:30 PM",
+      "title": "TBD: Luke / Adam Coffee",
+      "fyi": false,
+      "start": "14:30",
+      "end": "15:15"
+     },
+     {
+      "day": "Tue 12/8",
+      "date": "2026-12-08",
+      "time": "12:00 PM",
+      "title": "Margaret & Creative: The Trilogy",
+      "fyi": false,
+      "start": "12:00",
+      "end": "13:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-08",
+      "time": "3:45 PM",
+      "title": "Zelda’s Violin Lesson",
+      "fyi": false,
+      "start": "15:45",
+      "end": "16:15"
+     },
+     {
+      "day": "Wed 12/9",
+      "date": "2026-12-09",
+      "time": "12:00 PM",
+      "title": "Book Club: Mac Lake's Leading Others",
+      "fyi": false,
+      "start": "12:00",
+      "end": "13:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-09",
+      "time": "12:00 PM",
+      "title": "Creative Lunch",
+      "fyi": false,
+      "start": "12:00",
+      "end": "13:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-09",
+      "time": "1:00 PM",
+      "title": "Q3 Quarterly Ops Call",
+      "fyi": false,
+      "start": "13:00",
+      "end": "14:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-09",
+      "time": "6:30 PM",
+      "title": "MDWK",
+      "fyi": false,
+      "start": "18:30",
+      "end": "20:30"
+     },
+     {
+      "day": "Thu 12/10",
+      "date": "2026-12-10",
+      "time": "8:00 AM",
+      "title": "FILMING IN THE WAREHOUSE",
+      "fyi": false,
+      "start": "08:00",
+      "end": "13:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-10",
+      "time": "9:00 AM",
+      "title": "Adam Coaching",
+      "fyi": false,
+      "start": "09:00",
+      "end": "10:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-10",
+      "time": "6:00 PM",
+      "title": "Hanahan Business Mixer",
+      "fyi": false,
+      "start": "18:00",
+      "end": "20:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-10",
+      "time": "6:15 PM",
+      "title": "Zelda Orchestra Concert",
+      "fyi": false,
+      "start": "18:15",
+      "end": "19:15"
+     },
+     {
+      "day": "",
+      "date": "2026-12-10",
+      "time": "7:30 PM",
+      "title": "The Game Awards 2026",
+      "fyi": false,
+      "start": "19:30",
+      "end": "23:00"
+     }
+    ]
+   },
+   {
+    "kicker": "Next 30 days",
+    "title": "Week of Dec 14",
+    "rows": [
+     {
+      "day": "Mon 12/14",
+      "date": "2026-12-14",
+      "time": "9:00 AM",
+      "title": "Weekend Debrief Call",
+      "fyi": false,
+      "start": "09:00",
+      "end": "09:30"
+     },
+     {
+      "day": "",
+      "date": "2026-12-14",
+      "time": "10:30 AM",
+      "title": "Film Team Weekly",
+      "fyi": false,
+      "start": "10:30",
+      "end": "11:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-14",
+      "time": "11:00 AM",
+      "title": "Weekend Experience Videos",
+      "fyi": false,
+      "start": "11:00",
+      "end": "11:30"
+     },
+     {
+      "day": "Tue 12/15",
+      "date": "2026-12-15",
+      "time": "12:00 PM",
+      "title": "AI Training Session 2a: Optional AI Q&A",
+      "fyi": false,
+      "start": "12:00",
+      "end": "13:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-15",
+      "time": "2:00 PM",
+      "title": "Christmas Dress Rehearsal",
+      "fyi": false,
+      "start": "14:00",
+      "end": "15:30"
+     },
+     {
+      "day": "",
+      "date": "2026-12-15",
+      "time": "3:45 PM",
+      "title": "Zelda’s Violin Lesson",
+      "fyi": false,
+      "start": "15:45",
+      "end": "16:15"
+     },
+     {
+      "day": "Wed 12/16",
+      "date": "2026-12-16",
+      "time": "12:00 PM",
+      "title": "Book Club: Mac Lake's Leading Others",
+      "fyi": false,
+      "start": "12:00",
+      "end": "13:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-16",
+      "time": "12:00 PM",
+      "title": "Creative Lunch",
+      "fyi": false,
+      "start": "12:00",
+      "end": "13:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-16",
+      "time": "1:00 PM",
+      "title": "Margaret & Creative: The Trilogy",
+      "fyi": false,
+      "start": "13:00",
+      "end": "14:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-16",
+      "time": "6:30 PM",
+      "title": "MDWK",
+      "fyi": false,
+      "start": "18:30",
+      "end": "20:30"
+     },
+     {
+      "day": "Thu 12/17",
+      "date": "2026-12-17",
+      "time": "All day",
+      "title": "1/2 Day",
+      "fyi": false
+     },
+     {
+      "day": "",
+      "date": "2026-12-17",
+      "time": "All day",
+      "title": "Megan Keller, birthday! (1984)",
+      "fyi": false
+     },
+     {
+      "day": "",
+      "date": "2026-12-17",
+      "time": "9:00 AM",
+      "title": "Adam Coaching",
+      "fyi": false,
+      "start": "09:00",
+      "end": "10:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-17",
+      "time": "11:00 AM",
+      "title": "Moody President’s Christmas Mingle",
+      "fyi": false,
+      "start": "11:00",
+      "end": "13:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-17",
+      "time": "11:30 AM",
+      "title": "DIPSmas Party",
+      "fyi": false,
+      "start": "11:30",
+      "end": "13:00"
+     },
+     {
+      "day": "",
+      "date": "2026-12-17",
+      "time": "6:00 PM",
+      "title": "Avengers: Doomsday (2026)",
+      "fyi": false,
+      "start": "18:00",
+      "end": "21:00"
+     },
+     {
+      "day": "Fri 12/18",
+      "date": "2026-12-18",
+      "time": "All day",
+      "title": "Christmas Break (through Jan 5)",
+      "fyi": false
+     }
+    ]
+   },
+   {
+    "kicker": "Next 30 days",
+    "title": "Week of Dec 21",
+    "rows": [
+     {
+      "day": "Mon 12/21",
+      "date": "2026-12-21",
+      "time": "9:00 AM",
+      "title": "Weekend Debrief Call",
+      "fyi": false,
+      "start": "09:00",
+      "end": "09:30"
+     },
+     {
+      "day": "",
+      "date": "2026-12-21",
+      "time": "10:30 AM",
+      "title": "Film Team Weekly",
+      "fyi": false,
+      "start": "10:30",
+      "end": "11:00"
+     },
+     {
+      "day": "Tue 12/22",
+      "date": "2026-12-22",
+      "time": "3:45 PM",
+      "title": "Zelda’s Violin Lesson",
+      "fyi": false,
+      "start": "15:45",
+      "end": "16:15"
+     },
+     {
+      "day": "Wed 12/23",
+      "date": "2026-12-23",
+      "time": "6:30 PM",
+      "title": "MDWK",
+      "fyi": false,
+      "start": "18:30",
+      "end": "20:30"
+     },
+     {
+      "day": "Thu 12/24",
+      "date": "2026-12-24",
+      "time": "All day",
+      "title": "Seacoast Offices Closed [After Christmas Refresh & New Years Holiday] (through Jan 1)",
+      "fyi": false
+     }
+    ]
+   },
+   {
+    "kicker": "Next 30 days",
+    "title": "Week of Dec 28",
+    "rows": [
+     {
+      "day": "Mon 12/28",
+      "date": "2026-12-28",
+      "time": "9:00 AM",
+      "title": "Weekend Debrief Call",
+      "fyi": false,
+      "start": "09:00",
+      "end": "09:30"
+     },
+     {
+      "day": "",
+      "date": "2026-12-28",
+      "time": "10:30 AM",
+      "title": "Film Team Weekly",
+      "fyi": false,
+      "start": "10:30",
+      "end": "11:00"
+     },
+     {
+      "day": "Tue 12/29",
+      "date": "2026-12-29",
+      "time": "3:45 PM",
+      "title": "Zelda’s Violin Lesson",
+      "fyi": false,
+      "start": "15:45",
+      "end": "16:15"
+     },
+     {
+      "day": "Wed 12/30",
+      "date": "2026-12-30",
+      "time": "6:30 PM",
+      "title": "MDWK",
+      "fyi": false,
+      "start": "18:30",
+      "end": "20:30"
+     }
+    ]
+   }
+  ],
+  "calendarNote": "30-day calendar from this morning's 3:00 AM weekly-data refresh on the Mac. The cloud-side refresh can't drive Things or Calendar, so the Mac's copy was used. Coworker PTO blocks are left out."
+ }
 }
