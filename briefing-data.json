@@ -334,7 +334,195 @@
       "note": "Muse log not reachable this run.",
       "notInThings": [],
       "notInVault": []
-    }
+    },
+    "sequenceDays": [
+      {
+        "date": "2026-12-07",
+        "note": "Showers and storms likely (90%). Two calls start at 9:00, and the Week 8 video is due today.",
+        "sequence": [
+          {
+            "time": "5:00-5:30 AM",
+            "start": "05:00",
+            "end": "05:30",
+            "what": "Faith: My Utmost and the prayer list."
+          },
+          {
+            "time": "5:30-7:15 AM",
+            "start": "05:30",
+            "end": "07:15",
+            "what": "Smartphone Storytellers block: revisit next year's schedule and goals."
+          },
+          {
+            "time": "7:15-7:45 AM",
+            "start": "07:15",
+            "end": "07:45",
+            "what": "School drop-off."
+          },
+          {
+            "time": "8:00-9:00 AM",
+            "start": "08:00",
+            "end": "09:00",
+            "what": "Gym: chest and biceps."
+          },
+          {
+            "time": "9:00-11:00 AM",
+            "start": "09:00",
+            "end": "11:00",
+            "what": "Adam Coaching and Weekend Debrief Call both start at 9:00 (choose one). Film Team Weekly 10:30-11:00."
+          },
+          {
+            "time": "11:00 AM-5:00 PM",
+            "start": "11:00",
+            "end": "17:00",
+            "what": "FILM Week 8 Announcement Video (due today), then overdue grading, oldest first (Blog Post #7, Web Planning Exercise). Luke / Adam Coffee at 2:30 (TBD)."
+          },
+          {
+            "time": "5:00-8:00 PM",
+            "start": "17:00",
+            "end": "20:00",
+            "what": "Family time."
+          },
+          {
+            "time": "8:00-10:00 PM",
+            "start": "20:00",
+            "end": "22:00",
+            "what": "Evening focus: EDIT 20th 11 - Steve Biggs (due Wednesday)."
+          },
+          {
+            "time": "10:00-10:30 PM",
+            "start": "22:00",
+            "end": "22:30",
+            "what": "Wind down."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "note": "Pre-service filming at 10:00 and the Anabelle interview at 4:30. Grading fits in the open windows after noon.",
+        "sequence": [
+          {
+            "time": "5:00-5:30 AM",
+            "start": "05:00",
+            "end": "05:30",
+            "what": "Faith: My Utmost and the prayer list."
+          },
+          {
+            "time": "5:30-7:15 AM",
+            "start": "05:30",
+            "end": "07:15",
+            "what": "Smartphone Storytellers block."
+          },
+          {
+            "time": "7:15-7:45 AM",
+            "start": "07:15",
+            "end": "07:45",
+            "what": "School drop-off."
+          },
+          {
+            "time": "8:00-9:00 AM",
+            "start": "08:00",
+            "end": "09:00",
+            "what": "Off day circuit."
+          },
+          {
+            "time": "9:00-11:00 AM",
+            "start": "09:00",
+            "end": "11:00",
+            "what": "Setup for Preservice Information Videos (9:00, Teams), then Pre-service Christmas Informational Videos filming at the Breezeway (10:00)."
+          },
+          {
+            "time": "11:00 AM-5:00 PM",
+            "start": "11:00",
+            "end": "17:00",
+            "what": "Margaret & Creative: The Trilogy at 12:00 (713 Operations Meeting Room). Grade Blog Post #8 and Website Evaluation #2 in the open windows. Anabelle DR interview at 4:30 (Zoom)."
+          },
+          {
+            "time": "5:00-8:00 PM",
+            "start": "17:00",
+            "end": "20:00",
+            "what": "Family time."
+          },
+          {
+            "time": "8:00-10:00 PM",
+            "start": "20:00",
+            "end": "22:00",
+            "what": "Evening focus: finish EDIT 20th 11 - Steve Biggs (due tomorrow)."
+          },
+          {
+            "time": "10:00-10:30 PM",
+            "start": "22:00",
+            "end": "22:30",
+            "what": "Wind down."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "note": "Labcorp at 8:00 takes the gym slot. EDIT 20th 11 is due, and MDWK runs until 8:30 PM.",
+        "sequence": [
+          {
+            "time": "5:00-5:30 AM",
+            "start": "05:00",
+            "end": "05:30",
+            "what": "Faith: My Utmost and the prayer list."
+          },
+          {
+            "time": "5:30-7:15 AM",
+            "start": "05:30",
+            "end": "07:15",
+            "what": "Smartphone Storytellers block."
+          },
+          {
+            "time": "7:15-7:45 AM",
+            "start": "07:15",
+            "end": "07:45",
+            "what": "School drop-off."
+          },
+          {
+            "time": "8:00-9:00 AM",
+            "start": "08:00",
+            "end": "09:00",
+            "what": "Labcorp appointment, Goose Creek (bumped gym; try 2:00 PM instead)."
+          },
+          {
+            "time": "9:00 AM-2:00 PM",
+            "start": "09:00",
+            "end": "14:00",
+            "what": "EDIT 20th 11 - Steve Biggs (due today), around Book Club and Creative Lunch at 12:00 (both Teams) and the Q3 Quarterly Ops Call at 1:00."
+          },
+          {
+            "time": "2:00-4:30 PM",
+            "start": "14:00",
+            "end": "16:30",
+            "what": "Gym: back and triceps, then overdue grading."
+          },
+          {
+            "time": "4:30-6:30 PM",
+            "start": "16:30",
+            "end": "18:30",
+            "what": "Family time, including Zelda's violin lesson at 4:30."
+          },
+          {
+            "time": "6:30-8:30 PM",
+            "start": "18:30",
+            "end": "20:30",
+            "what": "MDWK at 750 Long Point Rd (bumped evening focus)."
+          },
+          {
+            "time": "8:30-10:00 PM",
+            "start": "20:30",
+            "end": "22:00",
+            "what": "Short evening focus: grading."
+          },
+          {
+            "time": "10:00-10:30 PM",
+            "start": "22:00",
+            "end": "22:30",
+            "what": "Wind down."
+          }
+        ]
+      }
+    ]
   },
   "brief": {
     "morningRead": [
