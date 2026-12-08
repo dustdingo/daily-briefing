@@ -755,7 +755,7 @@
     ]
   },
   "fitness": {
-    "eyebrow": "Monday · Chest & Biceps",
+    "eyebrow": "Tomorrow · Tuesday · Off Day Circuit",
     "stats": [
       {
         "value": "227.5",
@@ -826,29 +826,20 @@
     ],
     "goalsNote": "Last week (Nov 30 to Dec 6) final: strength 0 of 3, circuits 0 of 2, walks 0 of 3, protein days 0 of 5, sleep 0 of 5 (Dec 6 and 7 not recorded). New week starts at 0: Chest & Biceps today and the circuit tomorrow.",
     "workout": {
-      "label": "Today's workout · Monday",
-      "title": "Chest & Biceps",
-      "date": "2026-12-07",
+      "label": "Tomorrow's workout · Tuesday",
+      "title": "Off Day Circuit",
+      "date": "2026-12-08",
       "lines": [
-        "Chest (pick 3): flat barbell bench, incline barbell bench, flat dumbbell bench, incline dumbbell bench, flat dumbbell flys, incline dumbbell flys",
-        "Biceps (pick 3): standing alternate arm curls, incline hammer curls, easy bar curls, barbell curls, concentration curls",
-        "Optional: pushups to failure before and after chest",
-        "Workout window clear, 8-9 AM. Adam Coaching starts at 9:00, so finish on time."
+        "15 reps x 3 sets each, about 10-15 min at home",
+        "Bodyweight squats",
+        "Sit-ups",
+        "Kettlebell swings",
+        "Calf raises",
+        "Stretch goal: +5 reps on one exercise",
+        "Workout window clear, 8-9 AM. Pre-service video setup starts at 9:00, so finish on time."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2026-12-08",
-        "title": "Off Day Circuit",
-        "lines": [
-          "15 reps x 3 sets each, about 10-15 min at home",
-          "Bodyweight squats",
-          "Sit-ups",
-          "Kettlebell swings",
-          "Calf raises",
-          "Stretch goal: +5 reps on one exercise"
-        ]
-      },
       {
         "date": "2026-12-09",
         "title": "Back & Triceps",
@@ -946,7 +937,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Chest & Biceps day. The 11:30-2:00 interview covers lunch and coffee with Luke runs into Snack 2, so pack both.",
+    "macroNote": "Off Day Circuit. Pre-service filming in the Breezeway 10-11 AM covers Snack 1 and the Margaret & Creative meeting 12-1 PM covers lunch, so pack both.",
     "meals": [
       {
         "slot": "Morning Coffee",
@@ -1017,14 +1008,14 @@
       "count": "2 meals away from home",
       "items": [
         {
-          "slot": "Lunch",
-          "when": "Church Production interview, 11:30 AM-2:00 PM",
-          "text": "PLN meal in an insulated bag."
+          "slot": "Snack 1",
+          "when": "Pre-service Christmas videos filming, 10:00-11:00 AM",
+          "text": "Protein shake in a shaker bottle."
         },
         {
-          "slot": "Snack 2",
-          "when": "Luke / Adam Coffee, 2:30 PM",
-          "text": "Clementines or an applesauce pouch."
+          "slot": "Lunch",
+          "when": "Margaret & Creative: The Trilogy, 12:00-1:00 PM",
+          "text": "PLN meal in an insulated bag."
         }
       ]
     },
