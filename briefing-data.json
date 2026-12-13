@@ -744,7 +744,7 @@
     }
   },
   "fitness": {
-    "eyebrow": "Saturday · Rest day",
+    "eyebrow": "Tomorrow · Sunday · Rest day",
     "stats": [
       {
         "value": "2,009",
@@ -815,22 +815,15 @@
     ],
     "goalsNote": "Day 1 Monday and Day 2 Thursday are done; Day 3 is still open, and a make-up today or Sunday counts. Protein days and sleep can no longer reach 5 this week. Circuits and walks show 0 only because Apple Health stopped Dec 5.",
     "workout": {
-      "label": "Today's workout · Saturday",
+      "label": "Tomorrow's workout · Sunday",
       "title": "Rest day",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "lines": [
         "No workout scheduled.",
-        "Nothing on the calendar, so the morning is free for a walk, or a Legs & Shoulders make-up if you want to close the week."
+        "Workout window clear, 8-9 AM, if you want a walk before church at 9:30."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2026-12-13",
-        "title": "Rest day",
-        "lines": [
-          "No workout scheduled."
-        ]
-      },
       {
         "date": "2026-12-14",
         "title": "Chest & Biceps",
@@ -931,7 +924,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Rest day. No calendar events, so every meal is at home.",
+    "macroNote": "Rest day tomorrow. Church 9:30-11:00 overlaps Snack 1, so take that shake with you. Every other meal is at home.",
     "meals": [
       {
         "slot": "Morning Coffee",
@@ -1002,7 +995,17 @@
       "title": "Dinner call: chicken",
       "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
     },
-    "alert": null
+    "alert": null,
+    "pack": {
+      "count": "1 meal away from home",
+      "items": [
+        {
+          "slot": "Snack 1",
+          "when": "Church, 9:30 AM",
+          "text": "Cocoa Crispy's protein shake in a shaker bottle. Add water after the service."
+        }
+      ]
+    }
   },
   "time": {
     "guidingOrder": "Faith, Family, Smartphone Storytellers, Fitness, Seacoast, Margin.",
