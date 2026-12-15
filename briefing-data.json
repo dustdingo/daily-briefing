@@ -809,7 +809,7 @@
     }
   },
   "fitness": {
-    "eyebrow": "Monday · Chest & Biceps",
+    "eyebrow": "Tomorrow · Tuesday · Off Day Circuit",
     "stats": [
       {
         "value": "1,960",
@@ -880,29 +880,20 @@
     ],
     "goalsNote": "Last week final: strength 2 of 3 (Day 3 missed), protein days 1 of 5, sleep 1 of 5; circuits and walks showed 0 because Apple Health stopped Dec 5. This week starts today with Chest & Biceps.",
     "workout": {
-      "label": "Today's workout · Monday",
-      "title": "Chest & Biceps",
-      "date": "2026-12-14",
+      "label": "Tomorrow's workout · Tuesday",
+      "title": "Off Day Circuit",
+      "date": "2026-12-15",
       "lines": [
-        "Chest (pick 3): flat or incline barbell bench, flat or incline dumbbell bench, flat or incline dumbbell flys",
-        "Biceps (pick 3): alternate arm curls, incline hammer curls, EZ bar curls, barbell curls, concentration curls",
-        "Optional: pushups to failure before and after chest",
-        "Workout window clear, 8-9 AM. The Weekend Debrief call is at 9:00, so start right at 8."
+        "15 reps x 3 sets each, about 10-15 min at home",
+        "Bodyweight squats",
+        "Sit-ups",
+        "Kettlebell swings",
+        "Calf raises",
+        "Stretch goal: +5 reps on one exercise",
+        "Workout window clear, 8-9 AM. Get it done before the Christmas run through at 10:30."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2026-12-15",
-        "title": "Off Day Circuit",
-        "lines": [
-          "15 reps x 3 sets each, about 10-15 min at home",
-          "Bodyweight squats",
-          "Sit-ups",
-          "Kettlebell swings",
-          "Calf raises",
-          "Stretch goal: +5 reps on one exercise"
-        ]
-      },
       {
         "date": "2026-12-16",
         "title": "Back & Triceps",
@@ -943,15 +934,6 @@
         "title": "Rest day",
         "lines": [
           "No workout scheduled."
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "title": "Chest & Biceps",
-        "lines": [
-          "Chest (pick 3): flat or incline barbell bench, flat or incline dumbbell bench, flat or incline dumbbell flys",
-          "Biceps (pick 3): alternate arm curls, incline hammer curls, EZ bar curls, barbell curls, concentration curls",
-          "Optional: pushups to failure before and after chest"
         ]
       },
       {
@@ -1007,7 +989,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Training day. Today's meetings are all on Teams, so nothing to pack. Have the Snack 1 shake during Film Team Weekly at 10:30.",
+    "macroNote": "Light circuit day. The run through (10:30-2:00) and Zelda's violin lesson (3:45) cover three meal windows, so pack Snack 1, lunch and Snack 2.",
     "meals": [
       {
         "slot": "Morning Coffee",
@@ -1076,9 +1058,44 @@
     ],
     "dinnerCall": {
       "title": "Dinner call: chicken",
-      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it. The template still runs about 500 kcal and 68g carbs under target; on a lifting day, a full cup of rice covers part of that."
+      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
     },
-    "alert": null
+    "alert": null,
+    "pack": {
+      "count": "3 meals away from home",
+      "items": [
+        {
+          "slot": "Snack 1",
+          "when": "Christmas run through, 10:30 AM",
+          "text": "Cocoa Crispy's protein shake in a shaker bottle."
+        },
+        {
+          "slot": "Lunch",
+          "when": "Christmas run through, 10:30 AM-2:00 PM",
+          "text": "PLN meal in the insulated bag, plus the post-lunch whey shake in a second shaker."
+        },
+        {
+          "slot": "Snack 2",
+          "when": "Zelda's violin lesson, 3:45 PM",
+          "text": "Clementines or an applesauce pouch."
+        },
+        {
+          "slot": "Eating out",
+          "when": "If lunch falls through",
+          "text": "Chick-fil-A: 12 ct grilled nuggets, side salad, fruit cup (about 350 cal, 44g protein)."
+        },
+        {
+          "slot": "Eating out",
+          "when": "If lunch falls through",
+          "text": "McDonald's: grilled chicken sandwich, side salad, apple slices (about 410 cal, 38g protein)."
+        },
+        {
+          "slot": "Eating out",
+          "when": "If lunch falls through",
+          "text": "Subway: rotisserie chicken chopped salad, extra chicken if available (about 190-240 cal, 25-30g protein)."
+        }
+      ]
+    }
   },
   "time": {
     "guidingOrder": "Faith, Family, Smartphone Storytellers, Fitness, Seacoast, Margin.",
