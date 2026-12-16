@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "title": "Briefing 12-15",
-  "date": "2026-12-15",
-  "dateLabel": "Tuesday, December 15",
-  "generatedAt": "Tuesday, December 15, 2026 at 4:18 AM ET",
+  "title": "Briefing 12-16",
+  "date": "2026-12-16",
+  "dateLabel": "Wednesday, December 16",
+  "generatedAt": "Wednesday, December 16, 2026 at 4:18 AM ET",
   "today": {
     "weather": {
-      "hi": 68,
+      "hi": 53,
       "lo": 36,
-      "feelsLike": "~68°",
-      "humidity": "98% (last reading Monday evening)",
-      "summary": "Mild with a few afternoon showers (about 0.03 in). High Surf Advisory until 7 AM. Much colder tonight, then sunny and cold Wednesday (50/34)."
+      "feelsLike": "~53°",
+      "humidity": "80% (last reading Tuesday evening)",
+      "summary": "Sunny and cool, no rain. Small Craft Advisory until 7 AM. Warmer and sunny Thursday (61), then afternoon showers Saturday."
     },
     "gamePlan": [
       {
         "label": "Protect",
         "tone": "ok",
-        "text": "The 8:00 circuit and the 5-8 PM family block. Christmas run-through and dress rehearsal fill 10:30 to 3:30."
+        "text": "The 8-9 AM lift. Nothing is on the calendar until noon."
       },
       {
         "label": "Pressure",
         "tone": "warn",
-        "text": "Three items overdue: EDIT 20th 12 (Dec 14), the Discussion 8 response (Dec 13) and Outline lectures (Dec 11)."
+        "text": "Four things are due today: GRADE Discussion 8, GRADE Assignment 8-1, EDIT 20th 13 and the article draft."
       },
       {
         "label": "Tonight",
         "tone": "neutral",
-        "text": "Teaching night: GRADE Discussion 8 and Assignment 8-1, both due Wednesday."
+        "text": "MDWK 6:30-8:30, then Teaching: finish the two grading items before midnight."
       },
       {
         "label": "Watch out",
         "tone": "warn",
-        "text": "The new Christmas Debrief (3:30-4:00) overlaps Zelda's violin lesson at 3:45 in Goose Creek."
+        "text": "MDWK takes most of the family block. The article draft and EDIT 20th 13 have no open slot today."
       }
     ],
     "priorities": [
       {
-        "title": "RESPOND to Discussion 8",
+        "title": "GRADE Discussion 8 and Assignment 8-1",
         "role": "Teaching",
-        "due": "Overdue (Dec 13)",
-        "overdue": true,
-        "next": "Post it at 8:30, after the circuit and before the run-through (15 min)."
+        "due": "Today",
+        "overdue": false,
+        "next": "Start at 8:30 PM after MDWK. Post the overdue Discussion 8 response first (15 min)."
       },
       {
-        "title": "EDIT 20th 12 - Dennis Gagnon",
+        "title": "EDIT 20th 13 - Donna Ritchie",
         "role": "Freelance",
-        "due": "Overdue (Dec 14)",
-        "overdue": true,
-        "next": "Finish it Wednesday morning or Friday, and tell the client when it will land."
+        "due": "Today",
+        "overdue": false,
+        "next": "No open block today. Move it to Friday morning and let the client know, or work it at lunch."
       },
       {
         "title": "Pitch Luke on Smartphone Storytellers",
         "role": "SPS",
         "due": "In Today since Dec 7",
         "overdue": false,
-        "next": "5:30 AM: send the pitch, then revisit the 2027 schedule and goals."
+        "next": "5:30 AM: send the pitch. It has waited nine days."
       }
     ],
-    "sequenceNote": "Christmas run-through 10:30 to 2:00, dress rehearsal 2:00 to 3:30, then the debrief and violin collide.",
+    "sequenceNote": "Open morning, meetings from noon to 2, MDWK at 6:30.",
     "sequence": [
       {
         "time": "5:00-5:30 AM",
@@ -78,106 +78,52 @@
         "what": "School drop-off."
       },
       {
-        "time": "8:00-8:30 AM",
+        "time": "8:00-9:00 AM",
         "start": "08:00",
-        "end": "08:30",
-        "what": "Off Day Circuit at home (15 min)."
+        "end": "09:00",
+        "what": "Gym: Back & Triceps."
       },
       {
-        "time": "8:30-10:15 AM",
-        "start": "08:30",
-        "end": "10:15",
-        "what": "Teaching: post the Discussion 8 response. Then Seacoast prep for the run-through, and pack the three meals."
+        "time": "9:00 AM-12:00 PM",
+        "start": "09:00",
+        "end": "12:00",
+        "what": "Seacoast work. Confirm the Crossroads interview and follow up with Ben Mayer."
       },
       {
-        "time": "10:30 AM-2:00 PM",
-        "start": "10:30",
+        "time": "12:00-2:00 PM",
+        "start": "12:00",
         "end": "14:00",
-        "what": "Christmas run-through. The optional AI Q&A (12-1) sits inside it; skip it."
+        "what": "Book Club 12, Margaret & Creative 1, Lil Informance 1:45. Creative Lunch is FYI only."
       },
       {
-        "time": "2:00-3:30 PM",
+        "time": "2:00-5:00 PM",
         "start": "14:00",
-        "end": "15:30",
-        "what": "Christmas dress rehearsal."
+        "end": "17:00",
+        "what": "Seacoast work. Settle Thursday's double booking before you leave."
       },
       {
-        "time": "3:30-4:15 PM",
-        "start": "15:30",
-        "end": "16:15",
-        "what": "Christmas Debrief (3:30) vs Zelda's violin lesson (3:45). Decide who covers the lesson or join the debrief by phone."
-      },
-      {
-        "time": "5:00-8:00 PM",
+        "time": "5:00-6:15 PM",
         "start": "17:00",
-        "end": "20:00",
-        "what": "Family."
+        "end": "18:15",
+        "what": "Family and an early dinner before MDWK."
       },
       {
-        "time": "8:00-10:00 PM",
-        "start": "20:00",
+        "time": "6:30-8:30 PM",
+        "start": "18:30",
+        "end": "20:30",
+        "what": "MDWK."
+      },
+      {
+        "time": "8:30-10:00 PM",
+        "start": "20:30",
         "end": "22:00",
-        "what": "Teaching: GRADE Discussion 8 and Assignment 8-1 (due Wednesday), then Grade Assignments 6."
+        "what": "Teaching: RESPOND to Discussion 8, then GRADE Discussion 8 and Assignment 8-1 (due today)."
       }
     ],
     "sequenceDays": [
       {
-        "date": "2026-12-16",
-        "note": "Sunny and cold (50/34). Meetings from noon, Lil Informance at 1:45, MDWK at 6:30. Grading, EDIT 20th 13 and the article draft are due.",
-        "sequence": [
-          {
-            "time": "5:00-5:30 AM",
-            "start": "05:00",
-            "end": "05:30",
-            "what": "Bible study, prayer, planning."
-          },
-          {
-            "time": "5:30-7:15 AM",
-            "start": "05:30",
-            "end": "07:15",
-            "what": "Writing: draft the article due today, then the Smartphone Storytellers block."
-          },
-          {
-            "time": "7:15-7:45 AM",
-            "start": "07:15",
-            "end": "07:45",
-            "what": "School drop-off."
-          },
-          {
-            "time": "8:00-9:00 AM",
-            "start": "08:00",
-            "end": "09:00",
-            "what": "Gym: Back & Triceps."
-          },
-          {
-            "time": "9:00 AM-12:00 PM",
-            "start": "09:00",
-            "end": "12:00",
-            "what": "Seacoast work. Christmas follow-ups from Tuesday's run-through."
-          },
-          {
-            "time": "12:00-2:00 PM",
-            "start": "12:00",
-            "end": "14:00",
-            "what": "Book Club 12, Margaret & Creative 1, Lil Informance 1:45. Creative Lunch is FYI only."
-          },
-          {
-            "time": "6:30-8:30 PM",
-            "start": "18:30",
-            "end": "20:30",
-            "what": "MDWK. It takes most of the family block and evening."
-          },
-          {
-            "time": "8:30-10:00 PM",
-            "start": "20:30",
-            "end": "22:00",
-            "what": "Teaching: finish GRADE Discussion 8 and Assignment 8-1 (due today). EDIT 20th 13 - Donna Ritchie is also due today."
-          }
-        ]
-      },
-      {
         "date": "2026-12-17",
-        "note": "Last day before Christmas Break, mainly clear (57). The warehouse shoot collides with Coaching and two parties, then the Avengers movie at 6.",
+        "note": "Last day before Christmas Break, sunny (61/39). The warehouse shoot collides with Coaching and two parties, then the Avengers movie at 6.",
         "sequence": [
           {
             "time": "5:00-5:30 AM",
@@ -189,7 +135,7 @@
             "time": "5:30-7:15 AM",
             "start": "05:30",
             "end": "07:15",
-            "what": "Smartphone Storytellers block."
+            "what": "Smartphone Storytellers: revisit the 2027 schedule and goals."
           },
           {
             "time": "7:15-7:45 AM",
@@ -231,7 +177,7 @@
       },
       {
         "date": "2026-12-18",
-        "note": "Christmas Break begins. Mainly clear and cool (55). Open day for Legs & Shoulders, the Bell Shoals draft and freelance catch-up.",
+        "note": "Christmas Break begins. Mostly sunny (60/41). Open day for Legs & Shoulders, the Bell Shoals draft, Tampa trip bookings and any edit still open.",
         "sequence": [
           {
             "time": "5:00-5:30 AM",
@@ -261,7 +207,7 @@
             "time": "1:00-4:00 PM",
             "start": "13:00",
             "end": "16:00",
-            "what": "Freelance: EDIT 20th 12 and any American Integrity edits still open, plus the foundation shot list."
+            "what": "Freelance: EDIT 20th 13 if it slipped, then book the Tampa flight and rental car and build the foundation shot list."
           },
           {
             "time": "5:00-8:00 PM",
@@ -270,13 +216,48 @@
             "what": "Family. First night of the break."
           }
         ]
+      },
+      {
+        "date": "2026-12-19",
+        "note": "Christmas Break Saturday. Cool (56/35) with afternoon showers. Rest day.",
+        "sequence": [
+          {
+            "time": "7:00-8:00 AM",
+            "start": "07:00",
+            "end": "08:00",
+            "what": "Bible study, prayer, slow start."
+          },
+          {
+            "time": "8:00-11:00 AM",
+            "start": "08:00",
+            "end": "11:00",
+            "what": "Optional work block: Smartphone Storytellers only (Storyteller 101 b-roll and edit), if this is one of the two Saturdays this month."
+          },
+          {
+            "time": "11:00 AM-5:00 PM",
+            "start": "11:00",
+            "end": "17:00",
+            "what": "Family. Showers move in during the afternoon, so plan indoor time."
+          },
+          {
+            "time": "5:00-8:00 PM",
+            "start": "17:00",
+            "end": "20:00",
+            "what": "Family evening."
+          }
+        ]
       }
     ],
     "headsUp": [
       {
-        "kind": "Overdue",
+        "kind": "Deadline",
+        "role": "Teaching",
+        "text": "Due today: GRADE Discussion 8 and GRADE Assignment 8-1. Also in Today: Grade Assignments 6 and 7, and check in with 4 students on incomplete submissions."
+      },
+      {
+        "kind": "Deadline",
         "role": "Freelance",
-        "text": "EDIT 20th 12 - Dennis Gagnon was due Dec 14 and is overdue. Correction: yesterday's briefing said it had no due date."
+        "text": "Due today: EDIT 20th 13 - Donna Ritchie. The article draft (Writing) is also due today. Neither has an open block, so pick a new date."
       },
       {
         "kind": "Overdue",
@@ -286,17 +267,7 @@
       {
         "kind": "Calendar",
         "role": "Seacoast",
-        "text": "New: Christmas Debrief 3:30-4:00 today overlaps Zelda's violin lesson (3:45, Goose Creek)."
-      },
-      {
-        "kind": "Deadline",
-        "role": "Teaching",
-        "text": "Due Wednesday: GRADE Discussion 8, GRADE Assignment 8-1. Also due Wednesday: the article draft and EDIT 20th 13 - Donna Ritchie."
-      },
-      {
-        "kind": "Calendar",
-        "role": "Seacoast",
-        "text": "Thu Dec 17: the warehouse shoot with Kinect (9-12) still overlaps Adam Coaching (9-10), the Moody mingle (11) and DIPSmas (11:30)."
+        "text": "Thu Dec 17: the warehouse shoot with Kinect (9-12) overlaps Adam Coaching (9-10), the Moody mingle (11) and DIPSmas (11:30)."
       },
       {
         "kind": "Calendar",
@@ -306,17 +277,17 @@
       {
         "kind": "Calendar",
         "role": null,
-        "text": "11 invites need a flag, run 'flag my invites' to resolve."
+        "text": "10 invites need a flag, run 'flag my invites' to resolve."
       },
       {
         "kind": "System",
         "role": null,
-        "text": "Apple Health has nothing newer than Dec 5 at 9 PM (223 hours). Check that Health Auto Export is still running on the iPhone."
+        "text": "Apple Health has nothing newer than Dec 5 at 9 PM (247 hours). Check that Health Auto Export is still running on the iPhone."
       },
       {
         "kind": "System",
         "role": null,
-        "text": "Wellness fallback used for: sleep, steps and RHR/HRV, because health-daily.json is stale. Data came back through Dec 14. Wellness has no weigh-ins since Nov 14."
+        "text": "Wellness fallback used for: sleep, steps and RHR/HRV, because health-daily.json is stale. Data came back through Dec 15. Wellness has no weigh-ins since Nov 14."
       },
       {
         "kind": "System",
@@ -326,107 +297,57 @@
       {
         "kind": "Nutrition",
         "role": null,
-        "text": "Food from MyFitnessPal export, through Dec 14. Nothing logged Sunday Dec 13, and Monday has breakfast and lunch only. Apple Health nutrition is stale, so no cross-check."
+        "text": "Food from MyFitnessPal export, through Dec 15. No dinner logged Monday or Tuesday, and nothing for Sunday Dec 13. Apple Health nutrition is stale, so no cross-check."
       }
     ],
     "schedule": [
       {
-        "time": "10:30 AM",
-        "title": "Christmas Run Through Before Run Through before Run Through",
-        "location": "",
-        "role": "Seacoast",
-        "fyi": false,
-        "start": "10:30",
-        "end": "14:00"
-      },
-      {
         "time": "12:00 PM",
-        "title": "AI Training Session 2a: Optional AI Q&A",
-        "location": "Microsoft Teams",
+        "title": "Book Club: Mac Lake's Leading Others",
+        "location": "Microsoft Teams Meeting",
         "role": "Seacoast",
         "fyi": false,
         "start": "12:00",
         "end": "13:00"
       },
       {
-        "time": "2:00 PM",
-        "title": "Christmas Dress Rehearsal",
+        "time": "12:00 PM",
+        "title": "Creative Lunch",
         "location": "Microsoft Teams Meeting",
         "role": "Seacoast",
-        "fyi": false,
-        "start": "14:00",
-        "end": "15:30"
+        "fyi": true,
+        "start": "12:00",
+        "end": "13:00"
       },
       {
-        "time": "3:30 PM",
-        "title": "Christmas Debrief",
-        "location": "",
+        "time": "1:00 PM",
+        "title": "Margaret & Creative: The Trilogy",
+        "location": "713 - Operations Meeting Room",
         "role": "Seacoast",
         "fyi": false,
-        "start": "15:30",
-        "end": "16:00"
+        "start": "13:00",
+        "end": "14:00"
       },
       {
-        "time": "3:45 PM",
-        "title": "Zelda’s Violin Lesson",
-        "location": "358 Camelot Dr.",
+        "time": "1:45 PM",
+        "title": "Lil Informance- hair up",
+        "location": "",
         "role": "Personal",
         "fyi": false,
-        "start": "15:45",
-        "end": "16:15"
+        "start": "13:45",
+        "end": "14:00"
+      },
+      {
+        "time": "6:30 PM",
+        "title": "MDWK",
+        "location": "750 Long Point Rd",
+        "role": "Seacoast",
+        "fyi": false,
+        "start": "18:30",
+        "end": "20:30"
       }
     ],
     "scheduleDays": [
-      {
-        "date": "2026-12-16",
-        "events": [
-          {
-            "time": "12:00 PM",
-            "title": "Book Club: Mac Lake's Leading Others",
-            "location": "Microsoft Teams Meeting",
-            "role": "Seacoast",
-            "fyi": false,
-            "start": "12:00",
-            "end": "13:00"
-          },
-          {
-            "time": "12:00 PM",
-            "title": "Creative Lunch",
-            "location": "Microsoft Teams Meeting",
-            "role": "Seacoast",
-            "fyi": true,
-            "start": "12:00",
-            "end": "13:00"
-          },
-          {
-            "time": "1:00 PM",
-            "title": "Margaret & Creative: The Trilogy",
-            "location": "713 - Operations Meeting Room",
-            "role": "Seacoast",
-            "fyi": false,
-            "start": "13:00",
-            "end": "14:00"
-          },
-          {
-            "time": "1:45 PM",
-            "title": "Lil Informance- hair up",
-            "location": "",
-            "role": "Personal",
-            "fyi": false,
-            "start": "13:45",
-            "end": "14:00"
-          },
-          {
-            "time": "6:30 PM",
-            "title": "MDWK",
-            "location": "750 Long Point Rd",
-            "role": "Seacoast",
-            "fyi": false,
-            "start": "18:30",
-            "end": "20:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-17",
         "events": [
@@ -595,6 +516,36 @@
             "end": "16:15"
           }
         ]
+      },
+      {
+        "date": "2026-12-23",
+        "events": [
+          {
+            "time": "All day",
+            "title": "Christmas Break",
+            "location": "",
+            "role": "Personal",
+            "fyi": false
+          },
+          {
+            "time": "3:00 PM",
+            "title": "Christmas Eve Dream Team Rally",
+            "location": "Breezeway",
+            "role": "Seacoast",
+            "fyi": false,
+            "start": "15:00",
+            "end": "15:30"
+          },
+          {
+            "time": "6:30 PM",
+            "title": "MDWK",
+            "location": "750 Long Point Rd",
+            "role": "Seacoast",
+            "fyi": false,
+            "start": "18:30",
+            "end": "20:30"
+          }
+        ]
       }
     ],
     "muse": {
@@ -614,11 +565,6 @@
           "text": "Pick a new vacuum with Hannah: the Shark Rocket HV301 or the step-up Shark PowerDetect HZ4002.",
           "role": "Personal",
           "logged": "Dec 8"
-        },
-        {
-          "text": "Book Tampa flights for the Ritchie Foundation trip (out Jan 20 evening, back Jan 23 evening). Both legs show not booked.",
-          "role": null,
-          "logged": "Dec 10"
         }
       ],
       "notInVault": [
@@ -647,20 +593,20 @@
   },
   "brief": {
     "morningRead": [
-      "Christmas rehearsal Tuesday: the run-through and dress rehearsal fill 10:30 to 3:30, and a new debrief at 3:30 runs into Zelda's violin lesson. Three items are overdue, led by EDIT 20th 12, which yesterday's briefing wrongly said had no date.",
-      "Send the Luke pitch at 5:30, do the circuit at 8, and post the Discussion 8 response before the run-through. Tonight is grading for Wednesday. The Taylor and Chris conversations moved to Jan 4, and the spec sheet and sample list are sent."
+      "Open morning, meetings from noon to 2, and MDWK tonight. Four things are due today: two grading items, EDIT 20th 13 and the article draft. EDIT 20th 12 is done, and Tuesday logged 10.2 hours including the SPS block.",
+      "Send the Luke pitch at 5:30 and lift at 8. The grading fits after MDWK, but the article draft and EDIT 20th 13 need new dates, and Friday, the first day of Christmas Break, is wide open. Tampa trip bookings (flight, rental car, quote) are now in Today."
     ],
-    "watchOut": "Wednesday stacks grading, EDIT 20th 13 and an article draft on an MDWK night.",
+    "watchOut": "Trying to fit four deadlines into a day with MDWK and losing sleep again.",
     "forgetting": [
       {
-        "role": "Seacoast",
-        "title": "Debrief vs violin",
-        "text": "The Christmas Debrief (3:30) was added after the lesson was set. Settle who takes Zelda before the run-through starts."
+        "role": "Freelance",
+        "title": "Tampa trip bookings",
+        "text": "Book the flight (Jan 20 out, Jan 23 back), the rental car, and confirm the quote and agreement."
       },
       {
         "role": "Freelance",
         "title": "Shot list",
-        "text": "New task: review the returned spec sheet and build the shot list for the foundation shoot."
+        "text": "Review the returned spec sheet and build the shot list for the foundation shoot."
       },
       {
         "role": "Seacoast",
@@ -668,31 +614,31 @@
         "text": "The warehouse shoot still overlaps Adam Coaching, the Moody mingle and DIPSmas."
       },
       {
-        "role": "Personal",
-        "title": "Tampa flights",
-        "text": "The Ritchie Foundation trip (Jan 20-23) still shows both flights not booked."
+        "role": "Teaching",
+        "title": "Student check-ins",
+        "text": "Four students have incomplete submissions. A short note before grades close."
       }
     ],
     "whatsNext": [
       {
-        "title": "Post the Discussion 8 response",
-        "text": "Overdue since Dec 13, and it takes 15 minutes."
+        "title": "Grade Discussion 8 and 8-1",
+        "text": "Due today. Tonight after MDWK."
       },
       {
         "title": "Send the Luke pitch",
         "text": "In Today since Dec 7. It could be the first paid SPS coaching client of 2027."
       },
       {
-        "title": "Grade Discussion 8 and 8-1",
-        "text": "Both due Wednesday, which ends with MDWK."
+        "title": "Reschedule EDIT 20th 13 and the article draft",
+        "text": "Both are due today with no open block. Friday is open."
       },
       {
-        "title": "Finish EDIT 20th 12",
-        "text": "Overdue since Dec 14, with EDIT 20th 13 due Wednesday right behind it."
+        "title": "Book the Tampa trip",
+        "text": "Flight, rental car and the quote and agreement for the Ritchie Foundation shoot."
       },
       {
         "title": "Draft Bell Shoals",
-        "text": "The Church Production article is due Sunday, Dec 20. Friday morning is open."
+        "text": "The Church Production article is due Sunday, Dec 20."
       }
     ],
     "opportunities": [
@@ -716,37 +662,37 @@
       {
         "role": "Teaching",
         "level": "High",
-        "why": "Overdue: Discussion 8 response (Dec 13), Outline lectures (Dec 11). Due Wednesday: GRADE Discussion 8 and Assignment 8-1. Grade Assignments 6 is in Today.",
-        "best": "8:30 AM: the Discussion 8 response. Tonight 8-10 PM: the two grading items.",
-        "watch": "Blog Post #9, Website Design and Assignments 7 and 8 are still open with no date."
+        "why": "Due today: GRADE Discussion 8 and Assignment 8-1. Overdue: Discussion 8 response, Outline lectures. In Today: Grade Assignments 6 and 7, check in with 4 students.",
+        "best": "8:30-10 PM after MDWK.",
+        "watch": "Tuesday logged 2.6h of teaching, but nothing is checked off yet."
       },
       {
         "role": "Freelance",
         "level": "High",
-        "why": "EDIT 20th 12 - Dennis Gagnon overdue (Dec 14). In Today: EDIT 24 - Rebecca Rogers, EDIT 27 - Wayne Dennis. Due Wednesday: EDIT 20th 13 - Donna Ritchie. New: build the foundation shot list.",
-        "best": "Wednesday 9 AM-12 or Friday afternoon.",
+        "why": "EDIT 20th 12 is done. Due today: EDIT 20th 13 - Donna Ritchie. In Today: EDIT 09, Tampa flight, rental car, quote and agreement. EDIT 24 and 27 still open, EDIT 20th 14 due Dec 23.",
+        "best": "Friday morning for the edit, Friday afternoon for Tampa bookings.",
         "watch": "Thursday's freelance night is lost to the movie."
       },
       {
         "role": "SPS",
         "level": "High",
-        "why": "Luke pitch waiting since Dec 7, and the 2027 schedule and goals are in Today.",
-        "best": "Morning block 5:30-7:15 AM: the pitch first.",
+        "why": "Status: 1.6h logged Tuesday. The Luke pitch has waited since Dec 7. Today's move: send it.",
+        "best": "Morning block 5:30-7:15 AM, full window: the pitch, then the 2027 schedule and goals.",
         "watch": "Storyteller 101 has an end-of-2026 drop-dead. Christmas Break mornings are the best time to finish it."
+      },
+      {
+        "role": "Writing",
+        "level": "High",
+        "why": "The article draft is due today, Bell Shoals and Send article to Brian Blackmore are due Dec 20.",
+        "best": "Friday 9 AM-12 for both drafts.",
+        "watch": "Blackbird and Better Storytellers articles are due Jan 20."
       },
       {
         "role": "Seacoast",
         "level": "Medium",
-        "why": "Run-through 10:30-2, dress rehearsal 2-3:30, debrief 3:30. Crossroads interview still to confirm.",
-        "best": "Confirm Crossroads during a rehearsal break.",
+        "why": "Meetings noon to 2, MDWK at 6:30. Crossroads interview and Ben Mayer follow-up still open.",
+        "best": "9 AM-12 for Crossroads and Ben Mayer.",
         "watch": "Thursday double booking, offices closed Dec 24."
-      },
-      {
-        "role": "Writing",
-        "level": "Medium",
-        "why": "An article draft is due Wednesday, Bell Shoals Dec 20, and Send article to Brian Blackmore Dec 20.",
-        "best": "Wednesday 5:30 AM for the draft, Friday morning for Bell Shoals.",
-        "watch": "Blackbird and Better Storytellers articles are due Jan 20."
       },
       {
         "role": "Speaking",
@@ -758,8 +704,8 @@
       {
         "role": "Personal",
         "level": "Low",
-        "why": "Violin lesson today, Lil Informance Wednesday, the movie Thursday, Christmas Break from Friday.",
-        "best": "Keep 5-8 PM clear.",
+        "why": "Lil Informance at 1:45, the movie Thursday, Christmas Break from Friday.",
+        "best": "Early family dinner before MDWK.",
         "watch": "Fan install, bathroom bulbs and the Brandon boat follow-up are still open."
       }
     ]
@@ -767,14 +713,14 @@
   "reading": {
     "devotional": {
       "series": "My Utmost for His Highest",
-      "date": "Dec 15",
-      "title": "“APPROVED TO GOD”",
-      "reference": "2 Timothy 2:15",
+      "date": "Dec 16",
+      "title": "WRESTLING BEFORE GOD",
+      "reference": "Ephesians 6:13, 18",
       "summary": [],
       "fullText": [
-        "“Be diligent to present yourself approved to God, a worker who does not need to be ashamed, rightly dividing the word of truth.”",
-        "If you cannot express yourself well on each of your beliefs, work and study until you can. If you don’t, other people may miss out on the blessings that come from knowing the truth. Strive to re-express a truth of God to yourself clearly and understandably, and God will use that same explanation when you share it with someone else. But you must be willing to go through God’s winepress where the grapes are crushed. You must struggle, experiment, and rehearse your words to express God’s truth clearly. Then the time will come when that very expression will become God’s wine of strength to someone else. But if you are not diligent and say, “I’m not going to study and struggle to express this truth in my own words; I’ll just borrow my words from someone else,” then the words will be of no value to you or to others. Try to state to yourself what you believe to be the absolute truth of God, and you will be allowing God the opportunity to pass it on through you to someone else.",
-        "Always make it a practice to stir your own mind thoroughly to think through what you have easily believed. Your position is not really yours until you make it yours through suffering and study. The author or speaker from whom you learn the most is not the one who teaches you something you didn’t know before, but the one who helps you take a truth with which you have quietly struggled, give it expression, and speak it clearly and boldly."
+        "“Take up the whole armor of God . . . praying always . . . .”",
+        "You must learn to wrestle against the things that hinder your communication with God, and wrestle in prayer for other people; but to wrestle with God in prayer is unscriptural. If you ever do wrestle with God, you will be crippled for the rest of your life. If you grab hold of God and wrestle with Him, as Jacob did, simply because He is working in a way that doesn’t meet with your approval, you force Him to put you out of joint (see Genesis 32:24–25). Don’t become a cripple by wrestling with the ways of God, but be someone who wrestles before God with the things of this world, because “we are more than conquerors through Him . . .” (Romans 8:37). Wrestling before God makes an impact in His kingdom. If you ask me to pray for you, and I am not complete in Christ, my prayer accomplishes nothing. But if I am complete in Christ, my prayer brings victory all the time. Prayer is effective only when there is completeness—“take up the whole armor of God . . . .”",
+        "Always make a distinction between God’s perfect will and His permissive will, which He uses to accomplish His divine purpose for our lives. God’s perfect will is unchangeable. It is with His permissive will, or the various things that He allows into our lives, that we must wrestle before Him. It is our reaction to these things allowed by His permissive will that enables us to come to the point of seeing His perfect will for us. “We know that all things work together for good to those who love God . . .” (Romans 8:28)—to those who remain true to God’s perfect will—His calling in Christ Jesus. God’s permissive will is the testing He uses to reveal His true sons and daughters. We should not be spineless and automatically say, “Yes, it is the Lord’s will.” We don’t have to fight or wrestle with God , but we must wrestle before God with things. Beware of lazily giving up. Instead, put up a glorious fight and you will find yourself empowered with His strength."
       ]
     },
     "prayer": [
@@ -793,37 +739,37 @@
       "Stephanie Lippi"
     ],
     "creative": {
-      "date": "Dec 15",
+      "date": "Dec 16",
       "title": "",
       "summary": "",
       "paragraphs": [
-        "I used to think being nervous about launching something new was a sign of weakness or a lack of confidence in one’s ability. Now, I realize that it’s actually a big part of doing things you deem worthwhile.",
-        "Nerves are a sign that you care about your work. If you never get nervous about what you’re putting out into the world, it could mean that you don’t think your work is important enough to fret over. If you value the work you do, you should on occasion feel a little nervous about whether it will hit the mark and create the value you intended.",
-        "Nerves are a sign that you know you can still improve. If you never get nervous, it means that you believe yourself to be at the very top of your game and there is no room for improvement. One of the reasons I get nervous when I launch something is that I know there is always something more I could have done to tweak it and make it better, but perfect is the enemy of great.",
-        "Nerves are a sign that you respect your audience. If you respect the people you serve, you will feel a little nervous about whether your work will truly hit the mark for them. I greatly respect the people I have the honor of creating for and working with, and I want to ensure that I deliver something that’s worthy of them.",
-        "Don’t mistake nervousness for weakness. It means you care deeply about your work."
+        "I have had conversations with people at the top of their industry or craft. In fact, some of them are household names. You know the one overriding thing that I kept thinking after I met them? They are—just like me, just like you—figuring it out as they go along.",
+        "There is a myth that many people carry around that convinces them that some people just have things all figured out, and if they could simply figure out the secret that they know, everything would lock into place. Only the secret doesn’t exist. They are—mostly—just figuring it out as they go along like the rest of us.",
+        "Yes, experience yields wisdom. Yes, as they get better at their craft, they discover some shortcuts or leverage some economies of scale that the rest of us don’t have access to. But for the most part, they are just figuring it out as they go along.",
+        "There is no secret out there for you to discover. The path forward is to make things, learn, grow, and figure it out as you go along.",
+        "Even the people at the top of their craft or industry are mostly figuring it out as they go along."
       ],
-      "question": "Are you nervous about any of your work? Why? What does it mean?"
+      "question": "Have you ever been discouraged because you couldn’t seem to figure out the secret?"
     }
   },
   "fitness": {
-    "eyebrow": "Tomorrow · Wednesday · Back & Triceps",
+    "eyebrow": "Wednesday · Back & Triceps",
     "stats": [
       {
-        "value": "1,893",
-        "label": "kcal avg, Dec 8-14"
+        "value": "1,730",
+        "label": "kcal avg, Dec 9-15"
       },
       {
-        "value": "122",
-        "label": "g protein avg, Dec 8-14"
+        "value": "104",
+        "label": "g protein avg, Dec 9-15"
       },
       {
-        "value": "5.9",
-        "label": "h sleep avg, Dec 8-14"
+        "value": "6.2",
+        "label": "h sleep avg, Dec 9-15"
       },
       {
-        "value": "4,350",
-        "label": "steps avg, Dec 8-14"
+        "value": "4,497",
+        "label": "steps avg, Dec 9-15"
       }
     ],
     "progress": [
@@ -833,22 +779,22 @@
       },
       {
         "label": "Nutrition",
-        "text": "The 6 logged days Dec 8-14 averaged 1,893 kcal (415 under 2,308) and 122g protein (78 short). Only Dec 8 hit 180g. Dec 13 has nothing logged, Dec 12 no dinner, and Monday Dec 14 only breakfast and lunch (1,330 kcal, 102g)."
+        "text": "The 6 logged days Dec 9-15 averaged 1,730 kcal (578 under 2,308) and 104g protein (96 short). No day hit 180g. Monday and Tuesday have no dinner logged (Tuesday 1,059 kcal, 72g), and Dec 13 has nothing."
       },
       {
         "label": "Strength",
-        "text": "No session logged since Dec 10. Monday's Chest & Biceps is not in the strength log. If you lifted, log it."
+        "text": "No session logged since Dec 10. Monday's Chest & Biceps is still not in the strength log. Rows stay at 90 lb today until all three sets hit 10."
       },
       {
         "label": "Recovery",
-        "text": "Dec 8-14 averaged 5.9h. Monday night 6.0h. RHR 63 vs a 61 average, HRV 29 vs 32 (about 10% low): recovery normal, but short sleep is adding up."
+        "text": "Dec 9-15 averaged 6.2h. Monday night 7.2h, the best since Friday. RHR 65 vs a 63 average, HRV 25 vs 31: a little strained, so keep today's lift at working weights."
       },
       {
         "label": "Activity",
-        "text": "About 4,350 steps a day Dec 8-14 (from Wellness). Monday only 2,212 with no zone minutes. No walks recorded."
+        "text": "About 4,500 steps a day Dec 9-15 (from Wellness). Tuesday 4,411 steps with 38 zone minutes. No walks recorded."
       }
     ],
-    "closing": "Circuit at 8 before the run-through, pack all three meals, and log dinner tonight. Lights out by 10:30.",
+    "closing": "Lift at 8, pack lunch and dinner for MDWK, and log dinner tonight. Grading after MDWK, then lights out by 10:30 if you can.",
     "goals": [
       {
         "name": "Strength sessions",
@@ -872,13 +818,13 @@
       },
       {
         "name": "Sleep (7h+)",
-        "done": 0,
+        "done": 1,
         "total": 5
       }
     ],
-    "goalsNote": "Monday's Chest & Biceps isn't logged, so strength shows 0 of 3. Protein Monday 102g, sleep 6.0h. Circuits and walks can't be counted while Apple Health is stale.",
+    "goalsNote": "Sleep 1 of 5 (Monday night 7.2h). Strength 0 of 3: Monday's Chest & Biceps isn't logged. Circuits and walks can't be counted while Apple Health is stale.",
     "workout": {
-      "label": "Tomorrow's workout · Wednesday",
+      "label": "Today's workout · Wednesday",
       "title": "Back & Triceps",
       "date": "2026-12-16",
       "lines": [
@@ -942,6 +888,26 @@
           "Calf raises",
           "Stretch goal: +5 reps on one exercise"
         ]
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Off Day Circuit",
+        "lines": [
+          "15 reps x 3 sets each, about 10-15 min at home",
+          "Bodyweight squats",
+          "Sit-ups",
+          "Kettlebell swings",
+          "Calf raises",
+          "Stretch goal: +5 reps on one exercise"
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Back & Triceps",
+        "lines": [
+          "Back (pick 3): wide grip, reverse close grip or V-bar lat pulldowns, bent over rows, dumbbell pullovers, one arm rows",
+          "Triceps (pick 3): behind the head dumbbell press, close grip barbell press, tricep dips, pressdowns, skull crushers, reverse grip bench"
+        ]
       }
     ],
     "split": [
@@ -979,7 +945,7 @@
       "Rows 90 lb on Dec 10: 10, 10, 7, marked struggled. Stay at 90 until all three sets hit 10.",
       "Close grip bench struggled again Dec 10 (70 lb, then 50). Pick one weight and hold it for all three sets.",
       "Tricep pushdown moved up to 80 lb on Dec 10, and assisted pull-ups held at 120 for 3 x10.",
-      "Legs & Shoulders last logged Oct 9 and was missed again last week. Friday is the next chance."
+      "Legs & Shoulders last logged Oct 9. Friday, the first day of the break, is open for it."
     ],
     "macroTargets": {
       "cal": 2308,
@@ -1081,10 +1047,31 @@
       {
         "id": "week",
         "label": "This week",
-        "total": "0.0",
+        "total": "10.2",
         "caption": "Dec 14 week · logged so far",
-        "note": "Nothing logged Monday or yet today. Last week closed at 29.7h, with Smartphone Storytellers at 2.0h against a rough 9-11h plan. Start the timer for the 5:30 block.",
-        "rows": [],
+        "note": "Tuesday logged 10.2h: Seacoast 6.0h, Smartphone Storytellers 1.6h, Teaching 2.6h (CSU and Moody). Monday was blank. SPS is at 1.6h against a rough 9-11h weekly plan, so the morning blocks need to hold through Friday.",
+        "rows": [
+          {
+            "name": "Seacoast Church",
+            "hours": 6.0,
+            "role": "Seacoast"
+          },
+          {
+            "name": "Smartphone Storytellers",
+            "hours": 1.6,
+            "role": "SPS"
+          },
+          {
+            "name": "CSU",
+            "hours": 1.3,
+            "role": "Teaching"
+          },
+          {
+            "name": "Moody",
+            "hours": 1.3,
+            "role": "Teaching"
+          }
+        ],
         "days": [
           {
             "day": "Mon",
@@ -1092,6 +1079,10 @@
           },
           {
             "day": "Tue",
+            "hours": 10.2
+          },
+          {
+            "day": "Wed",
             "hours": 0.0
           }
         ]
@@ -1207,27 +1198,6 @@
     "focus": [
       {
         "role": "Teaching",
-        "title": "Discussion 8 response",
-        "text": "RESPOND to Discussion 8 Digital Tools & Your Thoughts.",
-        "when": "Dec 13",
-        "overdue": true
-      },
-      {
-        "role": "Freelance",
-        "title": "EDIT 20th 12 - Dennis Gagnon",
-        "text": "Overdue 20th anniversary edit for American Integrity.",
-        "when": "Dec 14",
-        "overdue": true
-      },
-      {
-        "role": "SPS",
-        "title": "Pitch Luke",
-        "text": "Pitch Luke on Smartphone Storytellers. In Today since Dec 7.",
-        "when": "Dec 15",
-        "overdue": false
-      },
-      {
-        "role": "Teaching",
         "title": "Discussion 8 and 8-1 grading",
         "text": "GRADE Discussion 8, GRADE Assignment 8-1 Final Webpost.",
         "when": "Dec 16",
@@ -1242,6 +1212,27 @@
       },
       {
         "role": "Writing",
+        "title": "Draft article",
+        "text": "Article draft due today.",
+        "when": "Dec 16",
+        "overdue": false
+      },
+      {
+        "role": "Teaching",
+        "title": "Discussion 8 response",
+        "text": "RESPOND to Discussion 8 Digital Tools & Your Thoughts.",
+        "when": "Dec 13",
+        "overdue": true
+      },
+      {
+        "role": "SPS",
+        "title": "Pitch Luke",
+        "text": "Pitch Luke on Smartphone Storytellers. In Today since Dec 7.",
+        "when": "Dec 16",
+        "overdue": false
+      },
+      {
+        "role": "Writing",
         "title": "Bell Shoals article",
         "text": "Church Production Article - Bell Shoals, and send the article to Brian Blackmore.",
         "when": "Dec 20",
@@ -1249,11 +1240,6 @@
       }
     ],
     "overdue": [
-      {
-        "title": "EDIT 20th 12 - Dennis Gagnon",
-        "role": "Freelance",
-        "due": "Dec 14"
-      },
       {
         "title": "RESPOND to Discussion 8 Digital Tools & Your Thoughts",
         "role": "Teaching",
@@ -1269,7 +1255,7 @@
       {
         "role": "Seacoast",
         "area": "Seacoast",
-        "roleEvaluation": "Christmas rehearsal day today, a double-booked Thursday, offices closed from Dec 24.",
+        "roleEvaluation": "Meetings and MDWK today, a double-booked Thursday, then Christmas Break and offices closed from Dec 24.",
         "blocks": [
           {
             "label": "Active projects",
@@ -1294,7 +1280,7 @@
             "lines": [
               "Decide what gives on Dec 17: the warehouse shoot overlaps Adam Coaching.",
               "Confirm the Crossroads interview date.",
-              "Run 'flag my invites' for the 11 open invites."
+              "Run 'flag my invites' for the 10 open invites."
             ]
           },
           {
@@ -1302,7 +1288,6 @@
             "lines": [
               "Open: CONFIRM interview with Maddie Kelly or the Crossroads film team",
               "Open: Follow up with Ben Mayer to get stories",
-              "Tue Dec 15: Christmas run-through 10:30, Dress Rehearsal 2:00, Christmas Debrief 3:30",
               "Wed Dec 16: Book Club, Margaret & Creative, MDWK 6:30 PM",
               "Thu Dec 17: Warehouse shoot with Kinect 9-12, Adam Coaching 9, DIPSmas 11:30"
             ]
@@ -1312,7 +1297,7 @@
       {
         "role": "Teaching",
         "area": "Teaching",
-        "roleEvaluation": "Behind: two items overdue, two grading items due Wednesday.",
+        "roleEvaluation": "Grading due today, two items overdue, 2.6h logged Tuesday.",
         "blocks": [
           {
             "label": "Active projects",
@@ -1326,10 +1311,9 @@
           {
             "label": "This week",
             "lines": [
+              "Wed Dec 16: GRADE Discussion 8, GRADE Assignment 8-1 Final Webpost",
               "Overdue: RESPOND to Discussion 8 (Dec 13), Outline lectures (Dec 11)",
-              "In Today: Grade Assignmens 6",
-              "Open, no date: GRADE Blog Post #9, Website Design (final), Grade Assignments 7 and 8",
-              "Wed Dec 16: GRADE Discussion 8, Assignment 8-1 Final Webpost",
+              "In Today: Grade Assignmens 6, Grade Assignments 7, CHECK IN with 4 students on incomplete submissions, CHECK for assignments to grade",
               "Thu Dec 17: Moody President's Christmas Mingle"
             ]
           },
@@ -1345,8 +1329,7 @@
           {
             "label": "Suggestions",
             "lines": [
-              "Today 8:30 AM: post the Discussion 8 response.",
-              "Tonight 8-10 PM: Discussion 8 and 8-1 grading.",
+              "Tonight after MDWK: Discussion 8 response, then both grading items.",
               "Give Outline lectures a new date over Christmas Break."
             ]
           }
@@ -1355,7 +1338,7 @@
       {
         "role": "Freelance",
         "area": "Freelance",
-        "roleEvaluation": "Behind: EDIT 20th 12 overdue, EDIT 20th 13 due Wednesday. Spec sheet and sample list sent.",
+        "roleEvaluation": "EDIT 20th 12 done. EDIT 20th 13 due today, Tampa trip bookings now in Today.",
         "blocks": [
           {
             "label": "Active projects",
@@ -1369,11 +1352,11 @@
           {
             "label": "This week",
             "lines": [
-              "Overdue: EDIT 20th 12 - Dennis Gagnon (Dec 14)",
-              "In Today: EDIT 24 - Rebecca Rogers, EDIT 27 - Wayne Dennis",
-              "New: Review the returned spec sheet and build the shot list",
-              "Done: spec sheet to the foundation, sample list",
-              "Wed Dec 16: EDIT 20th 13 - Donna Ritchie"
+              "Wed Dec 16: EDIT 20th 13 - Donna Ritchie",
+              "In Today: EDIT 09 Community & Philanthropy",
+              "In Today: Book flight (Jan 20 out, Jan 23 back), Book rental car, Confirm quote and agreement",
+              "Open: EDIT 24 - Rebecca Rogers, EDIT 27 - Wayne Dennis, Review the returned spec sheet and build the shot list",
+              "Done: EDIT 20th 12 - Dennis Gagnon"
             ]
           },
           {
@@ -1389,7 +1372,7 @@
           {
             "label": "Suggestions",
             "lines": [
-              "Wednesday 9-12 or Friday afternoon: EDIT 20th 12, then 20th 13.",
+              "Friday: EDIT 20th 13 if it slips, then the Tampa bookings.",
               "Build the shot list before the break."
             ]
           }
@@ -1435,7 +1418,7 @@
       {
         "role": "Writing",
         "area": "Writing",
-        "roleEvaluation": "Article draft due Wednesday, Bell Shoals and the Brian Blackmore article due Dec 20.",
+        "roleEvaluation": "Article draft due today, Bell Shoals and the Brian Blackmore article due Dec 20.",
         "blocks": [
           {
             "label": "Active projects",
@@ -1507,7 +1490,6 @@
           {
             "label": "This week",
             "lines": [
-              "Tue Dec 15: Zelda's violin lesson 3:45 (overlaps the Christmas Debrief)",
               "Wed Dec 16: Lil Informance 1:45",
               "Thu Dec 17: Avengers: Doomsday 6 PM",
               "Fri Dec 18: Christmas Break begins",
@@ -1546,57 +1528,12 @@
         ]
       }
     ],
-    "calendarNote": "30-day calendar from the Mac's 3:00 AM weekly-data.txt (the refresh script can't run from this session). Creative Lunch on Dec 16 is flagged not attending. 11 invites still need a flag.",
+    "calendarNote": "30-day calendar from the Mac's 3:00 AM weekly-data.txt (the refresh script can't run from this session). Creative Lunch on Dec 16 is flagged not attending. 10 invites still need a flag.",
     "calendar": [
       {
         "kicker": "This week",
         "title": "Week of Dec 14",
         "rows": [
-          {
-            "day": "Tue 12/15",
-            "date": "2026-12-15",
-            "time": "10:30 AM",
-            "title": "Christmas Run Through Before Run Through before Run Through",
-            "fyi": false,
-            "start": "10:30",
-            "end": "14:00"
-          },
-          {
-            "day": "",
-            "date": "2026-12-15",
-            "time": "12:00 PM",
-            "title": "AI Training Session 2a: Optional AI Q&A",
-            "fyi": false,
-            "start": "12:00",
-            "end": "13:00"
-          },
-          {
-            "day": "",
-            "date": "2026-12-15",
-            "time": "2:00 PM",
-            "title": "Christmas Dress Rehearsal",
-            "fyi": false,
-            "start": "14:00",
-            "end": "15:30"
-          },
-          {
-            "day": "",
-            "date": "2026-12-15",
-            "time": "3:30 PM",
-            "title": "Christmas Debrief",
-            "fyi": false,
-            "start": "15:30",
-            "end": "16:00"
-          },
-          {
-            "day": "",
-            "date": "2026-12-15",
-            "time": "3:45 PM",
-            "title": "Zelda’s Violin Lesson",
-            "fyi": false,
-            "start": "15:45",
-            "end": "16:15"
-          },
           {
             "day": "Wed 12/16",
             "date": "2026-12-16",
@@ -1762,6 +1699,15 @@
           {
             "day": "Wed 12/23",
             "date": "2026-12-23",
+            "time": "3:00 PM",
+            "title": "Christmas Eve Dream Team Rally",
+            "fyi": false,
+            "start": "15:00",
+            "end": "15:30"
+          },
+          {
+            "day": "",
+            "date": "2026-12-23",
             "time": "6:30 PM",
             "title": "MDWK",
             "fyi": false,
@@ -1774,6 +1720,15 @@
             "time": "All day",
             "title": "Seacoast Offices Closed [After Christmas Refresh & New Years Holiday] (through Jan 1)",
             "fyi": false
+          },
+          {
+            "day": "",
+            "date": "2026-12-24",
+            "time": "10:00 AM",
+            "title": "Christmas Eve Dream Team Rally",
+            "fyi": false,
+            "start": "10:00",
+            "end": "10:30"
           },
           {
             "day": "Sun 12/27",
