@@ -728,7 +728,7 @@
     }
   },
   "fitness": {
-    "eyebrow": "Thursday · Off Day Circuit",
+    "eyebrow": "Tomorrow · Friday · Legs & Shoulders",
     "stats": [
       {
         "value": "1,717",
@@ -799,28 +799,16 @@
     ],
     "goalsNote": "Sleep is 0 of 5: Wellness revised Monday night to 6.7h. Strength 0 of 3 with nothing logged since Dec 10. Circuits and walks can't be counted while Apple Health is stale.",
     "workout": {
-      "label": "Today's workout · Thursday",
-      "title": "Off Day Circuit",
-      "date": "2026-12-17",
+      "label": "Tomorrow's workout · Friday",
+      "title": "Legs & Shoulders",
+      "date": "2026-12-18",
       "lines": [
-        "15 reps x 3 sets each, about 10-15 min at home",
-        "Bodyweight squats",
-        "Sit-ups",
-        "Kettlebell swings",
-        "Calf raises",
-        "Stretch goal: +5 reps on one exercise",
-        "The 8-9 AM window is open, but the warehouse shoot and coaching both start at 9:00. Do the circuit right at 8:00 so you can leave on time."
+        "Legs: leg extensions, leg press (rotate foot position), stiff leg deadlifts",
+        "Shoulders (pick 3): front raises, side laterals, dumbbell upright rows, shrugs, dumbbell press",
+        "Workout window clear, 8-9 AM. First day of Christmas break, and nothing on the calendar until 2:30."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2026-12-18",
-        "title": "Legs & Shoulders",
-        "lines": [
-          "Legs: leg extensions, leg press (rotate foot position), stiff leg deadlifts",
-          "Shoulders (pick 3): front raises, side laterals, dumbbell upright rows, shrugs, dumbbell press"
-        ]
-      },
       {
         "date": "2026-12-19",
         "title": "Rest day",
@@ -920,7 +908,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Busy day away from home: the warehouse shoot, the Christmas parties and the 6:00 movie cover four meal windows. Pack Snack 1, lunch, dinner and the evening shake.",
+    "macroNote": "Training day. Theo's birthday party (2:30-5:30) covers Snack 2, so bring it along. Every other meal is at home.",
     "meals": [
       {
         "slot": "Morning Coffee",
@@ -989,46 +977,16 @@
     ],
     "dinnerCall": {
       "title": "Dinner call: chicken",
-      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g, and it travels better. Eat it early before the 6:00 movie if you can. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
+      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it, especially after leg day. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
     },
     "alert": null,
     "pack": {
-      "count": "4 meals away from home",
+      "count": "1 meal away from home",
       "items": [
         {
-          "slot": "Snack 1",
-          "when": "Warehouse shoot, 9:00 AM-12:00 PM",
-          "text": "Cocoa Crispy's protein shake in a shaker bottle."
-        },
-        {
-          "slot": "Lunch",
-          "when": "Christmas Mingle and DIPSmas, 11:00 AM-1:00 PM",
-          "text": "PLN meal in the insulated bag plus the whey shake. Party food is a bonus, not the plan."
-        },
-        {
-          "slot": "Dinner",
-          "when": "Avengers: Doomsday, 6:00 PM",
-          "text": "Prepped chicken and rice in a container, or eat it at home before you leave."
-        },
-        {
-          "slot": "Evening Snack",
-          "when": "Movie runs to 9:00 PM",
-          "text": "Casein shake travels fine. Save the mini cone for when you get home."
-        },
-        {
-          "slot": "Eating out",
-          "when": "If a meal falls through",
-          "text": "Chick-fil-A: 12 ct grilled nuggets, side salad, fruit cup (about 350 cal, 44g protein)."
-        },
-        {
-          "slot": "Eating out",
-          "when": "If a meal falls through",
-          "text": "McDonald's: grilled chicken sandwich, side salad, apple slices (about 410 cal, 38g protein)."
-        },
-        {
-          "slot": "Eating out",
-          "when": "If a meal falls through",
-          "text": "Subway: rotisserie chicken chopped salad, extra chicken if available (about 190-240 cal, 25-30g protein)."
+          "slot": "Snack 2",
+          "when": "Theo's birthday, 2:30 PM",
+          "text": "Clementines or an applesauce pouch."
         }
       ]
     }
