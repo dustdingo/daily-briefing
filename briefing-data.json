@@ -1,141 +1,99 @@
 {
   "schemaVersion": 1,
-  "title": "Briefing 12-18",
-  "date": "2026-12-18",
-  "dateLabel": "Friday, December 18",
-  "generatedAt": "Friday, December 18, 2026 at 4:17 AM ET",
+  "title": "Briefing 12-19",
+  "date": "2026-12-19",
+  "dateLabel": "Saturday, December 19",
+  "generatedAt": "Saturday, December 19, 2026 at 4:17 AM ET",
   "today": {
     "weather": {
-      "hi": 60,
-      "lo": 41,
-      "feelsLike": "~60°",
-      "humidity": "76% (last reading Thursday morning)",
-      "summary": "Sunny and dry. No advisories. Dry through Monday, rain returns Tuesday."
+      "hi": 57,
+      "lo": 33,
+      "feelsLike": "~57°",
+      "humidity": "46% (last reading Friday afternoon)",
+      "summary": "Mostly sunny and cool, dry. A frosty start near freezing. No advisories. Dry through Monday, showers possible Tuesday."
     },
     "gamePlan": [
       {
         "label": "Protect",
         "tone": "ok",
-        "text": "Legs & Shoulders at 8. It has been missed since Oct 9."
+        "text": "Family from 11 on. Rest day, no workout."
       },
       {
         "label": "Pressure",
         "tone": "warn",
-        "text": "The article draft is due today, and Bell Shoals and the Brian Blackmore article are due Sunday."
+        "text": "Writing is stacked: the article draft (due Friday) plus Bell Shoals and the Brian Blackmore article, both due tomorrow."
       },
       {
         "label": "Tonight",
         "tone": "neutral",
-        "text": "Protected family night, after Theo's birthday party (2:30-5:30)."
+        "text": "Family. Nothing on the calendar."
       },
       {
         "label": "Watch out",
         "tone": "warn",
-        "text": "Assignment 8-1 grading is two days late, and the Luke pitch is eleven days in Today."
+        "text": "Sunday is church and a 3-7 party, so today's morning is the last real window for the writing."
       }
     ],
     "priorities": [
       {
+        "title": "Church Production Article - Bell Shoals",
+        "role": "Writing",
+        "due": "Tomorrow (Dec 20)",
+        "overdue": false,
+        "next": "9:30-11 AM: finish the draft and send it to Brian Blackmore."
+      },
+      {
         "title": "Draft article",
         "role": "Writing",
-        "due": "Today",
-        "overdue": false,
-        "next": "9 AM: write the draft before anything else, then start Bell Shoals."
+        "due": "Overdue (Dec 18)",
+        "overdue": true,
+        "next": "If it is the same piece as Bell Shoals, check both off together. If not, give it a new date."
       },
       {
         "title": "Pitch Luke on Smartphone Storytellers",
         "role": "SPS",
         "due": "In Today since Dec 7",
         "overdue": false,
-        "next": "5:30 AM: send it, then revisit the 2027 schedule and goals."
-      },
-      {
-        "title": "GRADE Assignment 8-1 Final Webpost",
-        "role": "Teaching",
-        "due": "Overdue (Dec 16)",
-        "overdue": true,
-        "next": "Grade it right after lunch, before the party."
+        "next": "8:00 AM: send the pitch first thing in the work block."
       }
     ],
-    "sequenceNote": "Christmas Break starts today. Nothing on the calendar until Theo's party at 2:30.",
+    "sequenceNote": "Christmas Break Saturday. Optional work block this morning, then family.",
     "sequence": [
       {
-        "time": "5:00-5:30 AM",
-        "start": "05:00",
-        "end": "05:30",
-        "what": "Bible study, prayer, planning."
+        "time": "7:00-8:00 AM",
+        "start": "07:00",
+        "end": "08:00",
+        "what": "Bible study, prayer, slow start."
       },
       {
-        "time": "5:30-7:15 AM",
-        "start": "05:30",
-        "end": "07:15",
-        "what": "Smartphone Storytellers: send the Luke pitch, then revisit the 2027 schedule and goals."
-      },
-      {
-        "time": "8:00-9:00 AM",
+        "time": "8:00-9:30 AM",
         "start": "08:00",
-        "end": "09:00",
-        "what": "Gym: Legs & Shoulders."
+        "end": "09:30",
+        "what": "Smartphone Storytellers: send the Luke pitch, then Storyteller 101 b-roll and edit."
       },
       {
-        "time": "9:00 AM-12:00 PM",
-        "start": "09:00",
-        "end": "12:00",
-        "what": "Writing: the article draft (due today), then start Bell Shoals (due Sunday)."
+        "time": "9:30-11:00 AM",
+        "start": "09:30",
+        "end": "11:00",
+        "what": "Writing: Bell Shoals and the article draft. The Saturday block is normally SPS only; this is a one-off for tomorrow's deadline."
       },
       {
-        "time": "12:30-2:15 PM",
-        "start": "12:30",
-        "end": "14:15",
-        "what": "Teaching: GRADE Assignment 8-1. Then Freelance: book the rental car and confirm the quote."
+        "time": "11:00 AM-5:00 PM",
+        "start": "11:00",
+        "end": "17:00",
+        "what": "Family. Dry and sunny, a good outside day."
       },
       {
-        "time": "2:30-5:30 PM",
-        "start": "14:30",
-        "end": "17:30",
-        "what": "Theo's birthday at Yeamans Hall Gym."
-      },
-      {
-        "time": "5:30-8:00 PM",
-        "start": "17:30",
+        "time": "5:00-8:00 PM",
+        "start": "17:00",
         "end": "20:00",
-        "what": "Protected family night."
+        "what": "Family evening."
       }
     ],
     "sequenceDays": [
       {
-        "date": "2026-12-19",
-        "note": "Saturday, partly cloudy and cold (56/33), dry. Rest day.",
-        "sequence": [
-          {
-            "time": "7:00-8:00 AM",
-            "start": "07:00",
-            "end": "08:00",
-            "what": "Bible study, prayer, slow start."
-          },
-          {
-            "time": "8:00-11:00 AM",
-            "start": "08:00",
-            "end": "11:00",
-            "what": "Optional work block: Smartphone Storytellers first (Storyteller 101), or Bell Shoals if it is still unfinished."
-          },
-          {
-            "time": "11:00 AM-5:00 PM",
-            "start": "11:00",
-            "end": "17:00",
-            "what": "Family."
-          },
-          {
-            "time": "5:00-8:00 PM",
-            "start": "17:00",
-            "end": "20:00",
-            "what": "Family evening."
-          }
-        ]
-      },
-      {
         "date": "2026-12-20",
-        "note": "Sunny (56/36). Church, then Elizabeth's farewell party in Summerville. Bell Shoals and the Brian Blackmore article are due today.",
+        "note": "Mostly sunny (55/40). Church, then Elizabeth's farewell party in Summerville. Bell Shoals and the Brian Blackmore article are due today.",
         "sequence": [
           {
             "time": "8:00-9:00 AM",
@@ -153,7 +111,7 @@
             "time": "11:00 AM-2:30 PM",
             "start": "11:00",
             "end": "14:30",
-            "what": "Family. Send the Bell Shoals article to Brian if it is finished."
+            "what": "Family."
           },
           {
             "time": "3:00-7:00 PM",
@@ -171,7 +129,7 @@
       },
       {
         "date": "2026-12-21",
-        "note": "Back to Seacoast: filming with Walters all day, plus the Weekend Debrief at 9 and Film Team Weekly at 10:30. Partly cloudy, 62.",
+        "note": "Seacoast: filming with Walters all day, plus the Weekend Debrief at 9 and Film Team Weekly at 10:30. Partly cloudy, 61.",
         "sequence": [
           {
             "time": "5:00-5:30 AM",
@@ -210,28 +168,76 @@
             "what": "Household, admin and Freelance: EDIT 20th 14 - Toni Logan (due Wednesday)."
           }
         ]
+      },
+      {
+        "date": "2026-12-22",
+        "note": "Warmer (68/59), partly cloudy with a chance of showers. Violin lesson at 3:45. Rain gets heavier Wednesday.",
+        "sequence": [
+          {
+            "time": "5:00-5:30 AM",
+            "start": "05:00",
+            "end": "05:30",
+            "what": "Bible study, prayer, planning."
+          },
+          {
+            "time": "5:30-7:15 AM",
+            "start": "05:30",
+            "end": "07:15",
+            "what": "Smartphone Storytellers: Storyteller 101 b-roll and edit."
+          },
+          {
+            "time": "8:00-8:30 AM",
+            "start": "08:00",
+            "end": "08:30",
+            "what": "Off Day Circuit at home (15 min)."
+          },
+          {
+            "time": "9:00 AM-3:30 PM",
+            "start": "09:00",
+            "end": "15:30",
+            "what": "Seacoast work. Confirm the Crossroads interview before offices close Thursday."
+          },
+          {
+            "time": "3:30-4:30 PM",
+            "start": "15:30",
+            "end": "16:30",
+            "what": "Zelda's violin lesson in Goose Creek (3:45)."
+          },
+          {
+            "time": "5:00-8:00 PM",
+            "start": "17:00",
+            "end": "20:00",
+            "what": "Family."
+          },
+          {
+            "time": "8:00-10:00 PM",
+            "start": "20:00",
+            "end": "22:00",
+            "what": "Teaching: GRADE Assignment 8-1, then Grade Assignments 6, 7 and 8."
+          }
+        ]
       }
     ],
     "headsUp": [
       {
         "kind": "Deadline",
         "role": "Writing",
-        "text": "Due today: Draft article. Due Sunday: Church Production Article - Bell Shoals and Send article to Brian Blackmore."
+        "text": "Due tomorrow: Church Production Article - Bell Shoals and Send article to Brian Blackmore. Draft article was due Friday and is still open."
       },
       {
         "kind": "Overdue",
         "role": "Teaching",
-        "text": "Overdue: GRADE Assignment 8-1 (Dec 16) and Outline lectures (Dec 11). Grade Assignments 6 and 7 are back in Today."
+        "text": "Overdue: GRADE Assignment 8-1 (Dec 16) and Outline lectures (Dec 11). Grade Assignments 6, 7 and now 8 are in Today."
       },
       {
         "kind": "Deadline",
         "role": "Freelance",
-        "text": "In Today: EDIT 05, EDIT 08 Core Values (new) and EDIT 09, plus the rental car and quote. EDIT 20th 14 is due Wednesday, and EDIT 20th 13 is open with no date."
+        "text": "EDIT 20th 14 - Toni Logan is due Wednesday. In Today: EDIT 05, 08 and 09, the rental car, and the quote and agreement."
       },
       {
         "kind": "Calendar",
         "role": "Seacoast",
-        "text": "Next week still has Seacoast on the calendar: filming with Walters and two calls Monday, the Dream Team Rally Wednesday, and MDWK. Offices close Dec 24."
+        "text": "Seacoast is back Monday: filming with Walters, Weekend Debrief 9:00, Film Team Weekly 10:30. Offices close Thursday Dec 24."
       },
       {
         "kind": "Calendar",
@@ -246,12 +252,12 @@
       {
         "kind": "System",
         "role": null,
-        "text": "Apple Health has nothing newer than Dec 5 at 9 PM (295 hours). Check that Health Auto Export is still running on the iPhone."
+        "text": "Apple Health has nothing newer than Dec 5 at 9 PM (319 hours). Check that Health Auto Export is still running on the iPhone."
       },
       {
         "kind": "System",
         "role": null,
-        "text": "Wellness fallback used for: sleep, steps and RHR/HRV, because health-daily.json is stale. Data came back through Dec 17. Wellness has no weigh-ins since Nov 14."
+        "text": "Wellness fallback used for: sleep, steps and RHR/HRV, because health-daily.json is stale. Sleep came back through Wednesday night only; steps through Friday. Wellness has no weigh-ins since Nov 14."
       },
       {
         "kind": "System",
@@ -261,7 +267,7 @@
       {
         "kind": "Nutrition",
         "role": null,
-        "text": "Food from MyFitnessPal export, through Dec 17. Nothing logged Wednesday or Thursday, and no dinners Monday or Tuesday. Apple Health nutrition is stale, so no cross-check."
+        "text": "Food from MyFitnessPal export, through Dec 18. Nothing logged since Tuesday Dec 15. Apple Health nutrition is stale, so no cross-check."
       }
     ],
     "schedule": [
@@ -271,30 +277,9 @@
         "location": "",
         "role": "Personal",
         "fyi": false
-      },
-      {
-        "time": "2:30 PM",
-        "title": "Theo's birthday at Yeamans Hall Gym",
-        "location": "1253 Yeamans Hall rd",
-        "role": "Personal",
-        "fyi": false,
-        "start": "14:30",
-        "end": "17:30"
       }
     ],
     "scheduleDays": [
-      {
-        "date": "2026-12-19",
-        "events": [
-          {
-            "time": "All day",
-            "title": "Christmas Break",
-            "location": "",
-            "role": "Personal",
-            "fyi": false
-          }
-        ]
-      },
       {
         "date": "2026-12-20",
         "events": [
@@ -459,6 +444,25 @@
             "fyi": false
           }
         ]
+      },
+      {
+        "date": "2026-12-26",
+        "events": [
+          {
+            "time": "All day",
+            "title": "Christmas Break",
+            "location": "",
+            "role": "Personal",
+            "fyi": false
+          },
+          {
+            "time": "All day",
+            "title": "Seacoast Offices Closed [After Christmas Refresh & New Years Holiday]",
+            "location": "Seacoast Offices Closed",
+            "role": "Seacoast",
+            "fyi": false
+          }
+        ]
       }
     ],
     "muse": {
@@ -506,10 +510,10 @@
   },
   "brief": {
     "morningRead": [
-      "Christmas Break starts today with nothing on the calendar until Theo's birthday party at 2:30. The article draft is due today, and Legs & Shoulders finally has a clear morning.",
-      "Thursday closed nothing in Things, so the list carries over: the Luke pitch, Assignment 8-1 grading, the rental car and quote. Bell Shoals and the Brian Blackmore article are due Sunday, and Seacoast picks back up Monday with filming and two calls."
+      "A quiet Christmas Break Saturday with nothing on the calendar. The pressure is all Writing: Bell Shoals and the Brian Blackmore article are due tomorrow, and the Friday article draft is still open.",
+      "Use the morning block for the Luke pitch and the writing, then take the rest of the day with family. Sunday is church and Elizabeth's party, and Seacoast picks back up Monday with filming and two calls."
     ],
-    "watchOut": "Letting the first break day drift and pushing the article into the weekend.",
+    "watchOut": "Sunday has no work window, so anything left for Bell Shoals after this morning will be late.",
     "forgetting": [
       {
         "role": "Freelance",
@@ -517,14 +521,14 @@
         "text": "The flight is booked. The rental car and the quote and agreement are still open."
       },
       {
-        "role": "Writing",
-        "title": "Send to Brian Blackmore",
-        "text": "Due Sunday along with Bell Shoals."
+        "role": "Teaching",
+        "title": "Grade Assignments 8",
+        "text": "New in Today, on top of 6, 7 and the overdue 8-1."
       },
       {
-        "role": "Personal",
-        "title": "Theo's birthday",
-        "text": "2:30-5:30 at Yeamans Hall Gym. A gift, if one is needed."
+        "role": "Freelance",
+        "title": "EDIT 20th 14",
+        "text": "Due Wednesday, the day before offices close."
       },
       {
         "role": "Seacoast",
@@ -534,24 +538,24 @@
     ],
     "whatsNext": [
       {
-        "title": "Write the article draft",
-        "text": "Due today. The 9 AM block is open."
+        "title": "Finish Bell Shoals and send it to Brian",
+        "text": "Due tomorrow. This morning is the window."
       },
       {
         "title": "Send the Luke pitch",
-        "text": "Eleven days in Today. It could be the first paid SPS coaching client of 2027."
+        "text": "Twelve days in Today."
       },
       {
         "title": "Grade Assignment 8-1",
-        "text": "Two days late, the last of this week's grading."
+        "text": "Three days late. Tuesday night is the next Teaching night."
       },
       {
         "title": "Book the rental car and confirm the quote",
         "text": "Finishes the Tampa trip logistics."
       },
       {
-        "title": "Draft Bell Shoals",
-        "text": "Due Sunday. Start it today, finish Saturday morning."
+        "title": "EDIT 20th 14 - Toni Logan",
+        "text": "Due Wednesday. Monday night is the Freelance slot."
       }
     ],
     "opportunities": [
@@ -575,50 +579,50 @@
       {
         "role": "Writing",
         "level": "High",
-        "why": "Draft article due today. Bell Shoals and Send article to Brian Blackmore due Sunday.",
-        "best": "Today 9 AM-12, Saturday 8-11 AM if needed.",
+        "why": "Bell Shoals and Send article to Brian Blackmore due tomorrow. Draft article overdue since Friday.",
+        "best": "Today 9:30-11 AM.",
         "watch": "Blackbird and Better Storytellers articles are due Jan 20."
       },
       {
         "role": "SPS",
         "level": "High",
         "why": "Status: 1.6h logged this week against a rough 9-11h plan. The Luke pitch has waited since Dec 7. Today's move: send it.",
-        "best": "Morning block 5:30-7:15 AM, full window: the pitch, then the 2027 schedule and goals.",
-        "watch": "Storyteller 101 has an end-of-2026 drop-dead, two weeks out."
+        "best": "Saturday block 8:00-9:30 AM: the pitch, then Storyteller 101 b-roll and edit.",
+        "watch": "Storyteller 101 has an end-of-2026 drop-dead, under two weeks out."
       },
       {
         "role": "Teaching",
         "level": "Medium",
-        "why": "Overdue: GRADE Assignment 8-1, Outline lectures. In Today: Grade Assignments 6 and 7.",
-        "best": "12:30 PM today for 8-1.",
+        "why": "Overdue: GRADE Assignment 8-1, Outline lectures. In Today: Grade Assignments 6, 7 and 8.",
+        "best": "Tuesday 8-10 PM.",
         "watch": "Outline lectures needs a new date over the break."
       },
       {
         "role": "Freelance",
         "level": "Medium",
-        "why": "In Today: rental car, quote and agreement, EDIT 05, EDIT 08 Core Values, EDIT 09. EDIT 20th 14 due Dec 23, EDIT 20th 13 open with no date.",
-        "best": "Bookings today after the grading. EDIT 20th 14 Monday night.",
-        "watch": "Four American Integrity edits are now sitting in Today."
+        "why": "In Today: rental car, quote and agreement, EDIT 05, EDIT 08, EDIT 09. EDIT 20th 14 due Dec 23, EDIT 20th 13 open with no date.",
+        "best": "Monday 8-10 PM for EDIT 20th 14.",
+        "watch": "Five American Integrity edits are open at once."
       },
       {
         "role": "Seacoast",
         "level": "Low",
-        "why": "No Seacoast events today. Monday: filming with Walters, Weekend Debrief, Film Team Weekly.",
+        "why": "Nothing this weekend. Monday: filming with Walters and two calls. Wednesday: Dream Team Rally and MDWK.",
         "best": "Confirm Crossroads Monday.",
         "watch": "Offices closed Dec 24 - Jan 1."
       },
       {
         "role": "Speaking",
         "level": "Low",
-        "why": "Archive Old Talks is back in Today. Taylor and Chris moved to Jan 4.",
-        "best": "A slow break afternoon.",
+        "why": "Archive Old Talks is in Today. Taylor and Chris on Jan 4.",
+        "best": "Any slow break afternoon.",
         "watch": "Nothing due."
       },
       {
         "role": "Personal",
         "level": "Low",
-        "why": "Theo's birthday today, church and Elizabeth's party Sunday.",
-        "best": "Protected family night tonight.",
+        "why": "Free Saturday, then church and Elizabeth's party Sunday.",
+        "best": "Outside this afternoon while it is dry.",
         "watch": "Fan install, bathroom bulbs and the Brandon boat follow-up are still open."
       }
     ]
@@ -626,15 +630,15 @@
   "reading": {
     "devotional": {
       "series": "My Utmost for His Highest",
-      "date": "Dec 18",
-      "title": "TEST OF FAITHFULNESS",
-      "reference": "Romans 8:28",
+      "date": "Dec 19",
+      "title": "THE FOCUS OF OUR MESSAGE",
+      "reference": "Matthew 10:34",
       "summary": [],
       "fullText": [
-        "“We know that all things work together for good to those who love God . . . .”",
-        "It is only a faithful person who truly believes that God sovereignly controls his circumstances. We take our circumstances for granted, saying God is in control, but not really believing it. We act as if the things that happen were completely controlled by people. To be faithful in every circumstance means that we have only one loyalty, or object of our faith—the Lord Jesus Christ. God may cause our circumstances to suddenly fall apart, which may bring the realization of our unfaithfulness to Him for not recognizing that He had ordained the situation. We never saw what He was trying to accomplish, and that exact event will never be repeated in our life. This is where the test of our faithfulness comes. If we will just learn to worship God even during the difficult circumstances, He will change them for the better very quickly if He so chooses.",
-        "Being faithful to Jesus Christ is the most difficult thing we try to do today. We will be faithful to our work, to serving others, or to anything else; just don’t ask us to be faithful to Jesus Christ. Many Christians become very impatient when we talk about faithfulness to Jesus. Our Lord is dethroned more deliberately by Christian workers than by the world. We treat God as if He were a machine designed only to bless us, and we think of Jesus as just another one of the workers.",
-        "The goal of faithfulness is not that we will do work for God, but that He will be free to do His work through us. God calls us to His service and places tremendous responsibilities on us. He expects no complaining on our part and offers no explanation on His part. God wants to use us as He used His own Son."
+        "“I did not come to bring peace but a sword.”",
+        "Never be sympathetic with a person whose situation causes you to conclude that God is dealing harshly with him. God can be more tender than we can conceive, and every once in a while He gives us the opportunity to deal firmly with someone so that He may be viewed as the tender One. If a person cannot go to God, it is because he has something secret which he does not intend to give up—he may admit his sin, but would no more give up that thing than he could fly under his own power. It is impossible to deal sympathetically with people like that. We must reach down deep in their lives to the root of the problem, which will cause hostility and resentment toward the message. People want the blessing of God, but they can’t stand something that pierces right through to the heart of the matter.",
+        "If you are sensitive to God’s way, your message as His servant will be merciless and insistent, cutting to the very root. Otherwise, there will be no healing. We must drive the message home so forcefully that a person cannot possibly hide, but must apply its truth. Deal with people where they are, until they begin to realize their true need. Then hold high the standard of Jesus for their lives. Their response may be, “We can never be that.” Then drive it home with, “Jesus Christ says you must.” “But how can we be?” “You can’t, unless you have a new Spirit” (see Luke 11:13).",
+        "There must be a sense of need created before your message is of any use. Thousands of people in this world profess to be happy without God. But if we could be truly happy and moral without Jesus, then why did He come? He came because that kind of happiness and peace is only superficial. Jesus Christ came to “bring . . . a sword” through every kind of peace that is not based on a personal relationship with Himself."
       ]
     },
     "prayer": [
@@ -653,38 +657,39 @@
       "Stephanie Lippi"
     ],
     "creative": {
-      "date": "Dec 18",
+      "date": "Dec 19",
       "title": "",
       "summary": "",
       "paragraphs": [
-        "Congratulations! You’re quite the multitasker, no? You can write, check your email, watch a show on Netflix, and monitor your notifications all at the same time. Amazing.",
-        "Actually, it’s not. And you’re not really multitasking. You’re doing what psychologists call “rapid task switching.” You are quickly moving your attention and executive function back and forth between multiple tasks, which means that you are abandoning what you’re actually working on—writing something important—each time you check your email.",
-        "The problem—and this really is one—is that each time you break your attention, you don’t go back to exactly where you left off. Instead, your mind needs time to reengage with your work and get back to the level of creative thinking you were previously experiencing. It might not seem like anything has changed, but your creative flow has been broken inside your mind.",
-        "You will always do your best work when you are doing a single task at a time. Just one thing. This is most certainly true of any kind of work that requires creative problem-solving.",
-        "When you have important creative work to do, eliminate as many distractions as you can, and commit to focusing solely on that work. You will find insights that are lurking just beneath the surface of your conscious mind that are ready to break through.",
-        "Don’t rapid task switch. Do one creative task at a time."
+        "A question I often encourage managers to ask of their team is: “What was the last risk you took, and how did you feel about it?” This question reveals an important understanding about collaboration: everyone has a different tolerance for risk.",
+        "What feels risky to you may feel completely safe and predictable to someone else and vice versa. What’s normal for the spider is chaos for the fly.",
+        "It’s important to note this because we often ascribe our own sense of risk tolerance to others and believe that risk is objective. It’s not. Not by a long shot.",
+        "If you are early in your career, something might not feel risky because you don’t understand the potential consequences of getting it wrong. This might yield confidence, but it’s a false confidence based on immaturity.",
+        "If you are later in your career, something might not feel risky because you’ve seen it before and know how to tread the waters. This is mature confidence.",
+        "In the middle, where most of us reside, things are a little murkier. So it helps to have conversations about perceived risk. Don’t assume everyone sees things the same.",
+        "Risk is relative. Have a conversation about perceived consequences of failure with your collaborators."
       ],
-      "question": "Do you try to multitask? How can you structure your work so that you are doing one thing at a time?"
+      "question": "Is there any place in your current work where your perception of risk might be at odds with your collaborators’?"
     }
   },
   "fitness": {
-    "eyebrow": "Tomorrow · Saturday · Rest day",
+    "eyebrow": "Saturday · Rest day",
     "stats": [
       {
-        "value": "1,571",
-        "label": "kcal avg, 4 logged days Dec 11-17"
+        "value": "1,367",
+        "label": "kcal avg, 3 logged days Dec 12-18"
       },
       {
-        "value": "93",
+        "value": "87",
         "label": "g protein avg, same days"
       },
       {
         "value": "6.3",
-        "label": "h sleep avg, Dec 11-17"
+        "label": "h sleep avg, Dec 12-17"
       },
       {
-        "value": "4,716",
-        "label": "steps avg, Dec 11-17"
+        "value": "4,021",
+        "label": "steps avg, Dec 12-18"
       }
     ],
     "progress": [
@@ -694,22 +699,22 @@
       },
       {
         "label": "Nutrition",
-        "text": "Only 4 of the last 7 days have food logged, averaging 1,571 kcal and 93g protein. Nothing since Tuesday lunch, so this week's real intake is unknown."
+        "text": "Only 3 of the last 7 days have food logged (1,367 kcal and 87g protein on average). Nothing since Tuesday lunch, so this week's intake is unknown."
       },
       {
         "label": "Strength",
-        "text": "No session logged since Dec 10. Monday's Chest & Biceps and Wednesday's Back & Triceps are not in the strength log. Legs & Shoulders last logged Oct 9."
+        "text": "No session logged since Dec 10. Friday shows 2,479 steps and no zone minutes, so Legs & Shoulders likely did not happen. Last logged Oct 9."
       },
       {
         "label": "Recovery",
-        "text": "Dec 11-17 averaged 6.3h. Wednesday night only 5.2h (sleep score 41). RHR 64 vs a 63 average, HRV 35 vs 31: recovery normal."
+        "text": "Dec 12-17 averaged 6.3h; no sleep recorded for Thursday or Friday night yet. RHR 61 on Friday vs a 63 average: recovery normal."
       },
       {
         "label": "Activity",
-        "text": "About 4,700 steps a day Dec 11-17 (from Wellness). Thursday 7,613 with 27 zone minutes, the best day of the week. No walks recorded."
+        "text": "About 4,000 steps a day Dec 12-18 (from Wellness). Thursday 7,613 was the high. No walks recorded."
       }
     ],
-    "closing": "Legs & Shoulders at 8, then log every meal today so the week has at least one full day. Lights out by 10:30 after a short night Wednesday.",
+    "closing": "Rest day. A walk in the sun this afternoon would be the first one logged this week. Log today's meals, and restart the split Monday with Chest & Biceps.",
     "goals": [
       {
         "name": "Strength sessions",
@@ -737,14 +742,14 @@
         "total": 5
       }
     ],
-    "goalsNote": "Nothing logged toward strength or protein this week. Sleep 0 of 5, best night 6.7h. Today's lift can still make it 1 of 3.",
+    "goalsNote": "This week closes with nothing logged toward strength, protein or sleep goals. The strength log has nothing since Dec 10, and food logging stopped Tuesday.",
     "workout": {
-      "label": "Tomorrow's workout · Saturday",
+      "label": "Today's workout · Saturday",
       "title": "Rest day",
       "date": "2026-12-19",
       "lines": [
         "No workout scheduled.",
-        "Nothing on the calendar tomorrow, so the 8-9 AM window is free if you want a walk instead."
+        "Nothing on the calendar, so a walk this afternoon fits easily."
       ]
     },
     "workoutDays": [
@@ -803,6 +808,13 @@
           "Legs: leg extensions, leg press (rotate foot position), stiff leg deadlifts",
           "Shoulders (pick 3): front raises, side laterals, dumbbell upright rows, shrugs, dumbbell press"
         ]
+      },
+      {
+        "date": "2026-12-26",
+        "title": "Rest day",
+        "lines": [
+          "No workout scheduled."
+        ]
       }
     ],
     "split": [
@@ -848,7 +860,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Rest day tomorrow. No calendar events, so every meal is at home.",
+    "macroNote": "Rest day. No calendar events, so every meal is at home.",
     "meals": [
       {
         "slot": "Morning Coffee",
@@ -929,7 +941,7 @@
         "label": "This week",
         "total": "10.2",
         "caption": "Dec 14 week · logged so far",
-        "note": "Only Tuesday has time logged (10.2h) this week. Smartphone Storytellers sits at 1.6h against a rough 9-11h weekly plan; today's morning block and a Saturday block would close part of the gap.",
+        "note": "Only Tuesday has time logged (10.2h) this week. Smartphone Storytellers sits at 1.6h against a rough 9-11h plan; this morning's block is the last chance to add to it before the week closes.",
         "rows": [
           {
             "name": "Seacoast Church",
@@ -971,6 +983,10 @@
           },
           {
             "day": "Fri",
+            "hours": 0.0
+          },
+          {
+            "day": "Sat",
             "hours": 0.0
           }
         ]
@@ -1086,16 +1102,23 @@
     "focus": [
       {
         "role": "Writing",
+        "title": "Bell Shoals article",
+        "text": "Church Production Article - Bell Shoals, and send the article to Brian Blackmore.",
+        "when": "Dec 20",
+        "overdue": false
+      },
+      {
+        "role": "Writing",
         "title": "Draft article",
         "text": "Article draft.",
         "when": "Dec 18",
-        "overdue": false
+        "overdue": true
       },
       {
         "role": "SPS",
         "title": "Pitch Luke",
         "text": "Pitch Luke on Smartphone Storytellers. In Today since Dec 7.",
-        "when": "Dec 18",
+        "when": "Dec 19",
         "overdue": false
       },
       {
@@ -1109,14 +1132,7 @@
         "role": "Freelance",
         "title": "Tampa logistics",
         "text": "Book rental car, confirm quote and agreement. Flight booked.",
-        "when": "Dec 18",
-        "overdue": false
-      },
-      {
-        "role": "Writing",
-        "title": "Bell Shoals article",
-        "text": "Church Production Article - Bell Shoals, and send the article to Brian Blackmore.",
-        "when": "Dec 20",
+        "when": "Dec 19",
         "overdue": false
       },
       {
@@ -1128,6 +1144,11 @@
       }
     ],
     "overdue": [
+      {
+        "title": "Draft article",
+        "role": "Writing",
+        "due": "Dec 18"
+      },
       {
         "title": "GRADE Assignment 8-1 Final Webpost",
         "role": "Teaching",
@@ -1200,7 +1221,7 @@
             "lines": [
               "Done: GRADE Discussion 8, RESPOND to Discussion 8, student check-ins",
               "Overdue: GRADE Assignment 8-1 (Dec 16), Outline lectures (Dec 11)",
-              "In Today: Grade Assignmens 6, Grade Assignments 7"
+              "In Today: Grade Assignmens 6, Grade Assignments 7, Grade Assginments 8"
             ]
           },
           {
@@ -1304,7 +1325,7 @@
       {
         "role": "Writing",
         "area": "Writing",
-        "roleEvaluation": "Draft article due today; Bell Shoals and the Brian Blackmore article due Sunday.",
+        "roleEvaluation": "Behind: the Friday draft is open and Bell Shoals is due tomorrow.",
         "blocks": [
           {
             "label": "Active projects",
@@ -1323,9 +1344,16 @@
           {
             "label": "This week",
             "lines": [
-              "Fri Dec 18: Draft article",
+              "Overdue: Draft article (Dec 18)",
               "Sun Dec 20: Church Production Article - Bell Shoals",
               "Sun Dec 20: Send article to Brian Blackmore"
+            ]
+          },
+          {
+            "label": "Suggestions",
+            "lines": [
+              "Saturday 9:30-11 AM: finish Bell Shoals and send it.",
+              "If Draft article is the same piece, close both together."
             ]
           }
         ]
@@ -1362,7 +1390,7 @@
       {
         "role": "Personal",
         "area": "Personal",
-        "roleEvaluation": "Christmas Break starts today; Theo's birthday, then church and Elizabeth's party Sunday.",
+        "roleEvaluation": "Free Saturday; church and Elizabeth's party Sunday.",
         "blocks": [
           {
             "label": "Active projects",
@@ -1375,7 +1403,6 @@
           {
             "label": "This week",
             "lines": [
-              "Fri Dec 18: Christmas Break begins, Theo's birthday at Yeamans Hall Gym 2:30",
               "Sun Dec 20: Church 9:30, Elizabeth's farewell house blessing party 3 PM",
               "Tue Dec 22: Zelda's violin lesson 3:45",
               "Open: install the bedroom fan, replace bathroom bulbs, follow up with Brandon on the boat list"
@@ -1418,22 +1445,6 @@
         "kicker": "This week",
         "title": "Week of Dec 14",
         "rows": [
-          {
-            "day": "Fri 12/18",
-            "date": "2026-12-18",
-            "time": "All day",
-            "title": "Christmas Break (through Jan 5)",
-            "fyi": false
-          },
-          {
-            "day": "",
-            "date": "2026-12-18",
-            "time": "2:30 PM",
-            "title": "Theo's birthday at Yeamans Hall Gym",
-            "fyi": false,
-            "start": "14:30",
-            "end": "17:30"
-          },
           {
             "day": "Sun 12/20",
             "date": "2026-12-20",
@@ -1752,6 +1763,37 @@
             "title": "Church",
             "fyi": false,
             "start": "09:30",
+            "end": "11:00"
+          }
+        ]
+      },
+      {
+        "kicker": "Next 30 days",
+        "title": "Week of Jan 18",
+        "rows": [
+          {
+            "day": "Mon 1/18",
+            "date": "2027-01-18",
+            "time": "All day",
+            "title": "Seacoast Offices Closed [Martin Luther King Jr Day]",
+            "fyi": false
+          },
+          {
+            "day": "",
+            "date": "2027-01-18",
+            "time": "9:00 AM",
+            "title": "Weekend Debrief Call",
+            "fyi": false,
+            "start": "09:00",
+            "end": "09:30"
+          },
+          {
+            "day": "",
+            "date": "2027-01-18",
+            "time": "10:30 AM",
+            "title": "Film Team Weekly",
+            "fyi": false,
+            "start": "10:30",
             "end": "11:00"
           }
         ]
