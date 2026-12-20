@@ -673,7 +673,7 @@
     }
   },
   "fitness": {
-    "eyebrow": "Saturday · Rest day",
+    "eyebrow": "Tomorrow · Sunday · Rest day",
     "stats": [
       {
         "value": "1,367",
@@ -744,22 +744,15 @@
     ],
     "goalsNote": "This week closes with nothing logged toward strength, protein or sleep goals. The strength log has nothing since Dec 10, and food logging stopped Tuesday.",
     "workout": {
-      "label": "Today's workout · Saturday",
+      "label": "Tomorrow's workout · Sunday",
       "title": "Rest day",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "lines": [
         "No workout scheduled.",
-        "Nothing on the calendar, so a walk this afternoon fits easily."
+        "Workout window clear, 8-9 AM, if you want a walk before church at 9:30."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2026-12-20",
-        "title": "Rest day",
-        "lines": [
-          "No workout scheduled."
-        ]
-      },
       {
         "date": "2026-12-21",
         "title": "Chest & Biceps",
@@ -860,7 +853,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Rest day. No calendar events, so every meal is at home.",
+    "macroNote": "Rest day. Church (9:30-11:00) and Elizabeth's party in Summerville (3:00-7:00) cover Snack 1, Snack 2 and dinner, so pack those three.",
     "meals": [
       {
         "slot": "Morning Coffee",
@@ -929,9 +922,44 @@
     ],
     "dinnerCall": {
       "title": "Dinner call: chicken",
-      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
+      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g, and it travels better if dinner lands at the party. Add a few extra ounces of chicken or a second casein scoop to close the gap. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
     },
-    "alert": null
+    "alert": null,
+    "pack": {
+      "count": "3 meals away from home",
+      "items": [
+        {
+          "slot": "Snack 1",
+          "when": "Church, 9:30 AM",
+          "text": "Cocoa Crispy's protein shake in a shaker bottle."
+        },
+        {
+          "slot": "Snack 2",
+          "when": "Elizabeth's party, 3:00 PM",
+          "text": "Clementines or an applesauce pouch."
+        },
+        {
+          "slot": "Dinner",
+          "when": "Elizabeth's party, runs to 7:00 PM",
+          "text": "Prepped chicken and rice in a container, or eat it when you get home around 7:30."
+        },
+        {
+          "slot": "Eating out",
+          "when": "If a meal falls through",
+          "text": "Chick-fil-A: 12 ct grilled nuggets, side salad, fruit cup (about 350 cal, 44g protein)."
+        },
+        {
+          "slot": "Eating out",
+          "when": "If a meal falls through",
+          "text": "McDonald's: grilled chicken sandwich, side salad, apple slices (about 410 cal, 38g protein)."
+        },
+        {
+          "slot": "Eating out",
+          "when": "If a meal falls through",
+          "text": "Subway: rotisserie chicken chopped salad, extra chicken if available (about 190-240 cal, 25-30g protein)."
+        }
+      ]
+    }
   },
   "time": {
     "guidingOrder": "Faith, Family, Smartphone Storytellers, Fitness, Seacoast, Margin.",
