@@ -685,7 +685,7 @@
     }
   },
   "fitness": {
-    "eyebrow": "Sunday · Rest day",
+    "eyebrow": "Tomorrow · Monday · Chest & Biceps",
     "stats": [
       {
         "value": "1,195",
@@ -756,24 +756,17 @@
     ],
     "goalsNote": "Week final: nothing logged toward any goal. Strength 0 of 3, protein 0 of 5, sleep 0 of 5. Circuits and walks can't be counted while Apple Health is stale.",
     "workout": {
-      "label": "Today's workout · Sunday",
-      "title": "Rest day",
-      "date": "2026-12-20",
+      "label": "Tomorrow's workout · Monday",
+      "title": "Chest & Biceps",
+      "date": "2026-12-21",
       "lines": [
-        "No workout scheduled.",
-        "Workout window clear, 8-9 AM, if you want a walk before church at 9:30."
+        "Chest (pick 3): flat or incline barbell bench, flat or incline dumbbell bench, flat or incline dumbbell flys",
+        "Biceps (pick 3): alternate arm curls, incline hammer curls, EZ bar curls, barbell curls, concentration curls",
+        "Optional: pushups to failure before and after chest",
+        "Workout window clear, 8-9 AM. The Weekend Debrief call starts at 9:00, so start right at 8."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2026-12-21",
-        "title": "Chest & Biceps",
-        "lines": [
-          "Chest (pick 3): flat or incline barbell bench, flat or incline dumbbell bench, flat or incline dumbbell flys",
-          "Biceps (pick 3): alternate arm curls, incline hammer curls, EZ bar curls, barbell curls, concentration curls",
-          "Optional: pushups to failure before and after chest"
-        ]
-      },
       {
         "date": "2026-12-22",
         "title": "Off Day Circuit",
@@ -872,7 +865,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Rest day. Church (9:30-11:00) and Elizabeth's party in Summerville (3:00-7:00) cover Snack 1, Snack 2 and dinner, so pack those three.",
+    "macroNote": "Training day. Both meetings are on Teams. Filming with Walters is on the calendar all day with no set time, so if it takes you out, pack lunch and the shakes.",
     "meals": [
       {
         "slot": "Morning Coffee",
@@ -941,44 +934,9 @@
     ],
     "dinnerCall": {
       "title": "Dinner call: chicken",
-      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g, and it travels better if dinner lands at the party. Add a few extra ounces of chicken or a second casein scoop to close the gap. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
+      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it. The template still runs about 500 kcal and 68g carbs under target; on a lifting day, a full cup of rice covers part of that."
     },
-    "alert": null,
-    "pack": {
-      "count": "3 meals away from home",
-      "items": [
-        {
-          "slot": "Snack 1",
-          "when": "Church, 9:30 AM",
-          "text": "Cocoa Crispy's protein shake in a shaker bottle."
-        },
-        {
-          "slot": "Snack 2",
-          "when": "Elizabeth's party, 3:00 PM",
-          "text": "Clementines or an applesauce pouch."
-        },
-        {
-          "slot": "Dinner",
-          "when": "Elizabeth's party, runs to 7:00 PM",
-          "text": "Prepped chicken and rice in a container, or eat it when you get home around 7:30."
-        },
-        {
-          "slot": "Eating out",
-          "when": "If a meal falls through",
-          "text": "Chick-fil-A: 12 ct grilled nuggets, side salad, fruit cup (about 350 cal, 44g protein)."
-        },
-        {
-          "slot": "Eating out",
-          "when": "If a meal falls through",
-          "text": "McDonald's: grilled chicken sandwich, side salad, apple slices (about 410 cal, 38g protein)."
-        },
-        {
-          "slot": "Eating out",
-          "when": "If a meal falls through",
-          "text": "Subway: rotisserie chicken chopped salad, extra chicken if available (about 190-240 cal, 25-30g protein)."
-        }
-      ]
-    }
+    "alert": null
   },
   "time": {
     "guidingOrder": "Faith, Family, Smartphone Storytellers, Fitness, Seacoast, Margin.",
