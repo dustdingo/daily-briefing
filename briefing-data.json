@@ -670,7 +670,7 @@
     }
   },
   "fitness": {
-    "eyebrow": "Tuesday · Off Day Circuit",
+    "eyebrow": "Tomorrow · Wednesday · Back & Triceps",
     "stats": [
       {
         "value": "0",
@@ -741,28 +741,16 @@
     ],
     "goalsNote": "Nothing logged yet this week. If you lifted Monday, log it so it counts. Today's circuit would be the first Off Day check.",
     "workout": {
-      "label": "Today's workout · Tuesday",
-      "title": "Off Day Circuit",
-      "date": "2026-12-22",
+      "label": "Tomorrow's workout · Wednesday",
+      "title": "Back & Triceps",
+      "date": "2026-12-23",
       "lines": [
-        "15 reps x 3 sets each, about 10-15 min at home",
-        "Bodyweight squats",
-        "Sit-ups",
-        "Kettlebell swings",
-        "Calf raises",
-        "Stretch goal: +5 reps on one exercise",
-        "Workout window clear, 8-9 AM. Nothing on the calendar until 3:45."
+        "Back (pick 3): wide grip, reverse close grip or V-bar lat pulldowns, bent over rows, dumbbell pullovers, one arm rows",
+        "Triceps (pick 3): behind the head dumbbell press, close grip barbell press, tricep dips, pressdowns, skull crushers, reverse grip bench",
+        "Workout window clear, 8-9 AM. Nothing on the calendar until 3:00."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2026-12-23",
-        "title": "Back & Triceps",
-        "lines": [
-          "Back (pick 3): wide grip, reverse close grip or V-bar lat pulldowns, bent over rows, dumbbell pullovers, one arm rows",
-          "Triceps (pick 3): behind the head dumbbell press, close grip barbell press, tricep dips, pressdowns, skull crushers, reverse grip bench"
-        ]
-      },
       {
         "date": "2026-12-24",
         "title": "Off Day Circuit",
@@ -862,7 +850,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Light circuit day. Zelda's violin lesson at 3:45 overlaps Snack 2, so bring it along. Every other meal is at home.",
+    "macroNote": "Training day. The Dream Team Rally at 3:00 and MDWK at 6:30 put Snack 2 and dinner away from home, so pack both.",
     "meals": [
       {
         "slot": "Morning Coffee",
@@ -931,16 +919,21 @@
     ],
     "dinnerCall": {
       "title": "Dinner call: chicken",
-      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
+      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g, and it travels better for MDWK. Add a few extra ounces of chicken or a second casein scoop to close the gap. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
     },
     "alert": null,
     "pack": {
-      "count": "1 meal away from home",
+      "count": "2 meals away from home",
       "items": [
         {
           "slot": "Snack 2",
-          "when": "Zelda's violin lesson, 3:45 PM",
+          "when": "Dream Team Rally, 3:00 PM",
           "text": "Clementines or an applesauce pouch."
+        },
+        {
+          "slot": "Dinner",
+          "when": "MDWK, 6:30 PM",
+          "text": "Prepped chicken and rice in a container. Eat before it starts if you can."
         }
       ]
     }
