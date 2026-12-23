@@ -295,8 +295,8 @@ h2.sec{font-size:24px;font-weight:800}
 
   // ---------- screens ----------
   function scheduleDays() {
-    var t = D.today, days = [{ date: D.date, events: t.schedule || [] }];
-    (t.scheduleDays || []).forEach(function (d) { days.push({ date: d.date, events: d.events || [] }); });
+    var t = D.today, days = [{ date: D.date, events: liveMerge(D.date, t.schedule || []) }];
+    (t.scheduleDays || []).forEach(function (d) { days.push({ date: d.date, events: liveMerge(d.date, d.events || []) }); });
     return days;
   }
   function scheduleBody(day) {
@@ -336,7 +336,7 @@ h2.sec{font-size:24px;font-weight:800}
             h("div", { class: "big", style: "font-size:44px" }, w.hi + "°", h("span", { class: "muted", style: "font-size:22px;font-weight:500" }, " / " + w.lo + "°")),
             h("div", { class: "small muted", style: "margin-top:6px", text: "Feels like " + w.feelsLike + " · Humidity " + w.humidity })),
           h("div", { class: "small", style: "flex:1;border-left:1px solid var(--line);padding-left:14px", text: w.summary }))),
-        card("", [title("Schedule"), (function () { var ds = scheduleDays(), nv = dayNav(ds, "day"); return [nv, scheduleBody(ds[state.day])]; })()]),
+        card("", [title("Schedule"), liveStatus(), (function () { var ds = scheduleDays(), nv = dayNav(ds, "day"); return [nv, scheduleBody(ds[state.day])]; })()]),
         card("", [title("Today's game plan"), h("div", { class: "stack", style: "margin-top:12px" }, t.gamePlan.map(function (g) {
           var color = g.tone === "ok" ? "var(--ok)" : g.tone === "warn" ? "var(--warn)" : "var(--accentText)";
           return h("div", { class: "row", style: "align-items:baseline" },
@@ -623,6 +623,91 @@ h2.sec{font-size:24px;font-weight:800}
       body);
   }
 
+
+  // ---------- live calendar (same feed as Jarvis, refreshed while the page is open) ----------
+  var LIVE = { events: null, at: null, err: "", busy: false };
+  var LIVE_URL = "https://opgpxgvyacsyjdrdcoev.supabase.co/functions/v1/jarvis-cal";
+  var LIVE_KEY = "sb_publishable_K9Bwe2z2rRG5FBGeP9Q8YQ_-0aaoKhG";
+  var CODE_KEY = "cc_code"; // shared with Jarvis and Chore Royale on this site
+  var ROLE_P = ["Church", "Zelda", "Christmas Break", "Avengers", "Exploratory", "birthday", "Elizabeth", "Check for Books", "Mom's", "STEP"];
+  var ROLE_S = ["Weekend Debrief", "Film Team", "Weekend Experience", "Christmas", "AI Training", "Book Club", "Creative Lunch", "Margaret", "Crossroads", "MDWK", "Coaching", "WAREHOUSE", "DIPSmas", "Seacoast", "Summer Camp", "Walters"];
+  function liveRole(t) {
+    var l = t.toLowerCase(), i;
+    if (l.indexOf("moody") >= 0) return "Teaching";
+    for (i = 0; i < ROLE_P.length; i++) if (l.indexOf(ROLE_P[i].toLowerCase()) >= 0) return "Personal";
+    for (i = 0; i < ROLE_S.length; i++) if (l.indexOf(ROLE_S[i].toLowerCase()) >= 0) return "Seacoast";
+    return null;
+  }
+  function t12(s) { var p = s.split(":"), hh = +p[0], ap = hh < 12 ? "AM" : "PM"; return ((hh % 12) || 12) + ":" + p[1] + " " + ap; }
+  function localISO(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+  function liveMerge(date, built) {
+    if (!LIVE.events) return built;
+    var dates = LIVE.events.dates;
+    if (dates.indexOf(date) < 0) return built;
+    var keep = built.filter(function (e) { return !e.start; });
+    var titles = keep.map(function (e) { return e.title; });
+    var info = {}; built.forEach(function (e) { info[e.title] = e; });
+    var add = LIVE.events.list.filter(function (x) {
+      return x.date === date && titles.indexOf(x.title) < 0 && !/\bPTO\b|remote|has been canceled/i.test(x.title);
+    }).map(function (x) {
+      var b = info[x.title] || {};
+      var o = { time: x.allDay ? "All day" : t12(x.start), title: x.title, location: (x.location || "").split("\n")[0].split(",")[0],
+        role: b.role !== undefined ? b.role : liveRole(x.title), fyi: !!b.fyi };
+      if (!x.allDay) { o.start = x.start; o.end = x.end; }
+      return o;
+    });
+    var all = keep.concat(add);
+    all.sort(function (a, b) { return (a.start ? 1 : 0) - (b.start ? 1 : 0) || String(a.start || "").localeCompare(String(b.start || "")); });
+    return all;
+  }
+  function loadLive() {
+    var code = "";
+    try { code = localStorage.getItem(CODE_KEY) || ""; } catch (e) {}
+    if (!code || LIVE.busy) { if (!code && LIVE.err !== "nocode") { LIVE.err = "nocode"; if (state.tab === "today") render(); } return; }
+    LIVE.busy = true;
+    fetch(LIVE_URL, { method: "POST", headers: { apikey: LIVE_KEY, "Content-Type": "application/json" }, body: JSON.stringify({ code: code }) })
+      .then(function (r) { if (r.status === 401) throw new Error("locked"); if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (c) {
+        var a = c && c.adam;
+        if (!a || a.status !== "ok") throw new Error("feed " + (a ? a.status : "missing"));
+        var dates = [], start = new Date();
+        for (var i = 0; i < 8; i++) { var d = new Date(start); d.setDate(start.getDate() + i); dates.push(localISO(d)); }
+        var sig = JSON.stringify(a.events);
+        var changed = !LIVE.events || LIVE.events.sig !== sig;
+        var wasErr = LIVE.err;
+        LIVE.events = { list: a.events, dates: dates, sig: sig };
+        LIVE.at = new Date(c.fetchedAt || Date.now()); LIVE.err = "";
+        if (state.tab === "today" && (changed || wasErr)) render();
+        else { var st = document.querySelector("[data-live]"); if (st) st.textContent = liveText(); }
+      })
+      .catch(function (e) {
+        LIVE.err = /locked/.test(e.message) ? "locked" : "down";
+        if (LIVE.err === "locked") { try { localStorage.removeItem(CODE_KEY); } catch (x) {} }
+        if (state.tab === "today") render();
+      })
+      .then(function () { LIVE.busy = false; });
+  }
+  function liveText() { return "Live calendar · updated " + LIVE.at.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }); }
+  function liveStatus() {
+    if (LIVE.events && !LIVE.err) {
+      return h("div", { class: "small muted", "data-live": "1", style: "margin:2px 0 8px", text: liveText() });
+    }
+    if (LIVE.err === "nocode" || LIVE.err === "locked") {
+      var inp = h("input", { type: "password", placeholder: "Family code", "aria-label": "Family code",
+        style: "flex:1;min-width:0;background:transparent;color:inherit;border:1px solid var(--line);border-radius:10px;padding:6px 10px;font:inherit" });
+      return h("div", { class: "small muted", style: "margin:2px 0 8px" },
+        h("div", { text: (LIVE.err === "locked" ? "That code didn't work. " : "") + "Showing the 4:15 AM calendar. Enter the Jarvis family code to keep it live." }),
+        h("div", { style: "display:flex;gap:8px;margin-top:6px" }, inp,
+          h("button", { style: "border:1px solid var(--line);border-radius:999px;background:transparent;color:inherit;padding:0 16px;font:inherit;font-weight:600;cursor:pointer", text: "Go", onclick: function () {
+            var v = (inp.value || "").trim().toUpperCase(); if (!v) return;
+            try { localStorage.setItem(CODE_KEY, v); } catch (e) {}
+            LIVE.err = ""; loadLive();
+          } })));
+    }
+    if (LIVE.err === "down") return h("div", { class: "small muted", style: "margin:2px 0 8px", text: "Live calendar not reachable. Showing the 4:15 AM calendar." });
+    return null;
+  }
+
   // ---------- shell ----------
   var SCREENS = { today: today, brief: brief, reading: reading, fitness: fitness, time: time, travel: travel, week: week };
   function render() {
@@ -641,6 +726,9 @@ h2.sec{font-size:24px;font-weight:800}
   render();
   mark();
   setInterval(mark, 60000);
+  loadLive();
+  setInterval(loadLive, 5 * 60000);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) loadLive(); });
 })();
 </script>
 </body>
