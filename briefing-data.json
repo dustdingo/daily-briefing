@@ -645,7 +645,7 @@
     }
   },
   "fitness": {
-    "eyebrow": "Wednesday · Back & Triceps",
+    "eyebrow": "Tomorrow · Thursday · Off Day Circuit",
     "stats": [
       {
         "value": "8.1",
@@ -716,28 +716,20 @@
     ],
     "goalsNote": "Sleep 1 of 5 after Monday night. No lifts or circuits logged yet; if you did Monday or Tuesday, log them so they count.",
     "workout": {
-      "label": "Today's workout · Wednesday",
-      "title": "Back & Triceps",
-      "date": "2026-12-23",
+      "label": "Tomorrow's workout · Thursday",
+      "title": "Off Day Circuit",
+      "date": "2026-12-24",
       "lines": [
-        "Back (pick 3): wide grip, reverse close grip or V-bar lat pulldowns, bent over rows, dumbbell pullovers, one arm rows",
-        "Triceps (pick 3): behind the head dumbbell press, close grip barbell press, tricep dips, pressdowns, skull crushers, reverse grip bench",
-        "Workout window 8-9 AM is clear on the calendar. The flood advisory runs until 9, so allow extra drive time."
+        "15 reps x 3 sets each, about 10-15 min at home",
+        "Bodyweight squats",
+        "Sit-ups",
+        "Kettlebell swings",
+        "Calf raises",
+        "Stretch goal: +5 reps on one exercise",
+        "Workout window clear, 8-9 AM. Get it done before the Dream Team Rally at 10:00."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2026-12-24",
-        "title": "Off Day Circuit",
-        "lines": [
-          "15 reps x 3 sets each, about 10-15 min at home",
-          "Bodyweight squats",
-          "Sit-ups",
-          "Kettlebell swings",
-          "Calf raises",
-          "Stretch goal: +5 reps on one exercise"
-        ]
-      },
       {
         "date": "2026-12-25",
         "title": "Legs & Shoulders",
@@ -833,7 +825,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Training day. Christmas Eve Eve (1:30-7 PM) covers Snack 2 and runs up to dinner, so pack Snack 2 and plan dinner at 7.",
+    "macroNote": "Light circuit day on Christmas Eve. The Dream Team Rally (10:00-10:30) overlaps Snack 1, so take the shake with you. Every other meal is at home.",
     "meals": [
       {
         "slot": "Morning Coffee",
@@ -902,16 +894,16 @@
     ],
     "dinnerCall": {
       "title": "Dinner call: chicken",
-      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close the gap. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
+      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
     },
     "alert": null,
     "pack": {
       "count": "1 meal away from home",
       "items": [
         {
-          "slot": "Snack 2",
-          "when": "Christmas Eve Eve, 1:30-7 PM",
-          "text": "Clementines or an applesauce pouch."
+          "slot": "Snack 1",
+          "when": "Dream Team Rally, 10:00 AM",
+          "text": "Cocoa Crispy's protein shake in a shaker bottle."
         }
       ]
     }
