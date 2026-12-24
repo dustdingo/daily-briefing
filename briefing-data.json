@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "title": "Briefing 12-23",
-  "date": "2026-12-23",
-  "dateLabel": "Wednesday, December 23",
-  "generatedAt": "Wednesday, December 23, 2026 at 4:18 AM ET",
+  "title": "Briefing 12-24",
+  "date": "2026-12-24",
+  "dateLabel": "Thursday, December 24",
+  "generatedAt": "Thursday, December 24, 2026 at 4:18 AM ET",
   "today": {
     "weather": {
       "hi": 69,
-      "lo": 65,
-      "feelsLike": "About 61° now, muggy",
+      "lo": 32,
+      "feelsLike": "About 67° now, muggy",
       "humidity": "100% (current reading)",
-      "summary": "Heavy thunderstorms, roughly 2 to 3 inches of rain. Coastal Flood Advisory 5-9 AM, plus two other alerts. More rain Christmas Eve, then a freezing, sunny Christmas morning (about 48/29)."
+      "summary": "Rain this morning, about 1 to 1.4 inches, with a High Surf Advisory until 1 PM. Then it turns sharply colder, near freezing overnight. Christmas Day is sunny and cold (about 47/29)."
     },
     "gamePlan": [
       {
         "label": "Protect",
         "tone": "ok",
-        "text": "Back & Triceps at 8. Leave early: flood advisory until 9 AM."
+        "text": "Christmas Eve with family from 11 AM on."
       },
       {
         "label": "Pressure",
         "tone": "warn",
-        "text": "Assignment 8-1 and Outline lectures are both still overdue after Tuesday."
+        "text": "Assignment 8-1 and Outline lectures are still overdue, and EDIT 20th 13 too."
       },
       {
         "label": "Tonight",
         "tone": "neutral",
-        "text": "Teaching: grade Assignment 8-1, then Outline lectures."
+        "text": "Christmas Eve with family. Freelance moves to Saturday morning."
       },
       {
         "label": "Watch out",
         "tone": "warn",
-        "text": "Christmas Eve Eve runs 1:30-7 PM, eating the first two hours of family time."
+        "text": "Temperatures fall from the upper 60s to about 30 overnight. Bring anything cold-sensitive in."
       }
     ],
     "priorities": [
-      {
-        "title": "GRADE Assignment 8-1 Final Webpost",
-        "role": "Teaching",
-        "due": "Overdue (Dec 16)",
-        "overdue": true,
-        "next": "Tonight 8-10 PM, first thing. Then Outline lectures."
-      },
       {
         "title": "Pitch Luke on Smartphone Storytellers",
         "role": "SPS",
         "due": "In Today since Dec 7",
         "overdue": false,
-        "next": "5:30 AM: send it before anything else."
+        "next": "5:30 AM: send it. A short morning block on Christmas Eve."
       },
       {
-        "title": "Confirm the Crossroads interview",
-        "role": "Seacoast",
-        "due": "Today, last office day",
-        "overdue": false,
-        "next": "Before 1:30 PM. Offices close tomorrow through Jan 1."
+        "title": "GRADE Assignment 8-1 Final Webpost",
+        "role": "Teaching",
+        "due": "Overdue (Dec 16)",
+        "overdue": true,
+        "next": "Not tonight. Pick one quiet hour this weekend, before the Dec 29 intro deck."
+      },
+      {
+        "title": "EDIT 20th 13 - Donna Ritchie",
+        "role": "Freelance",
+        "due": "Overdue (Dec 16)",
+        "overdue": true,
+        "next": "Saturday 7-11 AM block, after the Luke pitch."
       }
     ],
-    "sequenceNote": "Last office day before the closure. Christmas Eve Eve 1:30-7 PM, with the Dream Team Rally at 3. Storms all day.",
+    "sequenceNote": "Offices closed. Dream Team Rally at 10, then Christmas Eve.",
     "sequence": [
       {
         "time": "5:00-5:30 AM",
@@ -72,76 +72,34 @@
         "what": "Smartphone Storytellers: send the Luke pitch, then revisit the 2027 schedule and goals."
       },
       {
-        "time": "8:00-9:00 AM",
+        "time": "8:00-8:30 AM",
         "start": "08:00",
-        "end": "09:00",
-        "what": "Gym: Back & Triceps. Allow extra drive time in the storms."
+        "end": "08:30",
+        "what": "Off Day Circuit at home (15 min)."
       },
       {
-        "time": "9:00 AM-1:30 PM",
-        "start": "09:00",
-        "end": "13:30",
-        "what": "Seacoast work. Confirm the Crossroads interview."
+        "time": "10:00-10:30 AM",
+        "start": "10:00",
+        "end": "10:30",
+        "what": "Christmas Eve Dream Team Rally (Breezeway). Take the Snack 1 shake."
       },
       {
-        "time": "1:30-7:00 PM",
-        "start": "13:30",
-        "end": "19:00",
-        "what": "Christmas Eve Eve, with the Dream Team Rally at 3:00 (Breezeway)."
+        "time": "11:00 AM-5:00 PM",
+        "start": "11:00",
+        "end": "17:00",
+        "what": "Family and Christmas Eve prep."
       },
       {
-        "time": "7:00-8:00 PM",
-        "start": "19:00",
-        "end": "20:00",
-        "what": "Family and dinner."
-      },
-      {
-        "time": "8:00-10:00 PM",
-        "start": "20:00",
-        "end": "22:00",
-        "what": "Teaching: GRADE Assignment 8-1 (overdue), then Outline lectures."
+        "time": "5:00-9:00 PM",
+        "start": "17:00",
+        "end": "21:00",
+        "what": "Christmas Eve with family."
       }
     ],
     "sequenceDays": [
       {
-        "date": "2026-12-24",
-        "note": "Christmas Eve. Offices closed. Rain again (high near 70, about 0.7 to 1.2 inches), then a sharp drop to the low to mid 30s overnight. Dream Team Rally at 10.",
-        "sequence": [
-          {
-            "time": "7:00-8:00 AM",
-            "start": "07:00",
-            "end": "08:00",
-            "what": "Bible study, prayer, slow start."
-          },
-          {
-            "time": "8:00-8:30 AM",
-            "start": "08:00",
-            "end": "08:30",
-            "what": "Off Day Circuit at home (15 min)."
-          },
-          {
-            "time": "10:00-10:30 AM",
-            "start": "10:00",
-            "end": "10:30",
-            "what": "Christmas Eve Dream Team Rally (Breezeway)."
-          },
-          {
-            "time": "11:00 AM-5:00 PM",
-            "start": "11:00",
-            "end": "17:00",
-            "what": "Family and Christmas Eve prep."
-          },
-          {
-            "time": "5:00-9:00 PM",
-            "start": "17:00",
-            "end": "21:00",
-            "what": "Christmas Eve with family."
-          }
-        ]
-      },
-      {
         "date": "2026-12-25",
-        "note": "Christmas Day. Sunny and cold (about 48/29), likely below freezing early. Nothing on the calendar.",
+        "note": "Christmas Day. Mainly sunny and cold (about 47/29), a freezing start with a NW breeze. Nothing on the calendar.",
         "sequence": [
           {
             "time": "7:00-8:00 AM",
@@ -159,7 +117,7 @@
       },
       {
         "date": "2026-12-26",
-        "note": "Mostly sunny and milder (about 55/40). Rest day. Optional 7-11 AM work block.",
+        "note": "Mainly sunny and milder (about 55/37). Rest day. Optional 7-11 AM work block.",
         "sequence": [
           {
             "time": "6:30-7:00 AM",
@@ -171,7 +129,7 @@
             "time": "7:00-11:00 AM",
             "start": "07:00",
             "end": "11:00",
-            "what": "Optional work block: EDIT 20th 13 - Donna Ritchie (overdue), then the Luke pitch if it is still open."
+            "what": "Optional work block: send the Luke pitch first if it is still open (SST is the priority), then EDIT 20th 13 - Donna Ritchie (overdue)."
           },
           {
             "time": "11:00 AM-9:00 PM",
@@ -180,58 +138,83 @@
             "what": "Family and recovery. Rest day, no workout."
           }
         ]
+      },
+      {
+        "date": "2026-12-27",
+        "note": "A few showers (about 58/36). Church morning, family afternoon, weekly review tonight. OUTLINE the article is due.",
+        "sequence": [
+          {
+            "time": "7:00-8:00 AM",
+            "start": "07:00",
+            "end": "08:00",
+            "what": "Bible study and prayer."
+          },
+          {
+            "time": "9:00 AM-12:00 PM",
+            "start": "09:00",
+            "end": "12:00",
+            "what": "Church. The 9:30 service is no longer on your calendar, so check the time."
+          },
+          {
+            "time": "12:00-6:00 PM",
+            "start": "12:00",
+            "end": "18:00",
+            "what": "Family afternoon."
+          },
+          {
+            "time": "7:00-8:00 PM",
+            "start": "19:00",
+            "end": "20:00",
+            "what": "Weekly review."
+          }
+        ]
       }
     ],
     "headsUp": [
       {
         "kind": "Weather",
         "role": null,
-        "text": "Coastal Flood Advisory 5-9 AM and heavy thunderstorms (roughly 2 to 3 inches). Watch for flooded roads on the way to the gym."
+        "text": "High Surf Advisory until 1 PM and rain this morning (about 1 to 1.4 inches). Near freezing tonight and Christmas morning."
+      },
+      {
+        "kind": "Calendar",
+        "role": null,
+        "text": "Calendar change: Church Sunday 9:30, Film Team Weekly Monday and MDWK Dec 30 are no longer on your calendar."
       },
       {
         "kind": "Overdue",
         "role": "Teaching",
-        "text": "Overdue: GRADE Assignment 8-1 (Dec 16) and Outline lectures (Dec 11)."
+        "text": "Overdue: GRADE Assignment 8-1 (Dec 16) and Outline lectures (Dec 11). Build intro class deck is due Dec 29, the visual story deck Dec 31."
       },
       {
         "kind": "Overdue",
         "role": "Freelance",
-        "text": "Overdue: EDIT 20th 13 - Donna Ritchie (Dec 16)."
+        "text": "Overdue: EDIT 20th 13 - Donna Ritchie (Dec 16). Next: EDIT 20th 15 Dec 28, EDIT 20th 16 Dec 30."
       },
       {
         "kind": "Deadline",
-        "role": "Freelance",
-        "text": "EDIT 20th 15 is due Dec 28 and EDIT 20th 16 Dec 30 (now in Today). EDIT 05, 08, 24 and 27 are in Today too."
-      },
-      {
-        "kind": "Calendar",
-        "role": "Seacoast",
-        "text": "Calendar change: Christmas Eve Eve 1:30-7 PM is new, and MDWK is no longer on tonight. Offices close tomorrow through Jan 1."
+        "role": "Writing",
+        "text": "OUTLINE the article is due Sunday. Follow Up with Brian is in Today."
       },
       {
         "kind": "Calendar",
         "role": null,
-        "text": "11 invites need a flag, run 'flag my invites' to resolve."
+        "text": "10 invites need a flag, run 'flag my invites' to resolve."
       },
       {
         "kind": "System",
         "role": null,
-        "text": "Calendar now comes from the live Outlook feed (via Jarvis, 4:10 AM) for the next 8 days. Days 9-30 come from the 3 AM export."
+        "text": "Calendar from the live Outlook feed (via Jarvis, 4:10 AM) for the next 8 days. Days 9-30 come from the 3 AM export."
       },
       {
         "kind": "System",
         "role": null,
-        "text": "Apple Health is back: newest record Dec 22 at 9 PM (7 hours). No Wellness fallback needed. Weight is still missing."
-      },
-      {
-        "kind": "System",
-        "role": null,
-        "text": "Wellness-free test: 5 of 6 Apple Health sources OK (sleep, steps, RHR/HRV, nutrition via MyFitnessPal, strength log). Weight missing. See Briefings/Data/health-test-log.md."
+        "text": "Wellness-free test: 5 of 6 Apple Health sources OK (sleep, steps, RHR/HRV, nutrition via MyFitnessPal, strength log). Weight missing. No Wellness calls today."
       },
       {
         "kind": "Nutrition",
         "role": null,
-        "text": "Food from MyFitnessPal export (Dec 16-23): no meals logged in that window. Nothing logged since Dec 15."
+        "text": "Food from MyFitnessPal export (Dec 17-24): no meals logged in that window. Nothing logged since Dec 15."
       }
     ],
     "schedule": [
@@ -243,53 +226,23 @@
         "fyi": false
       },
       {
-        "time": "1:30 PM",
-        "title": "Christmas Eve Eve",
-        "location": "",
+        "time": "All day",
+        "title": "Seacoast Offices Closed [After Christmas Refresh & New Years Holiday]",
+        "location": "Seacoast Offices Closed",
         "role": "Seacoast",
-        "fyi": false,
-        "start": "13:30",
-        "end": "19:00"
+        "fyi": false
       },
       {
-        "time": "3:00 PM",
+        "time": "10:00 AM",
         "title": "Christmas Eve Dream Team Rally",
         "location": "Breezeway",
         "role": "Seacoast",
         "fyi": false,
-        "start": "15:00",
-        "end": "15:30"
+        "start": "10:00",
+        "end": "10:30"
       }
     ],
     "scheduleDays": [
-      {
-        "date": "2026-12-24",
-        "events": [
-          {
-            "time": "All day",
-            "title": "Christmas Break",
-            "location": "",
-            "role": "Personal",
-            "fyi": false
-          },
-          {
-            "time": "All day",
-            "title": "Seacoast Offices Closed [After Christmas Refresh & New Years Holiday]",
-            "location": "Seacoast Offices Closed",
-            "role": "Seacoast",
-            "fyi": false
-          },
-          {
-            "time": "10:00 AM",
-            "title": "Christmas Eve Dream Team Rally",
-            "location": "Breezeway",
-            "role": "Seacoast",
-            "fyi": false,
-            "start": "10:00",
-            "end": "10:30"
-          }
-        ]
-      },
       {
         "date": "2026-12-25",
         "events": [
@@ -344,15 +297,6 @@
             "location": "Seacoast Offices Closed",
             "role": "Seacoast",
             "fyi": false
-          },
-          {
-            "time": "9:30 AM",
-            "title": "Church",
-            "location": "750 Long Point Rd",
-            "role": "Personal",
-            "fyi": false,
-            "start": "09:30",
-            "end": "11:00"
           }
         ]
       },
@@ -372,15 +316,6 @@
             "location": "Seacoast Offices Closed",
             "role": "Seacoast",
             "fyi": false
-          },
-          {
-            "time": "10:30 AM",
-            "title": "Film Team Weekly",
-            "location": "Microsoft Teams Meeting",
-            "role": "Seacoast",
-            "fyi": false,
-            "start": "10:30",
-            "end": "11:00"
           }
         ]
       },
@@ -428,15 +363,25 @@
             "location": "Seacoast Offices Closed",
             "role": "Seacoast",
             "fyi": false
+          }
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "events": [
+          {
+            "time": "All day",
+            "title": "Christmas Break",
+            "location": "",
+            "role": "Personal",
+            "fyi": false
           },
           {
-            "time": "6:30 PM",
-            "title": "MDWK",
-            "location": "750 Long Point Rd",
+            "time": "All day",
+            "title": "Seacoast Offices Closed [After Christmas Refresh & New Years Holiday]",
+            "location": "Seacoast Offices Closed",
             "role": "Seacoast",
-            "fyi": false,
-            "start": "18:30",
-            "end": "20:30"
+            "fyi": false
           }
         ]
       }
@@ -486,20 +431,20 @@
   },
   "brief": {
     "morningRead": [
-      "Last office day before the Christmas closure, in heavy storms with a flood advisory this morning. Christmas Eve Eve runs 1:30 to 7, with the Dream Team Rally at 3. MDWK is off tonight's calendar.",
-      "Tonight is Teaching again: Assignment 8-1 and Outline lectures are both still open. EDIT 20th 16 moved into Today with a Dec 30 date, and EDIT 20th 13 is still overdue."
+      "Christmas Eve. Offices are closed through Jan 1, with just the Dream Team Rally at 10. Rain this morning, then a sharp cold turn tonight.",
+      "Tonight is family, not Freelance, so the overdue edit and grading move to the weekend. Saturday morning has the Luke pitch and EDIT 20th 13. Sunday, Monday and Dec 30 lost their calendar events overnight."
     ],
-    "watchOut": "The Teaching backlog slipping into Christmas, with spring decks due Dec 29 and 31.",
+    "watchOut": "The overdue Teaching items running into the Dec 29 and 31 deck deadlines.",
     "forgetting": [
       {
-        "role": "Seacoast",
-        "title": "Crossroads interview",
-        "text": "Today is the last office day to confirm it."
+        "role": "Writing",
+        "title": "Article outline",
+        "text": "OUTLINE the article is due Sunday. Follow up with Brian is in Today."
       },
       {
-        "role": "Writing",
-        "title": "Follow up with Brian",
-        "text": "New in Today. OUTLINE the article is due Sunday."
+        "role": "Personal",
+        "title": "Sunday church time",
+        "text": "The 9:30 service dropped off your calendar. Check the time."
       },
       {
         "role": "Freelance",
@@ -509,29 +454,29 @@
       {
         "role": "Teaching",
         "title": "Spring decks",
-        "text": "Build intro class deck is due Dec 29 and the visual story deck Dec 31."
+        "text": "Intro class deck Dec 29, visual story deck Dec 31."
       }
     ],
     "whatsNext": [
-      {
-        "title": "Grade Assignment 8-1",
-        "text": "Overdue since Dec 16. Tonight."
-      },
-      {
-        "title": "Outline lectures",
-        "text": "Overdue since Dec 11. Tonight after grading."
-      },
       {
         "title": "Send the Luke pitch",
         "text": "In Today since Dec 7."
       },
       {
         "title": "EDIT 20th 13",
-        "text": "The last overdue edit. Saturday morning block."
+        "text": "Saturday morning block."
       },
       {
-        "title": "Follow up with Brian",
-        "text": "New in Today, Writing."
+        "title": "Grade Assignment 8-1",
+        "text": "Overdue since Dec 16. One quiet hour this weekend."
+      },
+      {
+        "title": "Outline the article",
+        "text": "Due Sunday."
+      },
+      {
+        "title": "Build the intro class deck",
+        "text": "Due Dec 29."
       }
     ],
     "opportunities": [
@@ -553,39 +498,39 @@
     ],
     "projectCards": [
       {
-        "role": "Teaching",
-        "level": "High",
-        "why": "Overdue: GRADE Assignment 8-1 (Dec 16), Outline lectures (Dec 11). Spring decks start Dec 29.",
-        "best": "Tonight 8-10 PM.",
-        "watch": "Build intro class deck Dec 29, visual story deck Dec 31."
-      },
-      {
         "role": "SPS",
         "level": "High",
         "why": "Status: nothing logged this week. The Luke pitch has waited since Dec 7. Today's move: send it.",
-        "best": "Morning block 5:30-7:15 AM: the pitch, then the 2027 schedule and goals.",
-        "watch": "Storyteller 101 has an end-of-2026 drop-dead, eight days out."
+        "best": "Morning block 5:30-7:15 AM, or first thing Saturday.",
+        "watch": "Storyteller 101 has an end-of-2026 drop-dead, a week out."
+      },
+      {
+        "role": "Teaching",
+        "level": "High",
+        "why": "Overdue: GRADE Assignment 8-1 (Dec 16), Outline lectures (Dec 11). Decks due Dec 29 and Dec 31.",
+        "best": "One quiet hour this weekend, then a break morning Monday.",
+        "watch": "Spring term prep starts Dec 29."
       },
       {
         "role": "Freelance",
         "level": "High",
-        "why": "Overdue: EDIT 20th 13 (Dec 16). Due: EDIT 20th 15 Dec 28, 16 Dec 30. In Today: EDIT 05, 08, 24, 27, 20th 16, rental car, quote and agreement.",
-        "best": "Saturday 7-11 AM block for EDIT 20th 13.",
-        "watch": "Thursday's Freelance night is Christmas Eve."
-      },
-      {
-        "role": "Seacoast",
-        "level": "Medium",
-        "why": "Last office day. Christmas Eve Eve 1:30-7 PM, Dream Team Rally today at 3 and tomorrow at 10.",
-        "best": "Confirm Crossroads before 1:30.",
-        "watch": "Offices closed Dec 24 - Jan 1."
+        "why": "Overdue: EDIT 20th 13 (Dec 16). Due: EDIT 20th 15 Dec 28, 16 Dec 30. In Today: EDIT 05, 08, 24, 27, rental car, quote and agreement.",
+        "best": "Saturday 7-11 AM block.",
+        "watch": "Tonight's Freelance night is Christmas Eve."
       },
       {
         "role": "Writing",
+        "level": "Medium",
+        "why": "OUTLINE the article due Sunday. Follow Up with Brian in Today.",
+        "best": "Saturday afternoon, after the work block.",
+        "watch": "DRAFT the article due Jan 1."
+      },
+      {
+        "role": "Seacoast",
         "level": "Low",
-        "why": "Follow Up with Brian is in Today. OUTLINE the article due Dec 27, DRAFT Jan 1.",
-        "best": "A quiet break morning after Christmas.",
-        "watch": "Blackbird and Better Storytellers articles are due Jan 20."
+        "why": "Dream Team Rally at 10, then offices closed through Jan 1.",
+        "best": "Nothing else this week.",
+        "watch": "Film Team Weekly Dec 28 and MDWK Dec 30 are off the calendar."
       },
       {
         "role": "Speaking",
@@ -597,23 +542,24 @@
       {
         "role": "Personal",
         "level": "Low",
-        "why": "Christmas Eve tomorrow, Christmas Friday, church Sunday.",
-        "best": "Keep the evenings clear this week.",
-        "watch": "Fan install, bathroom bulbs and the Brandon boat follow-up are still open."
+        "why": "Christmas Eve today, Christmas tomorrow, church Sunday.",
+        "best": "Be present.",
+        "watch": "Check the Sunday service time."
       }
     ]
   },
   "reading": {
     "devotional": {
       "series": "My Utmost for His Highest",
-      "date": "Dec 23",
-      "title": "SHARING IN THE ATONEMENT",
-      "reference": "Galatians 6:14",
+      "date": "Dec 24",
+      "title": "THE HIDDEN LIFE",
+      "reference": "Colossians 3:3",
       "summary": [],
       "fullText": [
-        "“God forbid that I should boast except in the cross of our Lord Jesus Christ . . . .”",
-        "The gospel of Jesus Christ always forces a decision of our will. Have I accepted God’s verdict on sin as judged on the Cross of Christ? Do I have even the slightest interest in the death of Jesus? Do I want to be identified with His death—to be completely dead to all interest in sin, worldliness, and self? Do I long to be so closely identified with Jesus that I am of no value for anything except Him and His purposes? The great privilege of discipleship is that I can commit myself under the banner of His Cross, and that means death to sin. You must get alone with Jesus and either decide to tell Him that you do not want sin to die out in you, or that at any cost you want to be identified with His death. When you act in confident faith in what our Lord did on the cross, a supernatural identification with His death takes place immediately. And you will come to know through a higher knowledge that your old life was “crucified with Him” (Romans 6:6). The proof that your old life is dead, having been “crucified with Christ” (Galatians 2:20), is the amazing ease with which the life of God in you now enables you to obey the voice of Jesus Christ.",
-        "Every once in a while our Lord gives us a glimpse of what we would be like if it were not for Him. This is a confirmation of what He said—“. . . without Me you can do nothing” (John 15:5). That is why the underlying foundation of Christianity is personal, passionate devotion to the Lord Jesus. We mistake the joy of our first introduction into God’s kingdom as His purpose for getting us there. Yet God’s purpose in getting us into His kingdom is that we may realize all that identification with Jesus Christ means."
+        "“. . . your life is hidden with Christ in God.”",
+        "The Spirit of God testifies to and confirms the simple, but almighty, security of the life that “is hidden with Christ in God.” Paul continually brought this out in his New Testament letters. We talk as if living a sanctified life were the most uncertain and insecure thing we could do. Yet it is the most secure thing possible, because it has Almighty God in and behind it. The most dangerous and unsure thing is to try to live without God. For one who is born again, it is easier to live in a right-standing relationship with God than it is to go wrong, provided we heed God’s warnings and “walk in the light” (1 John 1:7).",
+        "When we think of being delivered from sin, being “filled with the Spirit” (Ephesians 5:18), and “walk[ing] in the light,” we picture the peak of a great mountain. We see it as very high and wonderful, but we say, “Oh, I could never live up there!” However, when we do get there through God’s grace, we find it is not a mountain peak at all, but a plateau with plenty of room to live and to grow. “You enlarged my path under me, so my feet did not slip” (Psalm 18:36).",
+        "When you really see Jesus, I defy you to doubt Him. If you see Him when He says, “Let not your heart be troubled . . .” (John 14:27), I defy you to worry. It is virtually impossible to doubt when He is there. Every time you are in personal contact with Jesus, His words are real to you. “My peace I give to you . . .” (John 14:27)—a peace which brings an unconstrained confidence and covers you completely, from the top of your head to the soles of your feet. “. . . your life is hidden with Christ in God,” and the peace of Jesus Christ that cannot be disturbed has been imparted to you."
       ]
     },
     "prayer": [
@@ -632,36 +578,36 @@
       "Stephanie Lippi"
     ],
     "creative": {
-      "date": "Dec 23",
+      "date": "Dec 24",
       "title": "",
       "summary": "",
       "paragraphs": [
-        "I’ve never lived in poverty, though when I was a full-time musician in my early twenties, I would celebrate having fifteen dollars in my account after monthly bills were paid. (It’s steak dinner time! Well, cheap steak dinner anyway.) Still, I realized recently that for much of my life, I’ve held the belief that I was only a few mistakes away from losing everything and that it was more important to protect what I have than to focus on what is possible.",
-        "A scarcity mindset invades every area of life, and when I’m more concerned with protecting, I might lose my ability to recognize opportunities, or I may refuse to act on them because of what could be lost.",
-        "For creative pros, this lie is always on the prowl. It can cause you to shrink back from investing in yourself or to skimp and cut corners, which affects the long-term viability of your work. When you succumb to a scarcity mindset, you cannot be generous in a way that fuel creativity and passion.",
-        "Embrace possibility. Don’t believe the lie of scarcity. There is abundant opportunity for you."
+        "As a creative professional, so much of what you make is defined by your intuitions, preferences, and influences. As a result, your work is highly personal, as it should be. At the same time, there is a subtle switch that can be thrown that causes you to begin to believe that your work defines your worth. You are only as good as your latest project.",
+        "You are not your work, and you are especially not defined by how your work is received. That is not an excuse for laziness; it’s permission to engage fully and freely without worrying so much about how others try to define you. This is hard medicine to swallow in a culture that celebrates title and fame even above valuable contribution.",
+        "Here’s the challenge: Where in your life might you be over-identifying with your work?",
+        "You are not your work, and you are especially not defined by how your work is received."
       ],
-      "question": "Where in your life do you have a mindset of scarcity rather than possibility?"
+      "question": "Where in your life are you over-identifying with your work? Where are you allowing how you appear in others’ eyes to drive your decisions?"
     }
   },
   "fitness": {
-    "eyebrow": "Tomorrow · Thursday · Off Day Circuit",
+    "eyebrow": "Thursday · Off Day Circuit",
     "stats": [
       {
-        "value": "8.1",
-        "label": "h sleep Monday night"
+        "value": "5.6",
+        "label": "h sleep Tuesday night"
       },
       {
-        "value": "3,702",
-        "label": "steps Tuesday"
+        "value": "3,296",
+        "label": "steps Wednesday"
       },
       {
-        "value": "62",
-        "label": "bpm resting HR Tuesday"
+        "value": "72",
+        "label": "bpm resting HR Wednesday"
       },
       {
         "value": "0",
-        "label": "meals logged Dec 16-23"
+        "label": "meals logged Dec 17-24"
       }
     ],
     "progress": [
@@ -671,22 +617,22 @@
       },
       {
         "label": "Nutrition",
-        "text": "The Dec 16-23 MyFitnessPal export has no meals in it. The last logged day is still Dec 15."
+        "text": "The Dec 17-24 MyFitnessPal export has no meals in it. The last logged day is still Dec 15."
       },
       {
         "label": "Strength",
-        "text": "Nothing in the strength log since Dec 10 (Back & Triceps). Monday showed 69 exercise minutes in Apple Health, but no lifts were logged."
+        "text": "Nothing in the strength log since Dec 10. Wednesday's Back & Triceps isn't logged."
       },
       {
         "label": "Recovery",
-        "text": "Monday night was 8.1h, the best in two weeks, after 4.2h Sunday. Resting HR back to 62 and HRV 47: recovered."
+        "text": "Three nights this week: 4.2h, 8.1h and 5.6h. Resting HR rose to 72 Wednesday from 62, HRV steady at 45. Keep today light."
       },
       {
         "label": "Activity",
-        "text": "Apple Health: 8,685 steps Monday, 3,702 Tuesday. Last week averaged about 3,800 a day."
+        "text": "Apple Health: 8,685 steps Monday, then about 3,300-3,700 a day Tuesday and Wednesday."
       }
     ],
-    "closing": "Lift at 8 if the roads are safe, log every meal including dinner, and keep tonight to grading.",
+    "closing": "Fifteen minutes of circuit this morning, then enjoy Christmas Eve. Log what you eat when you can.",
     "goals": [
       {
         "name": "Strength sessions",
@@ -714,9 +660,9 @@
         "total": 5
       }
     ],
-    "goalsNote": "Sleep 1 of 5 after Monday night. No lifts or circuits logged yet; if you did Monday or Tuesday, log them so they count.",
+    "goalsNote": "Sleep 1 of 5. No lifts or circuits logged yet this week; log any you did so they count.",
     "workout": {
-      "label": "Tomorrow's workout · Thursday",
+      "label": "Today's workout · Thursday",
       "title": "Off Day Circuit",
       "date": "2026-12-24",
       "lines": [
@@ -780,6 +726,18 @@
           "Back (pick 3): wide grip, reverse close grip or V-bar lat pulldowns, bent over rows, dumbbell pullovers, one arm rows",
           "Triceps (pick 3): behind the head dumbbell press, close grip barbell press, tricep dips, pressdowns, skull crushers, reverse grip bench"
         ]
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Off Day Circuit",
+        "lines": [
+          "15 reps x 3 sets each, about 10-15 min at home",
+          "Bodyweight squats",
+          "Sit-ups",
+          "Kettlebell swings",
+          "Calf raises",
+          "Stretch goal: +5 reps on one exercise"
+        ]
       }
     ],
     "split": [
@@ -817,7 +775,7 @@
       "Rows 90 lb on Dec 10: 10, 10, 7, marked struggled. Stay at 90 until all three sets hit 10.",
       "Close grip bench struggled again Dec 10 (70 lb, then 50). Pick one weight and hold it for all three sets.",
       "Tricep pushdown moved up to 80 lb on Dec 10, and assisted pull-ups held at 120 for 3 x10.",
-      "Nothing logged since Dec 10. Today: rows at 90 until all three sets hit 10, close grip bench at one weight for all sets."
+      "Nothing logged since Dec 10. Friday is Legs & Shoulders on the plan; Christmas Day can skip it."
     ],
     "macroTargets": {
       "cal": 2308,
@@ -916,7 +874,7 @@
         "label": "This week",
         "total": "0.0",
         "caption": "Dec 21 week · logged so far",
-        "note": "Nothing logged Monday through Wednesday yet. Last week closed at 10.2h. Start the timer for this morning's SPS block and tonight's grading.",
+        "note": "Nothing logged Monday through Thursday. Last week closed at 10.2h. A holiday week, so a light log is expected; start the timer for any Saturday block.",
         "rows": [],
         "days": [
           {
@@ -929,6 +887,10 @@
           },
           {
             "day": "Wed",
+            "hours": 0.0
+          },
+          {
+            "day": "Thu",
             "hours": 0.0
           }
         ]
@@ -1033,6 +995,20 @@
     "rangeLabel": "Week of Dec 21 - Dec 27",
     "focus": [
       {
+        "role": "SPS",
+        "title": "Pitch Luke",
+        "text": "Pitch Luke on Smartphone Storytellers. In Today since Dec 7.",
+        "when": "Dec 24",
+        "overdue": false
+      },
+      {
+        "role": "Freelance",
+        "title": "EDIT 20th 13 - Donna Ritchie",
+        "text": "Overdue 20th anniversary edit. Saturday block.",
+        "when": "Dec 16",
+        "overdue": true
+      },
+      {
         "role": "Teaching",
         "title": "Assignment 8-1 grading",
         "text": "GRADE Assignment 8-1 Final Webpost.",
@@ -1047,30 +1023,9 @@
         "overdue": true
       },
       {
-        "role": "SPS",
-        "title": "Pitch Luke",
-        "text": "Pitch Luke on Smartphone Storytellers. In Today since Dec 7.",
-        "when": "Dec 23",
-        "overdue": false
-      },
-      {
-        "role": "Freelance",
-        "title": "EDIT 20th 13 - Donna Ritchie",
-        "text": "Overdue 20th anniversary edit.",
-        "when": "Dec 16",
-        "overdue": true
-      },
-      {
-        "role": "Seacoast",
-        "title": "Confirm Crossroads interview",
-        "text": "Last office day before the closure.",
-        "when": "Dec 23",
-        "overdue": false
-      },
-      {
         "role": "Writing",
         "title": "Outline the article",
-        "text": "OUTLINE the article. Follow Up with Brian is in Today.",
+        "text": "OUTLINE the article.",
         "when": "Dec 27",
         "overdue": false
       }
@@ -1096,7 +1051,7 @@
       {
         "role": "Seacoast",
         "area": "Seacoast",
-        "roleEvaluation": "Last office day: Christmas Eve Eve and the rally today, rally tomorrow, then closed.",
+        "roleEvaluation": "Done for the year after the 10 AM rally. Offices closed through Jan 1.",
         "blocks": [
           {
             "label": "Active projects",
@@ -1112,22 +1067,19 @@
             "label": "This month",
             "lines": [
               "Offices closed Dec 24 - Jan 1",
-              "Dec 28: Film Team Weekly",
-              "Dec 30: MDWK",
+              "Film Team Weekly (Dec 28) and MDWK (Dec 30) are no longer on the calendar",
               "Jan 11: Summer Camp Planning Day"
             ]
           },
           {
             "label": "Suggestions",
             "lines": [
-              "Confirm the Crossroads interview before 1:30 today.",
-              "Run 'flag my invites' for the 11 open invites."
+              "Run 'flag my invites' for the 10 open invites."
             ]
           },
           {
             "label": "This week",
             "lines": [
-              "Wed Dec 23: Christmas Eve Eve 1:30-7 PM, Dream Team Rally 3:00",
               "Thu Dec 24: Christmas Eve Dream Team Rally 10:00",
               "Open: CONFIRM interview with Maddie Kelly or the Crossroads film team",
               "Open: Follow up with Ben Mayer to get stories"
@@ -1138,7 +1090,7 @@
       {
         "role": "Teaching",
         "area": "Teaching",
-        "roleEvaluation": "Behind: Assignment 8-1 and Outline lectures still overdue. Tonight is the second Teaching night.",
+        "roleEvaluation": "Behind: Assignment 8-1 and Outline lectures overdue, decks due Dec 29 and 31.",
         "blocks": [
           {
             "label": "Active projects",
@@ -1168,8 +1120,8 @@
           {
             "label": "Suggestions",
             "lines": [
-              "Tonight 8-10 PM: Assignment 8-1, then Outline lectures.",
-              "Use a break morning for the intro class deck before Dec 29."
+              "One quiet hour this weekend for Assignment 8-1.",
+              "Monday morning for the intro class deck (due Dec 29)."
             ]
           }
         ]
@@ -1177,7 +1129,7 @@
       {
         "role": "Freelance",
         "area": "Freelance",
-        "roleEvaluation": "Catching up: EDIT 20th 14 done, EDIT 20th 13 still overdue, two more by Dec 30.",
+        "roleEvaluation": "Behind: EDIT 20th 13 overdue, 15 due Dec 28, 16 due Dec 30.",
         "blocks": [
           {
             "label": "Active projects",
@@ -1210,8 +1162,8 @@
           {
             "label": "Suggestions",
             "lines": [
-              "Saturday 7-11 AM: EDIT 20th 13.",
-              "Book the rental car and confirm the quote this week."
+              "Saturday 7-11 AM: EDIT 20th 13, after the Luke pitch.",
+              "Book the rental car and confirm the quote next week."
             ]
           }
         ]
@@ -1256,7 +1208,7 @@
       {
         "role": "Writing",
         "area": "Writing",
-        "roleEvaluation": "Light: Follow Up with Brian in Today, outline due Dec 27.",
+        "roleEvaluation": "Outline due Sunday, Follow Up with Brian in Today.",
         "blocks": [
           {
             "label": "Active projects",
@@ -1321,7 +1273,7 @@
       {
         "role": "Personal",
         "area": "Personal",
-        "roleEvaluation": "Christmas Eve tomorrow, Christmas Friday, church Sunday.",
+        "roleEvaluation": "Christmas Eve today, Christmas tomorrow. Sunday church is off the calendar.",
         "blocks": [
           {
             "label": "Active projects",
@@ -1336,7 +1288,7 @@
             "lines": [
               "Thu Dec 24: Christmas Eve",
               "Fri Dec 25: Christmas",
-              "Sun Dec 27: Church 9:30",
+              "Sun Dec 27: Church (check the time; no longer on the calendar)",
               "Open: install the bedroom fan, replace bathroom bulbs, follow up with Brandon on the boat list"
             ]
           },
@@ -1371,30 +1323,12 @@
         ]
       }
     ],
-    "calendarNote": "Next 8 days from the live Outlook feed (via Jarvis, 4:10 AM); days 9-30 from the Mac's 3:00 AM weekly-data.txt. 11 invites still need a flag.",
+    "calendarNote": "Next 8 days from the live Outlook feed (via Jarvis, 4:10 AM); days 9-30 from the Mac's 3:00 AM weekly-data.txt. 10 invites still need a flag.",
     "calendar": [
       {
         "kicker": "This week",
         "title": "Week of Dec 21",
         "rows": [
-          {
-            "day": "Wed 12/23",
-            "date": "2026-12-23",
-            "time": "1:30 PM",
-            "title": "Christmas Eve Eve",
-            "fyi": false,
-            "start": "13:30",
-            "end": "19:00"
-          },
-          {
-            "day": "",
-            "date": "2026-12-23",
-            "time": "3:00 PM",
-            "title": "Christmas Eve Dream Team Rally",
-            "fyi": false,
-            "start": "15:00",
-            "end": "15:30"
-          },
           {
             "day": "Thu 12/24",
             "date": "2026-12-24",
@@ -1410,15 +1344,6 @@
             "fyi": false,
             "start": "10:00",
             "end": "10:30"
-          },
-          {
-            "day": "Sun 12/27",
-            "date": "2026-12-27",
-            "time": "9:30 AM",
-            "title": "Church",
-            "fyi": false,
-            "start": "09:30",
-            "end": "11:00"
           }
         ]
       },
@@ -1427,15 +1352,6 @@
         "title": "Week of Dec 28",
         "rows": [
           {
-            "day": "Mon 12/28",
-            "date": "2026-12-28",
-            "time": "10:30 AM",
-            "title": "Film Team Weekly",
-            "fyi": false,
-            "start": "10:30",
-            "end": "11:00"
-          },
-          {
             "day": "Tue 12/29",
             "date": "2026-12-29",
             "time": "3:45 PM",
@@ -1443,15 +1359,6 @@
             "fyi": false,
             "start": "15:45",
             "end": "16:15"
-          },
-          {
-            "day": "Wed 12/30",
-            "date": "2026-12-30",
-            "time": "6:30 PM",
-            "title": "MDWK",
-            "fyi": false,
-            "start": "18:30",
-            "end": "20:30"
           },
           {
             "day": "Fri 1/1",
