@@ -591,7 +591,7 @@
     }
   },
   "fitness": {
-    "eyebrow": "Thursday · Off Day Circuit",
+    "eyebrow": "Tomorrow · Friday · Legs & Shoulders",
     "stats": [
       {
         "value": "5.6",
@@ -662,28 +662,16 @@
     ],
     "goalsNote": "Sleep 1 of 5. No lifts or circuits logged yet this week; log any you did so they count.",
     "workout": {
-      "label": "Today's workout · Thursday",
-      "title": "Off Day Circuit",
-      "date": "2026-12-24",
+      "label": "Tomorrow's workout · Friday",
+      "title": "Legs & Shoulders",
+      "date": "2026-12-25",
       "lines": [
-        "15 reps x 3 sets each, about 10-15 min at home",
-        "Bodyweight squats",
-        "Sit-ups",
-        "Kettlebell swings",
-        "Calf raises",
-        "Stretch goal: +5 reps on one exercise",
-        "Workout window clear, 8-9 AM. Get it done before the Dream Team Rally at 10:00."
+        "Legs: leg extensions, leg press (rotate foot position), stiff leg deadlifts",
+        "Shoulders (pick 3): front raises, side laterals, dumbbell upright rows, shrugs, dumbbell press",
+        "Workout window clear, 8-9 AM. It's Christmas Day, so if the gym isn't an option, the bodyweight travel workout (A) is the backup."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2026-12-25",
-        "title": "Legs & Shoulders",
-        "lines": [
-          "Legs: leg extensions, leg press (rotate foot position), stiff leg deadlifts",
-          "Shoulders (pick 3): front raises, side laterals, dumbbell upright rows, shrugs, dumbbell press"
-        ]
-      },
       {
         "date": "2026-12-26",
         "title": "Rest day",
@@ -783,7 +771,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Light circuit day on Christmas Eve. The Dream Team Rally (10:00-10:30) overlaps Snack 1, so take the shake with you. Every other meal is at home.",
+    "macroNote": "Christmas Day. No calendar events, so every meal is at home. Keep the shakes in even if the meals change.",
     "meals": [
       {
         "slot": "Morning Coffee",
@@ -854,17 +842,7 @@
       "title": "Dinner call: chicken",
       "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
     },
-    "alert": null,
-    "pack": {
-      "count": "1 meal away from home",
-      "items": [
-        {
-          "slot": "Snack 1",
-          "when": "Dream Team Rally, 10:00 AM",
-          "text": "Cocoa Crispy's protein shake in a shaker bottle."
-        }
-      ]
-    }
+    "alert": null
   },
   "time": {
     "guidingOrder": "Faith, Family, Smartphone Storytellers, Fitness, Seacoast, Margin.",
