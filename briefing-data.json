@@ -590,7 +590,7 @@
     }
   },
   "fitness": {
-    "eyebrow": "Friday · Legs & Shoulders",
+    "eyebrow": "Tomorrow · Saturday · Rest day",
     "stats": [
       {
         "value": "7.6",
@@ -661,23 +661,15 @@
     ],
     "goalsNote": "Sleep 2 of 5. No lifts, circuits or walks logged this week.",
     "workout": {
-      "label": "Today's workout · Friday",
-      "title": "Legs & Shoulders",
-      "date": "2026-12-25",
+      "label": "Tomorrow's workout · Saturday",
+      "title": "Rest day",
+      "date": "2026-12-26",
       "lines": [
-        "Legs: leg extensions, leg press (rotate foot position), stiff leg deadlifts",
-        "Shoulders (pick 3): front raises, side laterals, dumbbell upright rows, shrugs, dumbbell press",
-        "Workout window clear, 8-9 AM. It's Christmas Day, so if the gym isn't an option, the bodyweight travel workout (A) is the backup."
+        "No workout scheduled.",
+        "Nothing on the calendar tomorrow, so the 8-9 AM window is free if you want a walk instead."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2026-12-26",
-        "title": "Rest day",
-        "lines": [
-          "No workout scheduled."
-        ]
-      },
       {
         "date": "2026-12-27",
         "title": "Rest day",
@@ -778,7 +770,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Christmas Day. No calendar events, so every meal is at home. Keep the shakes in even if the meals change.",
+    "macroNote": "Rest day tomorrow. No calendar events, so every meal is at home.",
     "meals": [
       {
         "slot": "Morning Coffee",
