@@ -614,7 +614,7 @@
     }
   },
   "fitness": {
-    "eyebrow": "Saturday · Rest day",
+    "eyebrow": "Tomorrow · Sunday · Rest day",
     "stats": [
       {
         "value": "3,609",
@@ -685,22 +685,15 @@
     ],
     "goalsNote": "Week ends tomorrow: sleep 2 of 5, nothing else logged.",
     "workout": {
-      "label": "Today's workout · Saturday",
+      "label": "Tomorrow's workout · Sunday",
       "title": "Rest day",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "lines": [
         "No workout scheduled.",
         "Nothing on the calendar tomorrow, so the 8-9 AM window is free if you want a walk instead."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2026-12-27",
-        "title": "Rest day",
-        "lines": [
-          "No workout scheduled."
-        ]
-      },
       {
         "date": "2026-12-28",
         "title": "Chest & Biceps",
