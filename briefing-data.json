@@ -601,7 +601,7 @@
     }
   },
   "fitness": {
-    "eyebrow": "Sunday · Rest day",
+    "eyebrow": "Tomorrow · Monday · Chest & Biceps",
     "stats": [
       {
         "value": "7.7",
@@ -672,24 +672,17 @@
     ],
     "goalsNote": "Week final: sleep 3 of 5, the best in weeks. Strength, circuits, walks and protein all 0.",
     "workout": {
-      "label": "Today's workout · Sunday",
-      "title": "Rest day",
-      "date": "2026-12-27",
+      "label": "Tomorrow's workout · Monday",
+      "title": "Chest & Biceps",
+      "date": "2026-12-28",
       "lines": [
-        "No workout scheduled.",
-        "Nothing on the calendar tomorrow, so the 8-9 AM window is free if you want a walk instead."
+        "Chest (pick 3): flat or incline barbell bench, flat or incline dumbbell bench, flat or incline dumbbell flys",
+        "Biceps (pick 3): alternate arm curls, incline hammer curls, EZ bar curls, barbell curls, concentration curls",
+        "Optional: pushups to failure before and after chest",
+        "Workout window clear, 8-9 AM. Nothing on the calendar tomorrow."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2026-12-28",
-        "title": "Chest & Biceps",
-        "lines": [
-          "Chest (pick 3): flat or incline barbell bench, flat or incline dumbbell bench, flat or incline dumbbell flys",
-          "Biceps (pick 3): alternate arm curls, incline hammer curls, EZ bar curls, barbell curls, concentration curls",
-          "Optional: pushups to failure before and after chest"
-        ]
-      },
       {
         "date": "2026-12-29",
         "title": "Off Day Circuit",
@@ -788,7 +781,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Rest day tomorrow. No calendar events, so every meal is at home.",
+    "macroNote": "Training day. No calendar events, so every meal is at home.",
     "meals": [
       {
         "slot": "Morning Coffee",
@@ -857,7 +850,7 @@
     ],
     "dinnerCall": {
       "title": "Dinner call: chicken",
-      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
+      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it. The template still runs about 500 kcal and 68g carbs under target; on a lifting day, a full cup of rice covers part of that."
     },
     "alert": null
   },
