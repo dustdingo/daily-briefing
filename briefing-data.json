@@ -645,7 +645,7 @@
     }
   },
   "fitness": {
-    "eyebrow": "Wednesday · Back & Triceps",
+    "eyebrow": "Tomorrow · Thursday · Off Day Circuit",
     "stats": [
       {
         "value": "9.4",
@@ -716,28 +716,20 @@
     ],
     "goalsNote": "Sleep 2 of 5 (Tuesday night not synced yet). Nothing else logged this week.",
     "workout": {
-      "label": "Today's workout · Wednesday",
-      "title": "Back & Triceps",
-      "date": "2026-12-30",
+      "label": "Tomorrow's workout · Thursday",
+      "title": "Off Day Circuit",
+      "date": "2026-12-31",
       "lines": [
-        "Back (pick 3): wide grip, reverse close grip or V-bar lat pulldowns, bent over rows, dumbbell pullovers, one arm rows",
-        "Triceps (pick 3): behind the head dumbbell press, close grip barbell press, tricep dips, pressdowns, skull crushers, reverse grip bench",
-        "Workout window clear, 8-9 AM. Ice skating 1-3 PM."
+        "15 reps x 3 sets each, about 10-15 min at home",
+        "Bodyweight squats",
+        "Sit-ups",
+        "Kettlebell swings",
+        "Calf raises",
+        "Stretch goal: +5 reps on one exercise",
+        "Workout window clear, 8-9 AM. Nothing on the calendar tomorrow."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2026-12-31",
-        "title": "Off Day Circuit",
-        "lines": [
-          "15 reps x 3 sets each, about 10-15 min at home",
-          "Bodyweight squats",
-          "Sit-ups",
-          "Kettlebell swings",
-          "Calf raises",
-          "Stretch goal: +5 reps on one exercise"
-        ]
-      },
       {
         "date": "2027-01-01",
         "title": "Legs & Shoulders",
@@ -833,7 +825,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Training day. No calendar events, so every meal is at home.",
+    "macroNote": "Light circuit day on New Year's Eve. No calendar events, so every meal is at home.",
     "meals": [
       {
         "slot": "Morning Coffee",
@@ -902,19 +894,9 @@
     ],
     "dinnerCall": {
       "title": "Dinner call: chicken",
-      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it. The template still runs about 500 kcal and 68g carbs under target; on a lifting day, a full cup of rice covers part of that."
+      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
     },
-    "alert": null,
-    "pack": {
-      "count": "1 meal away from home",
-      "items": [
-        {
-          "slot": "Lunch",
-          "when": "Ice skating, 1-3 PM",
-          "text": "PLN meal in an insulated bag, or chicken and rice in a container."
-        }
-      ]
-    }
+    "alert": null
   },
   "time": {
     "guidingOrder": "Faith, Family, Smartphone Storytellers, Fitness, Seacoast, Margin.",
