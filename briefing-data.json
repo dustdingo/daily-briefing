@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "title": "Briefing 12-31",
-  "date": "2026-12-31",
-  "dateLabel": "Thursday, December 31",
-  "generatedAt": "Thursday, December 31, 2026 at 4:17 AM ET",
+  "title": "Briefing 01-01",
+  "date": "2027-01-01",
+  "dateLabel": "Friday, January 1",
+  "generatedAt": "Friday, January 1, 2027 at 4:19 AM ET",
   "today": {
     "weather": {
-      "hi": 53,
-      "lo": 32,
-      "feelsLike": "38° early, near freezing overnight",
-      "humidity": "76% early, dry by afternoon",
-      "summary": "Sunny and dry, no rain expected. No advisories. Clear and cold for midnight. Dry through Sunday."
+      "hi": 56,
+      "lo": 35,
+      "feelsLike": "Chilly start, upper 30s at dawn",
+      "humidity": "About 47% (last station reading), dry",
+      "summary": "Partly cloudy and dry for New Year's Day. No advisories. Dry through the weekend; heavy rain shows up for Wednesday Jan 6."
     },
     "gamePlan": [
       {
         "label": "Protect",
         "tone": "ok",
-        "text": "5:30 AM Smartphone Storytellers block: today is the end-of-2026 drop-dead for Module 6."
+        "text": "5:30 AM Smartphone Storytellers block to finish the 2027 plan, then Legs & Shoulders at 8."
       },
       {
         "label": "Pressure",
         "tone": "warn",
-        "text": "The visual story deck is due today, with EDIT 20th 16, EDIT 20th 15 and the intro class deck past due."
+        "text": "DRAFT the article is due today, but the outline is still open. Two teaching decks are past due."
       },
       {
         "label": "Tonight",
         "tone": "neutral",
-        "text": "New Year's Eve with family. The freelance night gives way; do the edits this afternoon."
+        "text": "Protected family night. New Year's Day, no work after 11."
       },
       {
         "label": "Watch out",
         "tone": "warn",
-        "text": "Five items are overdue. Pick two to finish today and move the rest to firm dates."
+        "text": "Offices reopen Monday with two Teams calls and two Speaking conversations due. Set the deck dates before then."
       }
     ],
     "priorities": [
       {
-        "title": "Build deck: Components of a visual story",
-        "role": "Teaching",
+        "title": "OUTLINE the article, then DRAFT",
+        "role": "Writing",
         "due": "Today",
-        "overdue": false,
-        "next": "Build it 9 to noon."
+        "overdue": true,
+        "next": "9-11 AM: finish the outline and start the draft, or move DRAFT to a real date."
       },
       {
-        "title": "EDIT 20th 16 - Jennifer Peeples Winkler",
-        "role": "Freelance",
-        "due": "Dec 30",
+        "title": "Build deck: Components of a visual story",
+        "role": "Teaching",
+        "due": "Dec 31",
         "overdue": true,
-        "next": "Finish and deliver 1-3 PM."
+        "next": "Set a new date; Tuesday night is the next teaching night."
       },
       {
         "title": "Build intro class deck",
         "role": "Teaching",
         "due": "Dec 29",
         "overdue": true,
-        "next": "Finish 4-5 PM or set a new date."
+        "next": "Pair it with the visual story deck, or give it its own date."
       }
     ],
-    "sequenceNote": "Offices closed, no school. Deck in the morning, edits after lunch, family from 5 for New Year's Eve.",
+    "sequenceNote": "New Year's Day. A short work morning, then the rest of the day is family.",
     "sequence": [
       {
         "time": "5:00-5:30 AM",
@@ -69,85 +69,37 @@
         "time": "5:30-7:15 AM",
         "start": "05:30",
         "end": "07:15",
-        "what": "Smartphone Storytellers: drop-dead day. Finish the 2027 schedule and goals and set a firm new date for Module 6."
+        "what": "Smartphone Storytellers: finish revisiting the 2027 schedule and goals and set Module 6's new date."
       },
       {
-        "time": "8:00-8:30 AM",
+        "time": "8:00-9:00 AM",
         "start": "08:00",
-        "end": "08:30",
-        "what": "Off Day circuit at home (10-15 min)."
+        "end": "09:00",
+        "what": "Gym: Legs & Shoulders (bodyweight backup if the gym is closed)."
       },
       {
-        "time": "9:00 AM-12:00 PM",
+        "time": "9:00-11:00 AM",
         "start": "09:00",
-        "end": "12:00",
-        "what": "Teaching: Build deck: Components of a visual story (due today)."
+        "end": "11:00",
+        "what": "Writing: OUTLINE the article, then start DRAFT (due today)."
       },
       {
-        "time": "1:00-4:00 PM",
-        "start": "13:00",
-        "end": "16:00",
-        "what": "Freelance: EDIT 20th 16, then EDIT 20th 15 (both overdue)."
-      },
-      {
-        "time": "4:00-5:00 PM",
-        "start": "16:00",
+        "time": "11:00 AM-5:00 PM",
+        "start": "11:00",
         "end": "17:00",
-        "what": "Teaching: Build intro class deck (overdue)."
+        "what": "Family: New Year's Day. Check for Books is on the calendar."
       },
       {
-        "time": "5:00-10:00 PM",
+        "time": "5:00-9:00 PM",
         "start": "17:00",
-        "end": "22:00",
-        "what": "Family: New Year's Eve."
+        "end": "21:00",
+        "what": "Protected family night."
       }
     ],
     "sequenceDays": [
       {
-        "date": "2027-01-01",
-        "note": "New Year's Day, mostly sunny (about 56/35). DRAFT the article is due. Protected family night.",
-        "sequence": [
-          {
-            "time": "5:00-5:30 AM",
-            "start": "05:00",
-            "end": "05:30",
-            "what": "Bible study, prayer, planning."
-          },
-          {
-            "time": "5:30-7:15 AM",
-            "start": "05:30",
-            "end": "07:15",
-            "what": "Smartphone Storytellers: first morning of 2027; set the year's Storyteller 101 plan in motion."
-          },
-          {
-            "time": "8:00-9:00 AM",
-            "start": "08:00",
-            "end": "09:00",
-            "what": "Gym: Legs & Shoulders."
-          },
-          {
-            "time": "9:00-11:00 AM",
-            "start": "09:00",
-            "end": "11:00",
-            "what": "Writing: DRAFT the article (due today)."
-          },
-          {
-            "time": "11:00 AM-5:00 PM",
-            "start": "11:00",
-            "end": "17:00",
-            "what": "Family: New Year's Day. Check for Books is on the calendar."
-          },
-          {
-            "time": "5:00-9:00 PM",
-            "start": "17:00",
-            "end": "21:00",
-            "what": "Protected family night."
-          }
-        ]
-      },
-      {
         "date": "2027-01-02",
-        "note": "Mostly sunny and milder (about 62/42). Nothing on the calendar. Family and recovery, optional morning block.",
+        "note": "Partly cloudy and milder (about 60/38). Nothing on the calendar. Family and recovery, optional morning block.",
         "sequence": [
           {
             "time": "6:30-7:00 AM",
@@ -177,7 +129,7 @@
       },
       {
         "date": "2027-01-03",
-        "note": "Sunny (about 54/38). Church 9:30, family afternoon, weekly review tonight. Last day before offices reopen.",
+        "note": "Mostly sunny (about 54/34). Church 9:30, family afternoon, weekly review tonight. Offices reopen Monday.",
         "sequence": [
           {
             "time": "7:00-8:00 AM",
@@ -204,33 +156,99 @@
             "what": "Weekly review: set up the first work week of 2027."
           }
         ]
+      },
+      {
+        "date": "2027-01-04",
+        "note": "Offices reopen. Partly cloudy (about 57/40), a stray shower possible. Two Teams calls in the morning. Household/Admin/Freelance night.",
+        "sequence": [
+          {
+            "time": "5:00-5:30 AM",
+            "start": "05:00",
+            "end": "05:30",
+            "what": "Bible study, prayer, planning."
+          },
+          {
+            "time": "5:30-7:15 AM",
+            "start": "05:30",
+            "end": "07:15",
+            "what": "Smartphone Storytellers: Monday planning, first full week of 2027."
+          },
+          {
+            "time": "8:00-8:50 AM",
+            "start": "08:00",
+            "end": "08:50",
+            "what": "Gym: Chest & Biceps (keep it tight before the 9:00 call)."
+          },
+          {
+            "time": "9:00-9:30 AM",
+            "start": "09:00",
+            "end": "09:30",
+            "what": "Weekend Debrief Call (Teams)."
+          },
+          {
+            "time": "9:30-10:30 AM",
+            "start": "09:30",
+            "end": "10:30",
+            "what": "Seacoast: inbox and week setup after the break."
+          },
+          {
+            "time": "10:30-11:00 AM",
+            "start": "10:30",
+            "end": "11:00",
+            "what": "Film Team Weekly (Teams)."
+          },
+          {
+            "time": "11:00 AM-12:00 PM",
+            "start": "11:00",
+            "end": "12:00",
+            "what": "Speaking: START CONVERSATION with Taylor and with Chris (due today)."
+          },
+          {
+            "time": "1:00-5:00 PM",
+            "start": "13:00",
+            "end": "17:00",
+            "what": "Seacoast workday."
+          },
+          {
+            "time": "5:00-8:00 PM",
+            "start": "17:00",
+            "end": "20:00",
+            "what": "Family."
+          },
+          {
+            "time": "8:00-9:30 PM",
+            "start": "20:00",
+            "end": "21:30",
+            "what": "Household/Admin/Freelance: confirm the quote and agreement."
+          }
+        ]
       }
     ],
     "headsUp": [
       {
-        "kind": "Overdue",
-        "role": "Freelance",
-        "text": "EDIT 20th 15 (Dec 28) and EDIT 20th 16 (Dec 30) are past due."
+        "kind": "Nutrition",
+        "role": null,
+        "text": "Check MyFitnessPal login: This morning's MyFitnessPal export email arrived, but the Mac's download macro didn't pick up the link (queue still waiting after 2+ minutes). No food numbers today. The download macro on the Mini may need a look."
       },
       {
         "kind": "Overdue",
         "role": "Teaching",
-        "text": "Build intro class deck was due Dec 29. Outline lectures still shows Dec 11."
+        "text": "Visual story deck (Dec 31) and intro class deck (Dec 29) are past due. Outline lectures still shows Dec 11."
       },
       {
         "kind": "Overdue",
         "role": "Writing",
-        "text": "OUTLINE the article was due Dec 27. DRAFT the article is due tomorrow."
+        "text": "OUTLINE the article was due Dec 27. DRAFT the article is due today."
       },
       {
         "kind": "Deadline",
         "role": "Teaching",
-        "text": "Visual story deck today. Ethics deck and midterm docs Jan 5, Camera operation I deck Jan 7."
+        "text": "Ethics deck and online midterm docs Tuesday, Camera operation I deck Thursday."
       },
       {
         "kind": "Deadline",
-        "role": "Freelance",
-        "text": "EDIT 20th 17 - Jerry Higgins is due Jan 6. EDIT 05, 08, 09 and 24 are no longer in Today."
+        "role": "Speaking",
+        "text": "START CONVERSATION with Taylor and with Chris are due Monday. Coaching Thursday at 9."
       },
       {
         "kind": "Calendar",
@@ -245,12 +263,12 @@
       {
         "kind": "System",
         "role": null,
-        "text": "Wellness-free test: 5 of 6 Apple Health sources OK (sleep, steps, RHR/HRV, nutrition via MyFitnessPal, strength log). Weight missing. No Wellness calls."
+        "text": "Wellness-free test: 4 of 6 sources OK (sleep, steps, RHR/HRV, strength log). MyFitnessPal download missed, weight missing. No Wellness calls."
       },
       {
         "kind": "Nutrition",
         "role": null,
-        "text": "Food from MyFitnessPal export (Dec 24-31): no meals logged in that window. Nothing logged since Dec 15."
+        "text": "Food log status: no data today. This morning's MyFitnessPal export email arrived, but the Mac's download macro didn't pick up the link (queue still waiting after 2+ minutes). No food numbers today. Last logged meals were Dec 15."
       }
     ],
     "schedule": [
@@ -267,35 +285,16 @@
         "location": "Seacoast Offices Closed",
         "role": "Seacoast",
         "fyi": false
+      },
+      {
+        "time": "All day",
+        "title": "Check for Books",
+        "location": "",
+        "role": "Personal",
+        "fyi": false
       }
     ],
     "scheduleDays": [
-      {
-        "date": "2027-01-01",
-        "events": [
-          {
-            "time": "All day",
-            "title": "Christmas Break",
-            "location": "",
-            "role": "Personal",
-            "fyi": false
-          },
-          {
-            "time": "All day",
-            "title": "Seacoast Offices Closed [After Christmas Refresh & New Years Holiday]",
-            "location": "Seacoast Offices Closed",
-            "role": "Seacoast",
-            "fyi": false
-          },
-          {
-            "time": "All day",
-            "title": "Check for Books",
-            "location": "",
-            "role": "Personal",
-            "fyi": false
-          }
-        ]
-      },
       {
         "date": "2027-01-02",
         "events": [
@@ -407,6 +406,10 @@
             "end": "10:00"
           }
         ]
+      },
+      {
+        "date": "2027-01-08",
+        "events": []
       }
     ],
     "muse": {
@@ -454,21 +457,16 @@
   },
   "brief": {
     "morningRead": [
-      "New Year's Eve. Offices closed, nothing on the calendar, sunny and cold, high 53.",
-      "Wednesday logged 8.3 hours on ACEP and four EDIT tasks left Today. The visual story deck is due today, and five items are still past due: two 20th edits, the intro class deck, the article outline and Outline lectures.",
-      "It is also the Storyteller 101 drop-dead. Close the year by deciding what Module 6 needs in 2027."
+      "Happy New Year. Nothing on the calendar but Check for Books, partly cloudy and dry, high 56.",
+      "The freelance backlog cleared: EDIT 20th 15, 16 and 27 are out of Today. What is left is teaching and writing: the visual story and intro class decks are past due, and the article outline is holding up today's draft.",
+      "Monday brings offices back, two Teams calls, and the Taylor and Chris conversations."
     ],
-    "watchOut": "Five overdue items heading into a long weekend, with offices reopening Monday.",
+    "watchOut": "Three teaching decks and two overdue ones all land on the first week back.",
     "forgetting": [
       {
         "role": "Freelance",
         "title": "Quote and agreement",
         "text": "Still open."
-      },
-      {
-        "role": "Personal",
-        "title": "Cancel Audible",
-        "text": "Still in Today."
       },
       {
         "role": "Writing",
@@ -477,30 +475,35 @@
       },
       {
         "role": "Speaking",
-        "title": "Taylor and Chris",
-        "text": "START CONVERSATION tasks are due Monday."
+        "title": "Archive Old Talks",
+        "text": "Still in Today."
+      },
+      {
+        "role": "Seacoast",
+        "title": "Crossroads interview",
+        "text": "Still open. Offices reopen Monday."
       }
     ],
     "whatsNext": [
       {
-        "title": "Visual story deck",
-        "text": "Due today."
+        "title": "OUTLINE, then DRAFT the article",
+        "text": "Draft due today."
       },
       {
-        "title": "EDIT 20th 16",
-        "text": "Overdue since Dec 30."
+        "title": "Visual story deck",
+        "text": "Overdue since Dec 31."
       },
       {
         "title": "Build intro class deck",
         "text": "Overdue since Dec 29."
       },
       {
-        "title": "EDIT 20th 15 - Abby Curry",
-        "text": "Overdue since Dec 28."
+        "title": "Taylor and Chris conversations",
+        "text": "Due Monday."
       },
       {
-        "title": "DRAFT the article",
-        "text": "Due tomorrow; the outline comes first."
+        "title": "Ethics deck and midterm docs",
+        "text": "Due Tuesday."
       }
     ],
     "opportunities": [
@@ -523,61 +526,60 @@
     "projectCards": [
       {
         "role": "SPS",
-        "level": "High",
-        "why": "Status: Storyteller 101 Modules 0-5 scripted, Module 6 case study unbuilt. Today is the end-of-2026 drop-dead.",
-        "best": "Today's move, 5:30 AM: finish the 2027 schedule and goals and give Module 6 a firm new date.",
-        "watch": "Revisit schedule and goals has been in Today since October."
+        "level": "Medium",
+        "why": "Status: Storyteller 101 Modules 0-5 scripted, Module 6 case study unbuilt; the end-of-2026 drop-dead has passed. Revisit schedule and goals still in Today.",
+        "best": "Today's move, 5:30 AM: finish the 2027 plan and give Module 6 a firm date.",
+        "watch": "The revisit task has been in Today since October."
       },
       {
         "role": "Freelance",
-        "level": "High",
-        "why": "Overdue: EDIT 20th 15 and 16. Next: EDIT 20th 17 Jan 6. EDIT 27 still in Today. 8.3h on ACEP Wednesday.",
-        "best": "1-4 PM today.",
-        "watch": "Quote and agreement still open."
+        "level": "Low",
+        "why": "EDIT 20th 15, 16 and 27 left Today after 8.3h of ACEP time this week. Quote and agreement still open.",
+        "best": "Monday night, admin block.",
+        "watch": "Confirm the next 20th edit date."
       },
       {
         "role": "Teaching",
         "level": "High",
-        "why": "Visual story deck today, intro class deck overdue, ethics deck and midterm docs Jan 5, Camera operation I Jan 7.",
-        "best": "9 to noon, then 4-5 PM.",
-        "watch": "Outline lectures still carries a Dec 11 date."
+        "why": "Overdue: visual story deck, intro class deck, Outline lectures. Due: ethics deck and midterm docs Tuesday, Camera operation I Thursday.",
+        "best": "Tuesday and Wednesday nights.",
+        "watch": "Five teaching items in one week."
       },
       {
         "role": "Writing",
         "level": "High",
-        "why": "OUTLINE the article overdue since Dec 27, DRAFT tomorrow.",
-        "best": "Move the DRAFT date tonight if the outline is not done.",
+        "why": "OUTLINE overdue since Dec 27, DRAFT due today.",
+        "best": "9-11 AM today.",
         "watch": "Follow Up with Brian still open."
       },
       {
         "role": "Speaking",
-        "level": "Low",
-        "why": "Archive Old Talks in Today; conversations with Taylor and Chris due Monday. Coaching Jan 7 at 9.",
-        "best": "A short slot Saturday.",
-        "watch": "Both conversations land on the first workday back."
+        "level": "Medium",
+        "why": "Taylor and Chris conversations due Monday, coaching Thursday 9 AM, Archive Old Talks in Today.",
+        "best": "Monday 11 AM.",
+        "watch": "Both conversations on the first day back."
       },
       {
         "role": "Personal",
         "level": "Low",
-        "why": "New Year's Eve tonight, Check for Books tomorrow, church Sunday.",
-        "best": "Be fully off from 5 PM.",
-        "watch": "Cancel Audible is in Today."
+        "why": "New Year's Day, Check for Books today, church Sunday.",
+        "best": "Fully off after 11.",
+        "watch": "Nothing urgent."
       }
     ]
   },
   "reading": {
     "devotional": {
       "series": "My Utmost for His Highest",
-      "date": "Dec 31",
-      "title": "YESTERDAY",
-      "reference": "Isaiah 52:12",
+      "date": "Jan 1",
+      "title": "“LET US KEEP TO THE POINT”",
+      "reference": "Philippians 1:20",
       "summary": [],
       "fullText": [
-        "“You shall not go out with haste, . . . for the Lord will go before you, and the God of Israel will be your rear guard.”",
-        "Security from Yesterday. “. . . God requires an account of what is past” (Ecclesiastes 3:15). At the end of the year we turn with eagerness to all that God has for the future, and yet anxiety is apt to arise when we remember our yesterdays. Our present enjoyment of God’s grace tends to be lessened by the memory of yesterday’s sins and blunders. But God is the God of our yesterdays, and He allows the memory of them to turn the past into a ministry of spiritual growth for our future. God reminds us of the past to protect us from a very shallow security in the present.",
-        "Security for Tomorrow. “. . . the Lord will go before you . . . .” This is a gracious revelation—that God will send His forces out where we have failed to do so. He will keep watch so that we will not be tripped up again by the same failures, as would undoubtedly happen if He were not our “rear guard.” And God’s hand reaches back to the past, settling all the claims against our conscience.",
-        "Security for Today. “You shall not go out with haste . . . .” As we go forth into the coming year, let it not be in the haste of impetuous, forgetful delight, nor with the quickness of impulsive thoughtlessness. But let us go out with the patient power of knowing that the God of Israel will go before us. Our yesterdays hold broken and irreversible things for us. It is true that we have lost opportunities that will never return, but God can transform this destructive anxiety into a constructive thoughtfulness for the future. Let the past rest, but let it rest in the sweet embrace of Christ.",
-        "Leave the broken, irreversible past in His hands, and step out into the invincible future with Him."
+        "“. . . my earnest expectation and hope that in nothing I shall be ashamed, but with all boldness, as always, so now also Christ will be magnified in my body, whether by life or by death.”",
+        "My Utmost for His Highest. “. . . my earnest expectation and hope that in nothing I shall be ashamed . . . .” We will all feel very much ashamed if we do not yield to Jesus the areas of our lives He has asked us to yield to Him. It’s as if Paul were saying, “My determined purpose is to be my utmost for His highest—my best for His glory.” To reach that level of determination is a matter of the will, not of debate or of reasoning. It is absolute and irrevocable surrender of the will at that point. An undue amount of thought and consideration for ourselves is what keeps us from making that decision, although we cover it up with the pretense that it is others we are considering. When we think seriously about what it will cost others if we obey the call of Jesus, we tell God He doesn’t know what our obedience will mean. Keep to the point—He does know. Shut out every other thought and keep yourself before God in this one thing only—my utmost for His highest. I am determined to be absolutely and entirely for Him and Him alone.",
+        "My Unstoppable Determination for His Holiness. “Whether it means life or death—it makes no difference!” (see 1:21). Paul was determined that nothing would stop him from doing exactly what God wanted. But before we choose to follow God’s will, a crisis must develop in our lives. This happens because we tend to be unresponsive to God’s gentler nudges. He brings us to the place where He asks us to be our utmost for Him and we begin to debate. He then providentially produces a crisis where we have to decide—for or against. That moment becomes a great crossroads in our lives.",
+        "If a crisis has come to you on any front, surrender your will to Jesus absolutely and irrevocably."
       ]
     },
     "prayer": [
@@ -596,46 +598,38 @@
       "Stephanie Lippi"
     ],
     "creative": {
-      "date": "Dec 31",
-      "title": "",
+      "date": "Jan 1",
+      "title": "New Beginnings",
       "summary": "",
       "paragraphs": [
-        "You made it through another year. That’s something to celebrate.",
-        "I mean it.",
-        "You should celebrate. Marking moments is an important aspect of mental health. We need to mark the passage of time, celebrate wins, and look back at the mountain we’ve just climbed.",
-        "What in your life needs to be celebrated today?",
-        "What good things in your life are you grateful for?",
-        "What adversity did you overcome this year?",
-        "How have you proven to yourself that you are able to persist?",
-        "What risk did you take that you look back on with deep satisfaction?",
-        "In what ways did you grow this year, whether in perception, skill, or emotion?",
-        "What new relationships have entered your life that you should celebrate?",
-        "What old relationships remain that should be marked?",
-        "What have you moved on from this year that you need to celebrate and leave behind?",
-        "Take some time today to end the year well by marking the moment, celebrating your wins, remembering why you’re grateful, marking the moment, and preparing to move ahead.",
-        "Good endings lead to good beginnings.",
-        "Take the good with you, and leave the bad behind."
+        "There is nothing as thrilling as the moment of inspiration. That fresh creative breath catches you, and you are swept up in a fleeting moment of possibility. Then reality crashes in as you begin to consider what it might take to actually bring your idea into the world. If you’re not careful, the gentle, tender seedling that has just sprouted from the ground can be crushed under the harsh boot of pragmatism.",
+        "We must learn to cultivate and live in that sense of wonder and possibility, even if for a brief time, every day. We must protect it, because it is what ultimately animates our greatest work.",
+        "About fifteen years ago, my friend Lisa Johnson encouraged me to write a list of several things that would blow my mind if they happened and then to review that list regularly. She encouraged me to list career ambitions, relational goals, financial goals, personal accomplishments or experiences, or anything else that excited me. I did the exercise and reviewed the list every morning. And much to my amazement, most of the items on that list have actually happened.",
+        "There was nothing magical about writing a list. This is not about wishful thinking. I firmly believe it was my willingness to spend time each morning dreaming about possibility that kept me moving toward my creative ambitions.",
+        "Spend a few moments today writing a short list of things that would blow your mind if they happened. Dream big. Dwell in possibility. And keep them in front of you and review them each morning. (Maybe even use them as a bookmark for this book.)",
+        "Don’t sacrifice what’s possible on the altar of what’s immediately practical. Your greatest work is still ahead of you if you are willing to stretch toward possibility.",
+        "You must learn to root yourself in possibility."
       ],
-      "question": "How will you mark the moment today? Take some time to celebrate all that the last year brought your way."
+      "question": "What is on your “this would blow my mind” list?"
     }
   },
   "fitness": {
-    "eyebrow": "Tomorrow · Friday · Legs & Shoulders",
+    "eyebrow": "Friday · Legs & Shoulders",
     "stats": [
       {
-        "value": "59",
-        "label": "exercise min Wednesday"
+        "value": "7.0",
+        "label": "h sleep Wednesday night"
       },
       {
-        "value": "6,171",
-        "label": "steps Wednesday"
+        "value": "4,095",
+        "label": "steps Thursday"
       },
       {
-        "value": "5.6",
-        "label": "h sleep Tuesday night"
+        "value": "65",
+        "label": "bpm resting HR Thursday"
       },
       {
-        "value": "2",
+        "value": "3",
         "label": "of 5 sleep nights 7h+"
       }
     ],
@@ -646,22 +640,22 @@
       },
       {
         "label": "Nutrition",
-        "text": "The Dec 24-31 MyFitnessPal export has no meals in it. Nothing logged since Dec 15."
+        "text": "No food numbers today: the MyFitnessPal export didn't download. Nothing logged since Dec 15 in earlier exports."
       },
       {
         "label": "Strength",
-        "text": "Nothing in the strength log since Dec 10. If Wednesday's Back & Triceps happened, log it."
+        "text": "Nothing in the strength log since Dec 10. Log any lifts from this week."
       },
       {
         "label": "Recovery",
-        "text": "5.6h Tuesday night broke a four-night 7h+ streak. Resting HR 65, HRV 41 Wednesday."
+        "text": "7.0h Wednesday night, the third 7h+ night this week. Resting HR steady at 65, HRV 40."
       },
       {
         "label": "Activity",
-        "text": "Best day in weeks Wednesday: 59 exercise minutes and 6,171 steps (skating day)."
+        "text": "19 exercise minutes and 4,095 steps Thursday, after 59 minutes Wednesday."
       }
     ],
-    "closing": "Wednesday moved the needle. Keep today's circuit short and get to bed early enough to protect the long weekend.",
+    "closing": "A better week for sleep and movement. Legs & Shoulders today closes it out; log it so the strength goals count.",
     "goals": [
       {
         "name": "Strength sessions",
@@ -685,13 +679,13 @@
       },
       {
         "name": "Sleep (7h+)",
-        "done": 2,
+        "done": 3,
         "total": 5
       }
     ],
-    "goalsNote": "Sleep 2 of 5. Strength shows 0 because nothing is in the strength log this week.",
+    "goalsNote": "Sleep 3 of 5. Strength shows 0 because nothing is in the strength log this week.",
     "workout": {
-      "label": "Tomorrow's workout · Friday",
+      "label": "Today's workout · Friday",
       "title": "Legs & Shoulders",
       "date": "2027-01-01",
       "lines": [
@@ -754,6 +748,14 @@
           "Kettlebell swings",
           "Calf raises",
           "Stretch goal: +5 reps on one exercise"
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "title": "Legs & Shoulders",
+        "lines": [
+          "Legs: leg extensions, leg press (rotate foot position), stiff leg deadlifts",
+          "Shoulders (pick 3): front raises, side laterals, dumbbell upright rows, shrugs, dumbbell press"
         ]
       }
     ],
@@ -871,7 +873,8 @@
       "title": "Dinner call: chicken",
       "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it, especially after leg day. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
     },
-    "alert": null
+    "alert": "Check MyFitnessPal login: today's export didn't download to the Mac, so there are no food numbers.",
+    "pack": null
   },
   "time": {
     "guidingOrder": "Faith, Family, Smartphone Storytellers, Fitness, Seacoast, Margin.",
@@ -881,7 +884,7 @@
         "label": "This week",
         "total": "8.3",
         "caption": "Dec 28 week · logged so far",
-        "note": "8.3h so far, all ACEP on Wednesday. Plan called for Teaching and Writing too: the decks and the article outline have no time logged.",
+        "note": "8.3h so far, all ACEP on Wednesday; it cleared the freelance edits. Teaching and Writing have no time logged, and that is where the overdue items are.",
         "rows": [
           {
             "name": "ACEP",
@@ -999,13 +1002,6 @@
     "rangeLabel": "Week of Dec 21 - Dec 27",
     "focus": [
       {
-        "role": "Teaching",
-        "title": "Visual story deck",
-        "text": "Build deck: Components of a visual story; story structure.",
-        "when": "Dec 31",
-        "overdue": false
-      },
-      {
         "role": "Writing",
         "title": "DRAFT the article",
         "text": "Draft after the outline.",
@@ -1027,10 +1023,17 @@
         "overdue": false
       },
       {
-        "role": "Freelance",
-        "title": "EDIT 20th 17 - Jerry Higgins",
-        "text": "20th anniversary edit.",
-        "when": "Jan 6",
+        "role": "Teaching",
+        "title": "Build deck: Camera operation I",
+        "text": "Next lecture deck.",
+        "when": "Jan 7",
+        "overdue": false
+      },
+      {
+        "role": "Speaking",
+        "title": "Coaching",
+        "text": "Adam Coaching, 9-10 AM.",
+        "when": "Jan 7",
         "overdue": false
       }
     ],
@@ -1050,13 +1053,6 @@
         "overdue": true
       },
       {
-        "role": "Freelance",
-        "title": "EDIT 20th 15 - Abby Curry",
-        "text": "Due Dec 28.",
-        "when": "Dec 28",
-        "overdue": true
-      },
-      {
         "role": "Teaching",
         "title": "Build intro class deck",
         "text": "Due Dec 29.",
@@ -1064,10 +1060,10 @@
         "overdue": true
       },
       {
-        "role": "Freelance",
-        "title": "EDIT 20th 16 - Jennifer Peeples Winkler",
-        "text": "Due Dec 30.",
-        "when": "Dec 30",
+        "role": "Teaching",
+        "title": "Visual story deck",
+        "text": "Due Dec 31.",
+        "when": "Dec 31",
         "overdue": true
       }
     ],
@@ -1128,8 +1124,7 @@
           {
             "label": "This week",
             "lines": [
-              "Thu Dec 31: Build deck: Components of a visual story",
-              "Overdue: Build intro class deck (Dec 29), Outline lectures (Dec 11)",
+              "Overdue: visual story deck (Dec 31), intro class deck (Dec 29), Outline lectures (Dec 11)",
               "Tue Jan 5: Build deck: Ethics; Assignment docs: Online midterm",
               "Thu Jan 7: Build deck: Camera operation I"
             ]
@@ -1169,10 +1164,9 @@
           {
             "label": "This week",
             "lines": [
-              "Logged: 8.3h ACEP on Wed Dec 30; EDIT 05, 08, 09 and 24 left Today",
-              "Overdue: EDIT 20th 15 (Dec 28), EDIT 20th 16 (Dec 30)",
-              "Wed Jan 6: EDIT 20th 17 - Jerry Higgins",
-              "In Today: EDIT 27 - Wayne Dennis",
+              "Logged: 8.3h ACEP on Wed Dec 30",
+              "Left Today: EDIT 05, 08, 09, 24, 27, EDIT 20th 15 and 16",
+              "EDIT 20th 17 - Jerry Higgins no longer shows a Jan 6 date",
               "Open: Confirm quote and agreement"
             ]
           },
@@ -1189,7 +1183,7 @@
           {
             "label": "Suggestions",
             "lines": [
-              "Today 1-4 PM: EDIT 20th 16, then EDIT 20th 15."
+              "Monday night: confirm the quote and agreement."
             ]
           }
         ]
@@ -1300,7 +1294,7 @@
       {
         "role": "Personal",
         "area": "Personal",
-        "roleEvaluation": "New Year's Eve tonight, Check for Books tomorrow, church Sunday.",
+        "roleEvaluation": "New Year's Day, church Sunday, violin Tuesday.",
         "blocks": [
           {
             "label": "Active projects",
@@ -1316,7 +1310,7 @@
               "Fri Jan 1: Check for Books",
               "Sun Jan 3: Church 9:30",
               "Tue Jan 5: Zelda's violin lesson 3:45",
-              "In Today: Cancel Audible"
+              "Wed Jan 6: MDWK 6:30"
             ]
           },
           {
@@ -1529,13 +1523,6 @@
           {
             "day": "Sun 1/17",
             "date": "2027-01-17",
-            "time": "All day",
-            "title": "MLK Day- No School",
-            "fyi": false
-          },
-          {
-            "day": "",
-            "date": "2027-01-17",
             "time": "9:30 AM",
             "title": "Church",
             "fyi": false,
@@ -1550,6 +1537,13 @@
         "rows": [
           {
             "day": "Mon 1/18",
+            "date": "2027-01-18",
+            "time": "All day",
+            "title": "MLK Day- No School",
+            "fyi": false
+          },
+          {
+            "day": "",
             "date": "2027-01-18",
             "time": "All day",
             "title": "Seacoast Offices Closed [Martin Luther King Jr Day]",
@@ -1691,6 +1685,15 @@
             "fyi": false,
             "start": "18:30",
             "end": "20:30"
+          },
+          {
+            "day": "Sun 1/31",
+            "date": "2027-01-31",
+            "time": "9:30 AM",
+            "title": "Church",
+            "fyi": false,
+            "start": "09:30",
+            "end": "11:00"
           }
         ]
       }
