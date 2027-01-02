@@ -614,7 +614,7 @@
     }
   },
   "fitness": {
-    "eyebrow": "Friday · Legs & Shoulders",
+    "eyebrow": "Tomorrow · Saturday · Rest day",
     "stats": [
       {
         "value": "7.0",
@@ -685,23 +685,15 @@
     ],
     "goalsNote": "Sleep 3 of 5. Strength shows 0 because nothing is in the strength log this week.",
     "workout": {
-      "label": "Today's workout · Friday",
-      "title": "Legs & Shoulders",
-      "date": "2027-01-01",
+      "label": "Tomorrow's workout · Saturday",
+      "title": "Rest day",
+      "date": "2027-01-02",
       "lines": [
-        "Legs: leg extensions, leg press (rotate foot position), stiff leg deadlifts",
-        "Shoulders (pick 3): front raises, side laterals, dumbbell upright rows, shrugs, dumbbell press",
-        "Workout window clear, 8-9 AM. It's New Year's Day, so if the gym isn't an option, the bodyweight travel workout (A) is the backup."
+        "No workout scheduled.",
+        "Nothing on the calendar tomorrow, so the 8-9 AM window is free if you want a walk instead."
       ]
     },
     "workoutDays": [
-      {
-        "date": "2027-01-02",
-        "title": "Rest day",
-        "lines": [
-          "No workout scheduled."
-        ]
-      },
       {
         "date": "2027-01-03",
         "title": "Rest day",
@@ -802,7 +794,7 @@
       "carbs": 215,
       "fat": 72
     },
-    "macroNote": "Training day on New Year's Day. No timed calendar events, so every meal is at home.",
+    "macroNote": "Rest day tomorrow. No calendar events, so every meal is at home.",
     "meals": [
       {
         "slot": "Morning Coffee",
@@ -871,10 +863,9 @@
     ],
     "dinnerCall": {
       "title": "Dinner call: chicken",
-      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it, especially after leg day. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
+      "text": "Chicken puts protein at 198g vs 188g with fish, 2g short of 200g. Add a few extra ounces of chicken or a second casein scoop to close it. The template still runs about 500 kcal and 68g carbs under target; a full cup of rice covers part of that."
     },
-    "alert": "Check MyFitnessPal login: today's export didn't download to the Mac, so there are no food numbers.",
-    "pack": null
+    "alert": "Check MyFitnessPal login: today's export didn't download to the Mac, so there are no food numbers."
   },
   "time": {
     "guidingOrder": "Faith, Family, Smartphone Storytellers, Fitness, Seacoast, Margin.",
